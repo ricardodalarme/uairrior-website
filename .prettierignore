@@ -1,0 +1,4 @@
+dist/
+.astro/
+bun.lock
+src/content/

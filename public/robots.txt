@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uairrior.com.br/sitemap-index.xml
