@@ -1,0 +1,97 @@
+---
+import { getCollection } from 'astro:content';
+import banner from '../assets/images/site/electronics-banner.webp';
+import Blocks from '../components/Blocks.astro';
+import PageTitle from '../components/PageTitle.astro';
+import { routes, type Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+
+const { lang } = Astro.props as { lang: Lang };
+const ui = useUi(lang);
+const boards = (await getCollection('boards')).sort((a, b) => a.data.order - b.data.order);
+const description =
+  lang === 'en'
+    ? 'Electronic boards designed by Uai!rrior for its robots.'
+    : 'Placas eletrônicas projetadas pela Uai!rrior para seus robôs.';
+---
+
+<Base lang={lang} title={ui.nav.electronics} description={description} alternates={routes.electronics}>
+  <PageTitle title={ui.nav.electronics} background={banner} />
+  <div class="container layout">
+    <nav aria-label={ui.boardsNav}>
+      <ul>
+        {boards.map((board) => (
+          <li>
+            <a href={`#${board.id}`}>{board.data.name}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+    <div>
+      {boards.map((board) => (
+        <section id={board.id} aria-labelledby={`${board.id}-title`}>
+          <h2 id={`${board.id}-title`}>{board.data.name}</h2>
+          {board.data.year && (
+            <p>
+              <strong>{ui.robot.tableYear}:</strong> {board.data.year}
+            </p>
+          )}
+          <Blocks blocks={board.data.body[lang]} lang={lang} context={board.data.name} />
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>
+
+<style>
+  .layout {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  nav {
+    position: sticky;
+    top: calc(var(--header-height) + 1rem);
+    max-height: calc(100dvh - var(--header-height) - 2rem);
+    overflow-y: auto;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--line);
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  section {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  @media (max-width: 767px) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    nav {
+      position: static;
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+  }
+</style>

@@ -1,0 +1,107 @@
+---
+import type { ImageMetadata } from 'astro';
+import { getImage } from 'astro:assets';
+import { Font } from 'astro:assets';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { routes, type Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import defaultImage from '../assets/images/site/team.webp';
+import '../styles/global.css';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description?: string;
+  /** Path of this page in each language it exists in. */
+  alternates: Partial<Record<Lang, string>>;
+  image?: ImageMetadata | undefined;
+  type?: 'website' | 'article';
+  jsonLd?: Record<string, unknown>;
+  noindex?: boolean;
+}
+
+const { lang, title, alternates, image = defaultImage, type = 'website', jsonLd, noindex = false } = Astro.props;
+const ui = useUi(lang);
+const description = Astro.props.description || ui.siteDescription;
+const fullTitle = title === 'Uai!rrior' ? title : `${title} | Uai!rrior`;
+const url = new URL(Astro.url.pathname, Astro.site);
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const social = await getImage({ src: image, width: Math.min(1200, image.width), format: 'jpg' });
+const structured = jsonLd ?? {
+  '@type': 'Organization',
+  name: 'Uai!rrior',
+  url: absolute(routes.home[lang]),
+  foundingDate: '2001',
+};
+// Escaping "<" keeps content from closing the script element.
+const json = JSON.stringify({ '@context': 'https://schema.org', ...structured }).replaceAll('<', '\\u003c');
+---
+
+<!doctype html>
+<html lang={ui.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url.href} />}
+    {Object.keys(alternates).length > 1 &&
+      Object.entries(alternates).map(([code, path]) => (
+        <link rel="alternate" hreflang={code === 'pt' ? 'pt-BR' : code} href={absolute(path)} />
+      ))}
+    {alternates.en && alternates.pt && <link rel="alternate" hreflang="x-default" href={absolute(alternates.en)} />}
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url.href} />
+    <meta property="og:image" content={absolute(social.src)} />
+    <meta property="og:locale" content={lang === 'pt' ? 'pt_BR' : 'en_US'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <Font cssVariable="--font-cairo" preload />
+    <script type="application/ld+json" is:inline set:html={json} />
+  </head>
+  <body>
+    <a class="skip visually-hidden" href="#main">
+      {ui.skip}
+    </a>
+    <Header lang={lang} alternates={alternates} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+    <script>
+      if (matchMedia('(prefers-reduced-motion: no-preference) and (min-width: 768px)').matches) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries.filter((item) => item.isIntersecting)) {
+              entry.target.classList.add('shown');
+              observer.unobserve(entry.target);
+            }
+          },
+          { threshold: 0.15 },
+        );
+        for (const element of document.querySelectorAll('[data-reveal]')) {
+          element.classList.add('reveal');
+          observer.observe(element);
+        }
+      }
+    </script>
+  </body>
+</html>
+
+<style>
+  .skip:focus {
+    position: fixed !important;
+    z-index: 30;
+    top: 0.5rem;
+    left: 0.5rem;
+    width: auto;
+    height: auto;
+    clip-path: none;
+    padding: 0.5rem 1rem;
+    background: var(--black);
+  }
+</style>

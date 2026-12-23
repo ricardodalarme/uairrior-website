@@ -1,0 +1,157 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import Blocks from '../components/Blocks.astro';
+import YouTube from '../components/YouTube.astro';
+import { robotPath, routes, type Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+
+interface Props {
+  lang: Lang;
+  robot: CollectionEntry<'robots'>;
+  previous: CollectionEntry<'robots'>;
+  next: CollectionEntry<'robots'>;
+}
+const { lang, robot, previous, next } = Astro.props;
+const ui = useUi(lang);
+const { name, year, category, type, videos, story, achievements, photo, hero } = robot.data;
+const image = hero ?? photo;
+const facts = [
+  [ui.robot.year, year],
+  [ui.robot.category, category?.[lang]],
+  [ui.robot.type, type?.[lang]],
+].filter((fact): fact is [string, string] => Boolean(fact[1]));
+const first = story?.[lang].find((block) => block.type === 'paragraph');
+const description = first
+  ? first.text.replace(/\[([^\]]+)\]\([^)]+\)|\*\*/g, '$1').slice(0, 155)
+  : `${name}: ${category?.[lang] ?? ''}`;
+---
+
+<Base
+  lang={lang}
+  title={name}
+  description={description}
+  image={image}
+  alternates={{ en: robotPath('en', robot.id), pt: robotPath('pt', robot.id) }}
+>
+  <div class="dark page">
+    <article class="container prose">
+      <h1>{name}</h1>
+      {image && <Image src={image} alt={name} width={768} priority />}
+      <h2>{ui.robot.info}</h2>
+      <dl>
+        {facts.map(([term, value]) => (
+          <div>
+            <dt>{term}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+      {videos.length > 0 && (
+        <>
+          <h2>{ui.robot.videos}</h2>
+          {videos.map((url) => (
+            <YouTube url={url} label={`${ui.playVideo}: ${name}`} />
+          ))}
+        </>
+      )}
+      {story && (
+        <>
+          <h2>{ui.robot.story}</h2>
+          <Blocks blocks={story[lang]} lang={lang} context={name} />
+        </>
+      )}
+      {achievements.length > 0 && (
+        <>
+          <h2 id="achievements">{ui.robot.achievements}</h2>
+          <table aria-labelledby="achievements">
+            <thead>
+              <tr>
+                <th scope="col">{ui.robot.tableYear}</th>
+                <th scope="col">{ui.robot.competition}</th>
+                <th scope="col">{ui.robot.position}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {achievements.map((result) => (
+                <tr>
+                  <td>{result.year}</td>
+                  <td>{result.competition}</td>
+                  <td>{result.position}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </>
+      )}
+      <nav class="siblings" aria-label={ui.nav.robots}>
+        <a href={robotPath(lang, previous.id)}>
+          ← <span class="visually-hidden">{ui.robot.previous}: </span>
+          {previous.data.name}
+        </a>
+        <a href={routes.robots[lang]}>{ui.robot.back}</a>
+        <a href={robotPath(lang, next.id)}>
+          <span class="visually-hidden">{ui.robot.next}: </span>
+          {next.data.name} →
+        </a>
+      </nav>
+    </article>
+  </div>
+</Base>
+
+<style>
+  .page {
+    padding: var(--header-height) 0 1rem;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  article > :global(img) {
+    display: block;
+    margin-inline: auto;
+  }
+
+  dl {
+    display: grid;
+    gap: 0 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+
+  dl div {
+    border-bottom: 1px solid var(--line);
+    padding-block: 0.5rem;
+  }
+
+  dt {
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+
+  dd {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    padding: 0.4rem 0.5rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+  }
+
+  .siblings {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 3rem;
+  }
+</style>

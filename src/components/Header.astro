@@ -1,0 +1,202 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/images/site/logo.webp';
+import { site } from '../data/site';
+import { routes, type Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Lang;
+  alternates: Partial<Record<Lang, string>>;
+}
+const { lang, alternates } = Astro.props;
+const ui = useUi(lang);
+const other: Lang = lang === 'en' ? 'pt' : 'en';
+const items = (['home', 'robots', 'members', 'electronics', 'about', 'blog'] as const).map((key) => ({
+  label: ui.nav[key],
+  href: routes[key][lang],
+}));
+const path = Astro.url.pathname;
+const isCurrent = (href: string) => (href === routes.home[lang] ? path === href : path.startsWith(href));
+---
+
+<header class="dark">
+  <div class="container bar">
+    <a class="logo" href={routes.home[lang]}>
+      <Image src={logo} alt="Uai!rrior" width={140} priority />
+    </a>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="menu" hidden>
+      <span aria-hidden="true">☰</span>
+      <span class="visually-hidden">{ui.menu}</span>
+    </button>
+    <div class="menu" id="menu">
+      <nav aria-label={ui.mainNav}>
+        <ul>
+          {items.map((item) => (
+            <li>
+              <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))}
+          <li>
+            <a href="#contact">{ui.nav.contact}</a>
+          </li>
+          <li>
+            <a href="#partners">{ui.nav.partners}</a>
+          </li>
+          <li>
+            <a href={alternates[other] ?? routes.home[other]} hreflang={other} lang={other}>
+              <abbr title={ui.switchLanguage}>{ui.switchLanguageShort}</abbr>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <ul class="social">
+        {site.social.map((s) => (
+          <li>
+            <a href={s.url} rel="noopener">
+              <Icon id={s.id} />
+              <span class="visually-hidden">{s.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</header>
+
+<script>
+  const header = document.querySelector('header')!;
+  const toggle = header.querySelector<HTMLButtonElement>('.toggle')!;
+  const setOpen = (open: boolean) => {
+    toggle.setAttribute('aria-expanded', String(open));
+    header.classList.toggle('open', open);
+  };
+  const onScroll = () => header.classList.toggle('scrolled', scrollY > 8);
+
+  header.classList.add('js');
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+  header.querySelector('.menu')!.addEventListener('click', (event) => {
+    if ((event.target as Element).closest('a')) setOpen(false);
+  });
+  addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && header.classList.contains('open')) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>
+
+<style>
+  header {
+    position: sticky;
+    z-index: 20;
+    top: 0;
+    /* Pull the first section up so it shows through the blurred header. */
+    margin-bottom: calc(var(--header-height) * -1);
+    background: rgb(0 0 0 / 0.65);
+    backdrop-filter: blur(12px);
+    transition: background-color 0.2s;
+  }
+
+  header.scrolled,
+  header.open {
+    background: var(--black);
+  }
+
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 1rem;
+    min-height: var(--header-height);
+  }
+
+  .logo {
+    display: block;
+    width: 140px;
+  }
+
+  .toggle {
+    display: none;
+    padding: 0.25rem 0.75rem;
+    border: 0;
+    background: none;
+    color: var(--text);
+    font-size: 1.75rem;
+    cursor: pointer;
+  }
+
+  .menu,
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: inline-block;
+    padding: 0.4rem 0;
+    color: var(--text);
+    font-weight: 700;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  a:hover,
+  a[aria-current] {
+    color: var(--yellow);
+  }
+
+  a[aria-current] {
+    border-bottom: 3px solid var(--yellow);
+  }
+
+  abbr {
+    text-decoration: none;
+  }
+
+  .social {
+    gap: 0 0.75rem;
+  }
+
+  /* Without JavaScript the menu wraps in place, so the header must not overlap the page. */
+  header:not(.js) {
+    position: static;
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 1024px) {
+    .js .toggle {
+      display: block;
+    }
+
+    .js .menu {
+      display: none;
+      width: 100%;
+      max-height: calc(100dvh - var(--header-height));
+      overflow-y: auto;
+      padding-bottom: 1rem;
+    }
+
+    .js.open .menu {
+      display: block;
+    }
+
+    .js nav ul {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>

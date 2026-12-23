@@ -1,0 +1,19 @@
+---
+import { getEntry } from 'astro:content';
+import Blocks from '../components/Blocks.astro';
+import PageTitle from '../components/PageTitle.astro';
+import { routes, type Lang } from '../i18n/routes';
+import Base from '../layouts/Base.astro';
+
+const { lang } = Astro.props as { lang: Lang };
+const page = await getEntry('pages', 'about');
+if (!page) throw new Error('Missing src/content/pages/about.json');
+const { title, description, body } = page.data[lang];
+---
+
+<Base lang={lang} title={title} description={description} alternates={routes.about}>
+  <PageTitle title={title} />
+  <div class="container prose">
+    <Blocks blocks={body} lang={lang} context={title} />
+  </div>
+</Base>

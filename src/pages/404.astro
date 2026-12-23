@@ -1,0 +1,30 @@
+---
+import { routes } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+
+const en = useUi('en');
+const pt = useUi('pt');
+---
+
+<Base lang="en" title={en.notFound} alternates={{}} noindex>
+  <div class="container prose message">
+    <h1>{en.notFound}</h1>
+    <p>
+      {en.notFoundBody} <a href={routes.home.en}>{en.nav.home}</a>
+    </p>
+    <div lang="pt-BR">
+      <h2>{pt.notFound}</h2>
+      <p>
+        {pt.notFoundBody} <a href={routes.home.pt}>{pt.nav.home}</a>
+      </p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .message {
+    padding-top: calc(var(--header-height) + 2rem);
+    min-height: 60vh;
+  }
+</style>

@@ -1,0 +1,41 @@
+---
+import Blocks from '../components/Blocks.astro';
+import PageTitle from '../components/PageTitle.astro';
+import { formatDate, type Post } from '../data/posts';
+import type { Lang } from '../i18n/routes';
+import Base from '../layouts/Base.astro';
+
+interface Props {
+  lang: Lang;
+  post: Post;
+}
+const { lang, post } = Astro.props;
+const published = post.date.toISOString().slice(0, 10);
+const jsonLd = {
+  '@type': 'BlogPosting',
+  headline: post.title,
+  datePublished: published,
+  inLanguage: lang === 'pt' ? 'pt-BR' : 'en',
+  author: { '@type': 'Organization', name: 'Uai!rrior' },
+};
+---
+
+<Base
+  lang={lang}
+  title={post.title}
+  description={post.excerpt}
+  image={post.cover}
+  type="article"
+  jsonLd={jsonLd}
+  alternates={post.alternates}
+>
+  <article>
+    <PageTitle title={post.title} />
+    <div class="container prose">
+      <p>
+        <time datetime={published}>{formatDate(post.date, lang)}</time>
+      </p>
+      <Blocks blocks={post.body} lang={lang} context={post.title} />
+    </div>
+  </article>
+</Base>

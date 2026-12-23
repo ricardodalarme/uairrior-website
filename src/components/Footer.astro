@@ -1,0 +1,155 @@
+---
+import { Image } from 'astro:assets';
+import unifei from '../assets/images/site/unifei.webp';
+import { site } from '../data/site';
+import { sponsors } from '../data/sponsors';
+import { routes, type Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import ContactForm from './ContactForm.astro';
+import Icon from './Icon.astro';
+
+const { lang } = Astro.props as { lang: Lang };
+const ui = useUi(lang);
+const pages = ['home', 'blog', 'electronics', 'about', 'robots', 'members'] as const;
+---
+
+<footer class="dark">
+  <div class="container columns">
+    <section aria-labelledby="footer-pages">
+      <h2 id="footer-pages">{ui.footerPages}</h2>
+      <ul>
+        {pages.map((key) => (
+          <li>
+            <a href={routes[key][lang]}>{ui.nav[key]}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section aria-labelledby="footer-contact">
+      <h2 id="footer-contact">{ui.footerContact}</h2>
+      <ul>
+        <li>
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+        </li>
+        <li>
+          <a href={site.phone.whatsapp} rel="noopener">
+            WhatsApp {site.phone.label}
+          </a>
+        </li>
+      </ul>
+      <p class="unifei">UNIFEI</p>
+      <Image src={unifei} alt="UNIFEI logo" width={120} />
+    </section>
+    <section id="partners" aria-labelledby="footer-partners">
+      <h2 id="footer-partners">{ui.poweredBy}</h2>
+      <ul class="sponsors">
+        {sponsors.map((sponsor) => (
+          <li class="shrink">
+            <Image src={sponsor.logo} alt={sponsor.name} width={130} />
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section id="contact" aria-labelledby="footer-form">
+      <h2 id="footer-form">{ui.contactUs}</h2>
+      <ContactForm lang={lang} />
+    </section>
+  </div>
+  <div class="container bottom">
+    <p>
+      © {new Date().getFullYear()} {ui.rights}
+    </p>
+    <ul class="social">
+      {site.social.map((s) => (
+        <li>
+          <a href={s.url} rel="noopener">
+            <Icon id={s.id} />
+            <span class="visually-hidden">{s.label}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</footer>
+
+<style>
+  :global(main:not(:has(> .dark))) + footer {
+    margin-top: 4rem;
+  }
+
+  footer {
+    padding: 2rem 0;
+    background: var(--black);
+    text-align: center;
+  }
+
+  .columns {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: inline-block;
+    padding-block: 0.15rem;
+    color: var(--muted);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--yellow);
+  }
+
+  #contact {
+    text-align: left;
+  }
+
+  #contact h2 {
+    text-align: center;
+  }
+
+  .unifei {
+    margin: 1rem 0 0.25rem;
+    font-weight: 700;
+  }
+
+  .sponsors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+  }
+
+  .sponsors li {
+    display: grid;
+    place-items: center;
+    padding: 0.5rem;
+    border-radius: var(--radius);
+    background: #fff;
+  }
+
+  .sponsors :global(img) {
+    max-height: 3rem;
+    object-fit: contain;
+  }
+
+  .bottom {
+    margin-top: 2rem;
+  }
+
+  .social {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+</style>

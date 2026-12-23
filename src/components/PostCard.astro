@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import { formatDate, type Post } from '../data/posts';
+import type { Lang } from '../i18n/routes';
+
+interface Props {
+  post: Post;
+  lang: Lang;
+  level?: 'h2' | 'h3';
+}
+const { post, lang, level: Heading = 'h2' } = Astro.props;
+---
+
+<li class="card">
+  {post.cover && <Image src={post.cover} alt="" width={480} />}
+  <div class="card-body">
+    <Heading>
+      <a href={post.href}>{post.title}</a>
+    </Heading>
+    <p>
+      <time datetime={post.date.toISOString().slice(0, 10)}>{formatDate(post.date, lang)}</time>
+    </p>
+    <p>{post.excerpt}</p>
+  </div>
+</li>

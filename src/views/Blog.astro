@@ -1,0 +1,26 @@
+---
+import PageTitle from '../components/PageTitle.astro';
+import PostCard from '../components/PostCard.astro';
+import { postsFor } from '../data/posts';
+import { routes, type Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+
+const { lang } = Astro.props as { lang: Lang };
+const ui = useUi(lang);
+const posts = await postsFor(lang);
+const description =
+  lang === 'en' ? 'News and competition reports from Uai!rrior.' : 'Notícias e relatos de competições da Uai!rrior.';
+---
+
+<Base lang={lang} title={ui.nav.blog} description={description} alternates={routes.blog}>
+  <PageTitle title={ui.nav.blog} />
+  <div class="container">
+    {posts.length === 0 && <p>{ui.noPosts}</p>}
+    <ul class="grid">
+      {posts.map((post) => (
+        <PostCard post={post} lang={lang} />
+      ))}
+    </ul>
+  </div>
+</Base>

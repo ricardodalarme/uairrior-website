@@ -1,0 +1,500 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import autonomous from '../assets/images/site/autonomous.webp';
+import dragonBg from '../assets/images/site/black-dragon-bg.webp';
+import dragon from '../assets/images/site/black-dragon.webp';
+import battlebots from '../assets/images/site/battlebots.webp';
+import brazil from '../assets/images/site/brazil.webp';
+import celebration from '../assets/images/site/celebration.webp';
+import china from '../assets/images/site/china.webp';
+import combat from '../assets/images/site/combat.webp';
+import followLine from '../assets/images/site/follow-line.webp';
+import gallery1 from '../assets/images/site/gallery-1.webp';
+import gallery2 from '../assets/images/site/gallery-2.webp';
+import gallery3 from '../assets/images/site/gallery-3.webp';
+import gallery4 from '../assets/images/site/gallery-4.webp';
+import hockey from '../assets/images/site/hockey.webp';
+import india from '../assets/images/site/india.webp';
+import logo from '../assets/images/site/logo.webp';
+import duck from '../assets/images/site/mano-duck.webp';
+import scorpion from '../assets/images/site/scorpion.webp';
+import team from '../assets/images/site/team.webp';
+import usa from '../assets/images/site/usa.webp';
+import workshop from '../assets/images/site/workshop.webp';
+import worldMap from '../assets/images/site/world-map.webp';
+import HeroVideo from '../components/HeroVideo.astro';
+import PostCard from '../components/PostCard.astro';
+import YouTube from '../components/YouTube.astro';
+import { homeContent } from '../data/home';
+import { postsFor } from '../data/posts';
+import { site } from '../data/site';
+import Base from '../layouts/Base.astro';
+import { routes, type Lang } from '../i18n/routes';
+
+const { lang } = Astro.props as { lang: Lang };
+const t = homeContent(lang);
+const posts = (await postsFor(lang)).slice(0, 2);
+const robots = await getCollection('robots');
+const wins = robots.flatMap((robot) => robot.data.achievements).filter((a) => /^1\D*$/.test(a.position)).length;
+const categories: [ImageMetadata, keyof typeof t.categories, string][] = [
+  [autonomous, 'autonomous', 'autonomous'],
+  [combat, 'combat', 'combat'],
+  [hockey, 'hockey', 'hockey'],
+];
+const gallery = [gallery1, gallery2, gallery3, gallery4];
+const maps = [brazil, usa, india, china];
+---
+
+<Base lang={lang} title={t.title} alternates={routes.home}>
+  <div class="dark home">
+    <section class="hero">
+      <HeroVideo lang={lang} />
+      <h1>
+        <Image src={logo} alt="Uai!rrior" width={420} priority />
+      </h1>
+      <p>{t.slogan}</p>
+    </section>
+
+    <ul class="container grid centered categories">
+      {categories.map(([image, key, anchor], index) => (
+        <li class="card shrink" data-reveal={['left', 'up', 'right'][index]}>
+          <Image src={image} alt="" width={420} />
+          <div class="card-body">
+            <h2>
+              <a href={`${routes.robots[lang]}#${anchor}`}>{t.categories[key].title}</a>
+            </h2>
+            <p>{t.categories[key].text}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+
+    <section class="yellow dragon">
+      <Image src={dragonBg} alt="" layout="full-width" />
+      <div class="container half right" data-reveal="right">
+        <h2 class="display">{t.blackDragon.title}</h2>
+        <p>{t.blackDragon.text}</p>
+        <a class="button on-yellow" href={routes.robots[lang]}>
+          {t.blackDragon.link}
+        </a>
+      </div>
+    </section>
+
+    <section class="yellow">
+      <div class="container two" data-reveal="left">
+        <Image src={battlebots} alt={t.battlebots.photo} width={560} />
+        <div>
+          <h2 class="display">{t.battlebots.title}</h2>
+          {t.battlebots.text.map((text) => (
+            <p>{text}</p>
+          ))}
+          <a class="button on-yellow" href={routes.blog[lang]}>
+            {t.battlebots.link}
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="backdrop electronics">
+      <Image src={followLine} alt="" layout="full-width" />
+      <div class="container half" data-reveal="left">
+        <h2 class="display">{t.electronics.title}</h2>
+        <p>{t.electronics.text}</p>
+        <a class="button" href={routes.electronics[lang]}>
+          {t.electronics.link}
+        </a>
+      </div>
+    </section>
+
+    <section class="yellow duck">
+      <Image src={workshop} alt="" layout="full-width" />
+      <div class="container two">
+        <div class="mascot" data-reveal="left">
+          <Image src={duck} alt={t.duck.photo} width={220} />
+          <h2>{t.duck.title}</h2>
+          <p>
+            <a href="https://www.instagram.com/mano.duck/" rel="noopener">
+              Instagram
+            </a>
+            <a href="https://www.facebook.com/duckbolado/" rel="noopener">
+              Facebook
+            </a>
+          </p>
+        </div>
+        <div class="count" data-reveal="right">
+          <h2>{t.robotCount}</h2>
+          <p>
+            <strong>{wins}</strong> {t.wins}
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="backdrop team">
+      <Image src={team} alt="" layout="full-width" />
+      <div class="container half" data-reveal="left">
+        <h2>{t.team.title}</h2>
+        <a class="button" href={routes.members[lang]}>
+          {t.team.link}
+        </a>
+      </div>
+    </section>
+
+    <div class="container three">
+      <section data-reveal="left">
+        <h2 class="display">{t.about.title}</h2>
+        <p>{t.about.text}</p>
+        <Image src={scorpion} alt={t.about.scorpion} width={360} />
+      </section>
+      <section data-reveal="up">
+        <h2 class="display">{t.join.title}</h2>
+        <p>{t.join.text}</p>
+        <Image src={celebration} alt={t.join.photo} width={360} />
+        <p>
+          <a class="button" href={routes.about[lang]}>
+            {t.join.link}
+          </a>
+        </p>
+      </section>
+      <section data-reveal="right">
+        <h2 class="display">{t.origin.title}</h2>
+        <Image src={dragon} alt={t.origin.photo} width={360} />
+        <p>{t.origin.text}</p>
+      </section>
+    </div>
+
+    <section class="video">
+      <div class="container prose center" data-reveal="up">
+        <h2 class="display">{t.videos.title}</h2>
+        <YouTube url="https://www.youtube.com/watch?v=sUcruTsOyXc" label={t.videos.label} />
+        <a class="button" href={site.social[2].url} rel="noopener">
+          {t.videos.link}
+        </a>
+      </div>
+    </section>
+
+    <section class="container center countries">
+      <Image class="map-bg" src={worldMap} alt="" layout="full-width" />
+      <ul class="gallery">
+        {gallery.map((image) => (
+          <li class="shrink">
+            <Image src={image} alt={t.galleryAlt} width={280} />
+          </li>
+        ))}
+      </ul>
+      <div class="world">
+        <div class="pitch" data-reveal="up">
+          <h2>{t.countries.title}</h2>
+          <p>{t.countries.text}</p>
+          <a class="button" href="#contact">
+            {t.countries.link}
+          </a>
+        </div>
+        {maps.map((image, index) => (
+          <Image class="map" src={image} alt={t.countries.names[index]!} width={360} />
+        ))}
+      </div>
+    </section>
+
+    {posts.length > 0 && (
+      <section class="container">
+        <h2 class="center">{t.latest}</h2>
+        <ul class="grid">
+          {posts.map((post) => (
+            <PostCard post={post} lang={lang} level="h3" />
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
+</Base>
+
+<style>
+  .home {
+    overflow-x: clip;
+    padding-bottom: 1rem;
+  }
+
+  section,
+  .three {
+    margin-bottom: 3rem;
+  }
+
+  .hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    min-height: 100svh;
+    margin: 0;
+    padding: var(--header-height) 1rem 2rem;
+    text-align: center;
+  }
+
+  .hero h1 {
+    width: min(26rem, 80vw);
+    margin: 0;
+  }
+
+  .hero p {
+    font-size: clamp(1.1rem, 3.5vw, 1.7rem);
+    font-weight: 700;
+  }
+
+  .display {
+    text-transform: uppercase;
+    font-size: clamp(1.8rem, 5vw, 2.7rem);
+  }
+
+  .center {
+    text-align: center;
+  }
+
+  .yellow {
+    --link: #000;
+    position: relative;
+    margin: 0;
+    padding-block: 3rem;
+    background: var(--yellow);
+    color: var(--black);
+  }
+
+  .backdrop {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 26rem;
+    margin: 0;
+    padding-block: 3rem;
+  }
+
+  /* Decorative artwork behind a section. */
+  .dragon > :global(img),
+  .duck > :global(img),
+  .backdrop > :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .dragon > :global(img) {
+    object-position: left;
+  }
+
+  .team > :global(img) {
+    object-position: right;
+  }
+
+  .half,
+  .two {
+    position: relative;
+  }
+
+  .half > * {
+    max-width: 30rem;
+  }
+
+  .dragon .half {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 50%;
+  }
+
+  .button.on-yellow {
+    background: var(--black);
+    border-color: var(--black);
+    color: #fff;
+  }
+
+  .two {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    align-items: center;
+  }
+
+  .mascot {
+    justify-self: start;
+    padding: 1rem;
+    border-radius: var(--radius);
+    background: rgb(0 0 0 / 0.75);
+    color: #fff;
+    text-align: center;
+  }
+
+  .mascot a {
+    margin-inline: 0.5rem;
+    color: var(--yellow);
+  }
+
+  .count {
+    text-align: right;
+    text-transform: uppercase;
+  }
+
+  .count strong {
+    font-size: 2rem;
+  }
+
+  .three {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    margin-top: 3rem;
+  }
+
+  .countries {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .countries :global(.map-bg) {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+  }
+
+  .gallery {
+    display: grid;
+    gap: var(--gap);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    align-items: center;
+    margin: 0 0 2rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* Section heights follow the original page, which fills most of the screen. */
+  .categories {
+    align-content: center;
+    align-items: center;
+    min-height: min(40rem, 90svh);
+    margin-block: 0;
+  }
+
+  .categories > :nth-child(2) {
+    padding-bottom: 2rem;
+  }
+
+  .yellow,
+  .backdrop {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    min-height: min(41rem, 90svh);
+  }
+
+  .yellow > .container,
+  .backdrop > .container {
+    width: min(100% - 2rem, var(--container));
+  }
+
+  .team {
+    min-height: min(57rem, 100svh);
+  }
+
+  .three {
+    padding-block: 4rem;
+  }
+
+  .video {
+    display: grid;
+    align-content: center;
+    min-height: min(36rem, 90svh);
+  }
+
+  .world {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    place-items: center;
+    margin-block: 2rem;
+  }
+
+  .pitch {
+    grid-column: 1 / -1;
+  }
+
+  .world :global(.map) {
+    max-width: min(100%, 20rem);
+  }
+
+  @media (min-width: 1025px) {
+    .world {
+      grid-template-columns: 1fr minmax(0, 26rem) 1fr;
+      min-height: 52rem;
+    }
+
+    .pitch {
+      grid-area: 1 / 2 / span 2;
+    }
+
+    .world :global(.map:nth-of-type(1)) {
+      grid-area: 1 / 1;
+    }
+
+    .world :global(.map:nth-of-type(2)) {
+      grid-area: 1 / 3;
+    }
+
+    .world :global(.map:nth-of-type(3)) {
+      grid-area: 2 / 1;
+    }
+
+    .world :global(.map:nth-of-type(4)) {
+      grid-area: 2 / 3;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero h1 {
+      animation: appear 1.25s both;
+    }
+  }
+
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .dragon > :global(img) {
+      position: static;
+      height: 14rem;
+    }
+
+    .dragon {
+      padding-top: 0;
+    }
+
+    .dragon .half {
+      padding-left: 0;
+    }
+
+    .team,
+    .electronics {
+      justify-content: flex-end;
+    }
+
+    .team > :global(img) {
+      opacity: 0.4;
+    }
+
+    .count {
+      text-align: left;
+    }
+  }
+</style>

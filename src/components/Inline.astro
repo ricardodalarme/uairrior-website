@@ -1,0 +1,12 @@
+---
+// Renders the only inline markup content may use: [label](url) and **bold**. Everything else is escaped text.
+const { text } = Astro.props as { text: string };
+const parts = text.split(/(\[[^\]]+\]\((?:https:\/\/|\/)[^)\s]*\)|\*\*[^*]+\*\*)/).filter(Boolean);
+---
+
+{parts.map((part) => {
+  const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+  if (link) return <a href={link[2]}>{link[1]}</a>;
+  if (part.startsWith('**')) return <strong>{part.slice(2, -2)}</strong>;
+  return part;
+})}

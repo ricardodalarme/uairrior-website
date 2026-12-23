@@ -1,0 +1,69 @@
+---
+interface Props {
+  url: string;
+  label: string;
+}
+const { url, label } = Astro.props;
+const parsed = new URL(url);
+const id = parsed.hostname === 'youtu.be' ? parsed.pathname.slice(1) : parsed.searchParams.get('v');
+const list = parsed.searchParams.get('list');
+const embed = id && `https://www.youtube-nocookie.com/embed/${id}?autoplay=1${list ? `&list=${list}` : ''}`;
+---
+
+{/* Without JavaScript this is a normal link to YouTube; nothing is requested from YouTube until clicked. */}
+<a class="video" href={url} data-embed={embed} data-title={label} rel="noopener">
+  <span class="play" aria-hidden="true">
+    ▶
+  </span>
+  <span>{label}</span>
+</a>
+
+<script>
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('a.video[data-embed]')) {
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = link.dataset.embed!;
+      frame.title = link.dataset.title!;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.className = 'video-frame';
+      link.replaceWith(frame);
+      frame.focus();
+    });
+  }
+</script>
+
+<style>
+  .video {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-block: 1rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--black);
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .play {
+    display: grid;
+    place-items: center;
+    width: 4rem;
+    height: 2.75rem;
+    border-radius: 0.75rem;
+    background: #c4161c;
+  }
+
+  :global(.video-frame) {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    margin-block: 1rem;
+  }
+</style>

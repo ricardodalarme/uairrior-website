@@ -1,0 +1,61 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import PageTitle from '../components/PageTitle.astro';
+import { routes, type Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import Base from '../layouts/Base.astro';
+
+const { lang } = Astro.props as { lang: Lang };
+const ui = useUi(lang);
+const members = (await getCollection('members')).sort((a, b) => a.data.order - b.data.order);
+const areas = ['management', 'electronics', 'mechanics'] as const;
+const description = lang === 'en' ? 'The people who make up Uai!rrior.' : 'As pessoas que formam a Uai!rrior.';
+---
+
+<Base lang={lang} title={ui.nav.members} description={description} alternates={routes.members}>
+  <PageTitle title={ui.nav.members} />
+  <div class="container">
+    {areas.map((area) => (
+      <section aria-labelledby={area}>
+        <h2 id={area}>{ui.areas[area]}</h2>
+        <ul class="grid">
+          {members
+            .filter((member) => member.data.area === area)
+            .map(({ data }) => (
+              <li class="card shrink">
+                {data.photo && <Image src={data.photo} alt="" width={420} />}
+                <div class="card-body">
+                  <h3>{data.name ?? ui.teamMember}</h3>
+                  <p>
+                    {ui.joined} <strong>{data.joined}</strong>
+                  </p>
+                </div>
+              </li>
+            ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  h2 {
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    background: #545454;
+    color: #fff;
+    text-align: center;
+  }
+
+  .card {
+    text-align: center;
+  }
+
+  strong {
+    padding: 0 0.5rem;
+    border-radius: 3px;
+    background: var(--yellow);
+    color: var(--black);
+  }
+</style>

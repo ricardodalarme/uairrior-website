@@ -1,0 +1,63 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import type { Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+import Inline from './Inline.astro';
+import YouTube from './YouTube.astro';
+
+interface Props {
+  blocks: CollectionEntry<'posts'>['data'] extends { en?: { body: infer B } | undefined } ? B : never;
+  lang: Lang;
+  /** Used to describe images that have no description of their own. */
+  context: string;
+}
+const { blocks, lang, context } = Astro.props;
+const ui = useUi(lang);
+---
+
+{blocks.map((block) => {
+  switch (block.type) {
+    case 'paragraph':
+      return (
+        <p>
+          <Inline text={block.text} />
+        </p>
+      );
+    case 'heading':
+      return block.level === 2 ? <h2>{block.text}</h2> : <h3>{block.text}</h3>;
+    case 'list':
+      return (
+        <ul>
+          {block.items.map((item) => (
+            <li>
+              <Inline text={item} />
+            </li>
+          ))}
+        </ul>
+      );
+    case 'image':
+      return (
+        <figure>
+          <Image src={block.src} alt={block.alt || context} width={Math.min(768, block.src.width)} />
+          {block.caption && <figcaption>{block.caption}</figcaption>}
+        </figure>
+      );
+    case 'video':
+      return (
+        <YouTube url={`https://www.youtube.com/watch?v=${block.youtubeId}`} label={`${ui.playVideo}: ${context}`} />
+      );
+  }
+})}
+
+<style>
+  figure {
+    margin: 1.5rem 0;
+    text-align: center;
+  }
+
+  figcaption {
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+</style>

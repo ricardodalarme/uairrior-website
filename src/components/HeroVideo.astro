@@ -1,0 +1,100 @@
+---
+import { Image } from 'astro:assets';
+import poster from '../assets/images/site/hero-poster.webp';
+import av1 from '../assets/video/hero-av1.mp4?url';
+import h264 from '../assets/video/hero.mp4?url';
+import type { Lang } from '../i18n/routes';
+import { useUi } from '../i18n/ui';
+
+const { lang } = Astro.props as { lang: Lang };
+const { background } = useUi(lang);
+---
+
+<div class="backdrop">
+  <Image src={poster} alt="" layout="full-width" priority />
+  {/* Decorative and silent, so it needs no captions. Nothing is downloaded until it starts. */}
+  <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+    <source src={av1} type='video/mp4; codecs="av01.0.05M.08"' />
+    <source src={h264} type="video/mp4" />
+  </video>
+</div>
+<button type="button" class="playback" data-play={background.play} data-pause={background.pause} hidden></button>
+
+<script>
+  const video = document.querySelector<HTMLVideoElement>('.backdrop video');
+  const button = document.querySelector<HTMLButtonElement>('button.playback');
+
+  if (video && button) {
+    const label = () => {
+      button.textContent = video.paused ? '▶' : '❚❚';
+      button.setAttribute('aria-label', (video.paused ? button.dataset.play : button.dataset.pause)!);
+    };
+    // Autoplay can be refused; the poster then stays and the button still works.
+    const play = () => video.play().catch(label);
+
+    video.muted = true;
+    video.addEventListener('playing', () => video.classList.add('ready'));
+    video.addEventListener('play', label);
+    video.addEventListener('pause', label);
+    button.addEventListener('click', () => (video.paused ? play() : video.pause()));
+    button.hidden = false;
+    label();
+
+    const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    const calm = matchMedia('(prefers-reduced-motion: reduce), (max-width: 767px)').matches || saveData;
+    // After the page has loaded, so the video does not delay the content.
+    const start = () => {
+      if (!calm) play();
+    };
+    if (document.readyState === 'complete') start();
+    else addEventListener('load', start, { once: true });
+  }
+</script>
+
+<style>
+  .backdrop {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    overflow: hidden;
+    background: var(--black);
+  }
+
+  .backdrop :global(img),
+  video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  video {
+    opacity: 0;
+  }
+
+  video:global(.ready) {
+    opacity: 1;
+  }
+
+  /* Darkens the picture so the text over it stays readable. */
+  .backdrop::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 0.6);
+  }
+
+  .playback {
+    position: absolute;
+    right: 1rem;
+    bottom: 1rem;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid rgb(255 255 255 / 0.6);
+    border-radius: 50%;
+    background: rgb(0 0 0 / 0.6);
+    color: #fff;
+    cursor: pointer;
+  }
+</style>

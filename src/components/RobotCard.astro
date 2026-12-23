@@ -1,0 +1,53 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import logo from '../assets/images/site/logo.webp';
+import { robotPath, type Lang } from '../i18n/routes';
+
+interface Props {
+  robot: CollectionEntry<'robots'>;
+  lang: Lang;
+}
+const { robot, lang } = Astro.props;
+const { name, group, hasPage, weightClass, year, photo } = robot.data;
+const label = group === 'retired' && year ? `${name} (${year.slice(0, 4)})` : name;
+const weightKey = weightClass?.en
+  .split('(')[0]!
+  .toLowerCase()
+  .replace(/\d+\s*kg/, '')
+  .replace(/[^a-z]/g, '');
+---
+
+<li class="card" data-weight={weightKey} data-weight-label={weightClass?.[lang].split('(')[0]!.trim()}>
+  {photo ? (
+    <Image src={photo} alt="" width={420} />
+  ) : (
+    <div class="placeholder">
+      <Image src={logo} alt="" width={160} />
+    </div>
+  )}
+  <div class="card-body">
+    <h3>{hasPage ? <a href={robotPath(lang, robot.id)}>{label}</a> : label}</h3>
+    {weightClass && <p>{weightClass[lang]}</p>}
+  </div>
+</li>
+
+<style>
+  .card {
+    text-align: center;
+  }
+
+  .placeholder {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 3 / 2;
+    background: #cdd5dc;
+  }
+
+  .placeholder :global(img) {
+    width: 55%;
+    aspect-ratio: auto;
+    opacity: 0.35;
+    filter: grayscale(1);
+  }
+</style>
