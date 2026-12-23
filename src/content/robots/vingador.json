@@ -1,0 +1,84 @@
+{
+  "name": "Vingador",
+  "group": "retired",
+  "order": 27,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2005",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "vertical spinner​",
+    "pt": "vertical spinner​"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=u5SL2BaRSZA"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Vingador initial idea was to build an electric weapon robot. However, after great debates and studies by the team, it was noticed the unfeasibility of the original project. It was then that the idea of migrating to an internal combustion motor became real. With this, it was also possible to increase the diameter of the vertical impact saw."
+      },
+      {
+        "type": "paragraph",
+        "text": "For the first Winter Challenge, Vingador was designed to have two weapons: a vertical steel disk of approximately half a meter in diameter, and a horizontal impact propeller to enable attack in all directions and directions. The weapons could be used one at a time depending on the opponent robot; after all, the weight of the category did not support both weapons in the same robot."
+      },
+      {
+        "type": "paragraph",
+        "text": "For ENECA, held in October 2005, the Vingador went through some changes. Its disc was remodeled, now having three teeth that are born directly from the anterior tooth, having its resistance amplified. The propeller was abandoned, since Crápula was developed for the same event."
+      },
+      {
+        "type": "paragraph",
+        "text": "After the conquest of the fourth place in ENECA 2005, the robot was improved and, since then, in all the events in which it participated, the project was highlighted, drawing attention from children to engineers, all fascinated by the power that Vingador has. This was the most outstanding project of the team during the period in which it competed, participating not only in competitions but also in many events throughout Brazil."
+      },
+      {
+        "type": "paragraph",
+        "text": "The name Vingador appeared soon after the end of the 2004 war, during the ENECA in Ouro Preto – MG. The idea was to get revenge on the Cyclone robot of PUC-RJ, which defeated our old robot Chromus 2.0. The revenge was held when Vingador, in the Winter Challenge 2005, ripped one of the wheels of the robot of PUC-RJ. Its logo was inspired by the character Vingador of the Dragon Cave design."
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to obtain the entire mechanical body of the robot with a single piece, a 7075-T6 aluminum block was machined, the same material being used for the disc body, a characteristic that is resistant to fractures, since the suffered impact dissipates throughout the body evenly."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A ideia inicial do Vingador era construir um robô de arma elétrica. Porém, após grandes debates e estudos da equipe, notou-se a inviabilidade do projeto original. Foi então que a ideia de migrar para um motor a combustão interna tornou-se real. Com isso, também foi possível aumentar o diâmetro da serra vertical de impacto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para o primeiro Winter Challenge, o Vingador foi projetado para possuir duas armas: um disco vertical de aço de aproximadamente meio metro de diâmetro, e uma hélice horizontal de impacto para possibilitar o ataque em todos os sentidos e direções. As armas podiam ser utilizadas uma por vez dependendo do robô adversário; afinal, o peso da categoria não suportava as duas armas em um mesmo robô."
+      },
+      {
+        "type": "paragraph",
+        "text": "Já para o ENECA, realizado em outubro de 2005, o Vingador passou por algumas alterações. Seu disco foi remodelado, possuindo agora três dentes que nascem diretamente do dente anterior, tendo sua resistência amplificada. A hélice foi abandonada, já que o Crápula fora desenvolvido para o mesmo evento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Após a conquista do quarto lugar no ENECA 2005, o robô foi aprimorado e, deste então, em todos os eventos dos quais participou, o projeto foi destaque, chamando a atenção desde crianças até de engenheiros, todos fascinados pelo poder que o Vingador possui. Este foi o projeto de maior destaque da equipe durante o período em que competiu, participando não só de competições como também de muitos eventos pelo Brasil todo."
+      },
+      {
+        "type": "paragraph",
+        "text": "O nome Vingador surgiu logo após o final da guerra de 2004, durante o ENECA em Ouro Preto – MG. A ideia era se vingar do robô Ciclone da PUC-RJ, o qual derrotou nosso antigo robô Chromus 2. A vingança foi realizada quando o Vingador, no Winter Challenge 2005, arrancou uma das rodas do robô da PUC-RJ. Sua logomarca foi inspirada no personagem Vingador do desenho Caverna do Dragão."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2005",
+      "competition": "Winter Challenge",
+      "position": "2º"
+    },
+    {
+      "year": "2005",
+      "competition": "ENECA",
+      "position": "4º"
+    }
+  ]
+}

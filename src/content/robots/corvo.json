@@ -1,0 +1,11 @@
+{
+  "name": "Corvo",
+  "group": "autonomous",
+  "order": 18,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Mini-sumo (500g)",
+    "pt": "Mini-sumo rc (500g)"
+  },
+  "photo": "../../assets/images/robots/corvo.webp"
+}

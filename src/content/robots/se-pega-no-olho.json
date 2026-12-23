@@ -1,0 +1,22 @@
+{
+  "name": "Se pega no Olho",
+  "group": "retired",
+  "order": 50,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Sumo radiocontrolled 3kg",
+    "pt": "Sumo radiocontrolled 3kg"
+  },
+  "year": "2019",
+  "category": {
+    "en": "Radiocontrolled sumo (6,6lb)",
+    "pt": "Sumo radiocontrolado (3kg)"
+  },
+  "type": {
+    "en": "Sumo",
+    "pt": "Sumo"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=37bIZQ8kyh4"
+  ]
+}

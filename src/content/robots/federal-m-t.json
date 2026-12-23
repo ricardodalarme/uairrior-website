@@ -1,0 +1,167 @@
+{
+  "name": "Federal M.T.",
+  "group": "combat",
+  "order": 11,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Lightweight (27,2kg)",
+    "pt": "Lightweight (27,2kg)"
+  },
+  "year": "2012",
+  "category": {
+    "en": "Lightweight (60lb)",
+    "pt": "Lightweight (27,2kg)"
+  },
+  "type": {
+    "en": "Vertical Spinner",
+    "pt": "Vertical Spinner"
+  },
+  "photo": "../../assets/images/robots/federal-m-t.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=mKgrMxhoGnU&list=PLows0bbM74oLli4v4F5ybQvdHNNwV1QeG"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Our Federal M.T. was created in 2012 as an innovative and aggressive project, with the objective of representing the Uai! rrior Team in a new category, Lightweight (60lb)."
+      },
+      {
+        "type": "paragraph",
+        "text": "The name, Federal M.T., was a way of honoring Unifei – Federal University of Itajubá and our honorable Marita Tavares, president of the Association of Graduates of UNIFEI in 2012, who supported us during the difficulties we faced at Robogames 2011."
+      },
+      {
+        "type": "paragraph",
+        "text": "With a very aggressive style, it showed the perfect union of a wedge, for better defense, and two discs, to further elevate the impact, being meticulously designed."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2018:"
+      },
+      {
+        "type": "paragraph",
+        "text": "After the 2017 Robogames, there was a need for a more consolidated light than version 4.0 of Federal MT. Too much machining of new parts due to defects that were not easy to solve, it was then decided that a new lightweight design would be necessary."
+      },
+      {
+        "type": "paragraph",
+        "text": "After years of struggle, its third version was retired in 2017 (the differences between its previous versions were related to wheels and its AR 500 front), and for the URC of that same year its fourth version was born, completely reformulated structurally. At the end of the same year there was a need for innovation in the internal components of the robot, so the fifth version of the Federal MT was born, totally reformulated with brushless motors, and thoroughly inspired by the team’s Middleweight, the General robot."
+      },
+      {
+        "type": "paragraph",
+        "text": "In the drive system, Scorpion 4035 – 250 KV motors were used and the weapon used the Scorpion 4530 – 500 KV, extremely reliable motors with a high power / weight ratio. Its structure is still made of AA 7075 – T6, and the front being of AR500, maintaining the same initial concept, however, perfecting some details of the project."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O nosso robô Federal M.T. foi criado em 2012 como um projeto inovador e agressivo, com o objetivo de representar a Equipe Uai!rrior em uma nova categoria, a Lightweight (até 27,2 kg)."
+      },
+      {
+        "type": "paragraph",
+        "text": "O nome, Federal M.T., foi um modo de homenagearmos a[Unifei – Universidade Federal de Itajubá](https://www.facebook.com/universidadefederaldeitajuba/?__tn__=K-R&eid=ARC9HvwbkqDL7ftoTBlgAysE-sF04vVnI5RRmbQ3HgfoFyuED5RnXFryHzXYYmiR6XararF1BUqSItJL&fref=mentions&__xts__%5B0%5D=68.ARA0fRuhQmayb0YdBBCl1W6hIckn1aXm3nWikkqEneXaZW7du-8kmDMY6JibnXtTSY8qPfeUPwNhT9nERWB8cUaiNoeNOu66H1iJiemjHnMqnCmxi0goKjl47HnpGJdOhy1VnphV9f1yaQZTTutfNZeiuAtEST9JNJgSDwPPWXSQ3EmBxE0UqielMK45APNk46yCs9I5Ke66yK6g4Z9CMEi6UvCM9wK-mLCrNJ2TwCTNg460lLRYtkRbQDJXGG5BLa80sWEoXogRYZBGU4CyOs1-PmRyJjDqEu3kVaVTYR7QJU09u7FcfU5X7fBpmx5FQH_FWyYZXoDAgekj9UpICY8mwA) e a nossa honrosa Marita Tavares, presidenta da Associação dos Diplomados da UNIFEI no ano de 2012, que nos apoiou durante as dificuldades que enfrentamos na Robogames de 2011."
+      },
+      {
+        "type": "paragraph",
+        "text": "Com um estilo bem agressivo, mostrou a perfeita união de uma rampa, para melhor defesa, e dois discos, para elevar ainda mais o impacto, sendo minuciosamente projetado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2018:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Após a Robogames de 2017 notou-se a necessidade de um light mais consolidado que a versão 4.0 do Federal MT. Demasiada usinagem de peças novas devido a defeitos que não eram fáceis de serem resolvidos, decidiu-se então que seria necessário um novo projeto de lightweight."
+      },
+      {
+        "type": "paragraph",
+        "text": "Após anos de luta, a sua terceira versão foi aposentada em 2017 (as diferenças entre suas versões anteriores eram relacionadas a rodas e sua frente de AR 500), e para a URC deste mesmo ano nasceu sua quarta versão, totalmente reformulada estruturalmente. No final do mesmo ano viu-se a necessidade de inovação também nos componentes internos do robô, portanto nascia ai a quinta versão do Federal MT, totalmente reformulado com motores brushless, e minuciosamente inspirado no Middleweight da equipe, o robô General."
+      },
+      {
+        "type": "paragraph",
+        "text": "Na locomoção foram utilizados os motores Scorpion 4035 – 250 KV e na arma se utilizou o Scorpion 4530 – 500 KV, motores extremamente confiáveis e com uma alta relação potência/peso. Sua estrutura ainda é feita de AA 7075 – T6, e a frente sendo de AR500, mantendo o mesmo conceito inicial, porém, aperfeiçoando alguns detalhes do projeto."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2012",
+      "competition": "Summer Challenge",
+      "position": "1º"
+    },
+    {
+      "year": "2013",
+      "competition": "RoboGames",
+      "position": "1º"
+    },
+    {
+      "year": "2013",
+      "competition": "Winter Challenge",
+      "position": "1º"
+    },
+    {
+      "year": "2014",
+      "competition": "Winter Challenge",
+      "position": "1º"
+    },
+    {
+      "year": "2015",
+      "competition": "SubMarino URC",
+      "position": "1º"
+    },
+    {
+      "year": "2015",
+      "competition": "RoboGames",
+      "position": "2º"
+    },
+    {
+      "year": "2015",
+      "competition": "Winter Challenge",
+      "position": "1º"
+    },
+    {
+      "year": "2015",
+      "competition": "Summer Challenge",
+      "position": "1º"
+    },
+    {
+      "year": "2016",
+      "competition": "RoboGames",
+      "position": "1º"
+    },
+    {
+      "year": "2017",
+      "competition": "URC Campus Party",
+      "position": "2º"
+    },
+    {
+      "year": "2017",
+      "competition": "RoboGames",
+      "position": "2º"
+    },
+    {
+      "year": "2017",
+      "competition": "URC Comic Con",
+      "position": "2º"
+    },
+    {
+      "year": "2018",
+      "competition": "RoboGames",
+      "position": "1º"
+    },
+    {
+      "year": "2018",
+      "competition": "Winter Challenge XIV",
+      "position": "1°"
+    },
+    {
+      "year": "2019",
+      "competition": "Winter Challenge XV",
+      "position": "1°"
+    },
+    {
+      "year": "2019",
+      "competition": "HackTudo",
+      "position": "2°"
+    }
+  ]
+}

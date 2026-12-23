@@ -1,0 +1,56 @@
+{
+  "name": "Uai!",
+  "group": "retired",
+  "order": 30,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2002",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Sharp point",
+    "pt": "Ponta afiada"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "In the early editions of the Robot War, the competition itself was between the teams, not between the robots themselves. In this way, the number of robots that a team could have was unlimited, and for a round any one of the robots could be chosen, and points were counted for the team, not for the robot. So the team with the most victories was considered champion regardless of the robot used."
+      },
+      {
+        "type": "paragraph",
+        "text": "So Uai! was developed! to compete with the Chromus (main robot) in the 2nd Robot War, headquartered at Unicamp. This project consisted of a structure made with molded steel plates that covered the entire robot, with a fixed impact tip in front of the robot that had the purpose of tearing the carcass of the opposing robot and an extremely robust drive system that allowed it to push the opponents."
+      },
+      {
+        "type": "paragraph",
+        "text": "Uai! can be, together with Scorpion and Chromus, considered a pioneer in the Brazilian Robot War."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Nas primeiras edições da Guerra de Robôs, a competição em si era entre as equipes, e não entre os robôs propriamente ditos. Desse modo, era ilimitado o número de robôs que uma equipe poderia possuir, e para um round poderia ser escolhido qualquer um dos robôs, e os pontos eram contabilizados para a equipe, e não para o robô. Então era considerada campeã a equipe que tivesse mais vitórias independente do robô utilizado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sendo assim foi desenvolvido o robô UAI! para competir junto com o robô Chromus (robô principal) na 2ª Guerra de Robôs, sediada na Unicamp. Este projeto consistia de uma estrutura feita com chapas de aço moldado que cobriam todo o robô, com uma ponta de impacto fixa na frente do robô que tinha como finalidade dilacerar a carcaça dos robôs adversários e um sistema de locomoção extremamente robusto que permitia empurrar os robôs adversários."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Uai! pode ser, juntamente com Scorpion e Chromus, considerado um pioneiro na Guerra de Robôs do Brasil."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2002",
+      "competition": "ENECA",
+      "position": "1º"
+    }
+  ]
+}

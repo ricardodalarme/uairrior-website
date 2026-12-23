@@ -1,0 +1,43 @@
+{
+  "date": "2019-04-16",
+  "pt": {
+    "slug": "iron-cup-2019",
+    "title": "Iron Cup 2019",
+    "excerpt": "A IronCup é um evento de competição de robôs que ocorre todos os anos na cidade de Santa Rita do Sapucaí – MG, no Campus do INATEL. O evento está crescendo…",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A IronCup é um evento de competição de robôs que ocorre todos os anos na cidade de Santa Rita do Sapucaí – MG, no Campus do INATEL. O evento está crescendo a cada ano que passa, e diversas modalidades já participam da competição."
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre os dias 8 e 10 de março a Uai!rrior participou de um dos maiores eventos de robótica do país, a IronCup, foram dias de muita vibração e emoção para todos os membros, muito trabalho e dedicação envolvidos fizeram com que nossa equipe conquistasse o ouro na categoria AntWeight (454g) com o nosso querido Bacon em uma final emocionante contra o robô CrazyBull, do INATEL!"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/iron-cup-2019.webp",
+        "alt": "Foto das equipes na Iron Cup 2019",
+        "caption": "Foto das equipes na Iron Cup 2019"
+      },
+      {
+        "type": "paragraph",
+        "text": "Não é a toa que a equipe vem crescendo cada vez mais, tanto no combate quanto autônomos, tentamos evoluir cada vez mais e buscar novos desafios!"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para esta competição, levamos os robôs da categoria AntWeight(454g): Bacon e Colosso; BeetleWeight(1,36kg): Ricota, Martelinho e Ceifador; Sumô-lego: Legostoso; Mini-sumô: Besourinho. Teve muita torcida e muita garra da equipe para que todos os robôs ficassem com boas colocações no final."
+      },
+      {
+        "type": "paragraph",
+        "text": "Transmitimos todas as lutas ao vivo em nosso Facebook e Instagram! Não quer perder nossas competições? Siga-nos nas redes sociais!"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/iron-cup-2019-2.webp",
+        "alt": "Foto tirada durante a premiação, onde levamos o ouro com o robô Bacon",
+        "caption": "Foto tirada durante a premiação, onde levamos o ouro com o robô Bacon"
+      }
+    ]
+  },
+  "cover": "../../assets/images/posts/iron-cup-2019.webp"
+}

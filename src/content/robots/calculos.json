@@ -1,0 +1,177 @@
+{
+  "name": "Cálculos Team",
+  "group": "hockey",
+  "order": 15,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Hockey-pro (6,8kg)",
+    "pt": "Hockey-pro (6,8kg)"
+  },
+  "year": "2010",
+  "category": {
+    "en": "Hockey-Pro (15lb)",
+    "pt": "Hockey-Pro (6,8kg)"
+  },
+  "type": {
+    "en": "Hockey",
+    "pt": "Hockey"
+  },
+  "photo": "../../assets/images/robots/calculos.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=J8JKEuvyXfM&list=PLows0bbM74oL-E4TaNAfR1Dwmi4VR7y0n"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Uairrior is traditionally a team that assembles combat robots. This thinking has been in place since the beginning of competitions in Brazil, when Uairrior emerged and its participation began. In October 2009, however, this thought became a thing of the past with the entry of the team in other areas of the competitions."
+      },
+      {
+        "type": "paragraph",
+        "text": "It all started with the insertion of robot hockey category in Robocore competitions. After some competitions with an eye only to the category’s registrants, in 2009 the team finally decided to develop a new project and dive into this wing of the event."
+      },
+      {
+        "type": "paragraph",
+        "text": "After the 5th Winter Challenge, in July 2009, there were only three months left for the team’s next participation in competitions. Enough time to design three brand new robots and get the idea of hockey team off the ground? Nobody knew how to answer for sure, but everyone was excited enough to try. And, in that excitement, three new projects were born."
+      },
+      {
+        "type": "paragraph",
+        "text": "The idea of the names Cálculo 1, Cálculo 2 and Cálculo 3, is due to an internal joke during the design of the robots; the university’s three calculus subjects “terrified” a good part of the team, as is common in engineering courses. The nervousness brought on hearing these names was enough of a joke to name the new trio of “monsters” from Uairrior."
+      },
+      {
+        "type": "paragraph",
+        "text": "Today we have five hockeys, three holders and two reserves. Cálculo 1, 2, 3, Numérico and G.A."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2019:"
+      },
+      {
+        "type": "paragraph",
+        "text": "In the year 2019, seeing the need for replacement, the newest hockey was designed, the E.D.O, this was the second project that had a structure adapted only for brushless motors, in addition to adding a small tower for the hockey to walk well. upside down, and it was a success, allowing the team to stay on the podium at Winter Challenge XV and HackTudo 2019. Currently the category of hockeys at Uairrior is one of those that hold the most titles, and not least, they are very well dimensioned projects and well-studied strategies."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A Uairrior é tradicionalmente uma equipe que monta robôs de combate. Esse pensamento vigora desde o início das competições no Brasil, quando surgiu a Uai!rrior e sua participação começou. Em outubro de 2009, porém, este pensamento tornou-se coisa do passado com a entrada da equipe em outras áreas das competições."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tudo começou com a inserção da categoria de hockey de robôs nas competições da Robocore. Após algumas competições apenas de olho nos inscritos da categoria, em 2009 a equipe resolveu finalmente desenvolver um novo projeto e mergulhar nesta ala do evento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Após o 5º Winter Challenge, em julho de 2009, restavam apenas três meses para a próxima participação da equipe em competições.Tempo suficiente para projetar três robôs novinhos e tirar a ideia do time de hockey do papel? Ninguém sabia responder ao certo, mas todos estavam empolgados o suficiente para tentar. E, nessa empolgação, deu-se a luz a três novos projetos."
+      },
+      {
+        "type": "paragraph",
+        "text": "A idéia dos nomes Cálculo 1, Cálculo 2 e Cálculo 3, deve-se a uma brincadeira interna durante o projeto dos robôs; as três disciplinas de cálculo da universidade “aterrorizaram” boa parte da equipe, como é comum nos cursos de engenharia. O nervoso trazido ao ouvir esses nomes foi a piada suficiente para nomear o novo trio de “monstros” da Uairrior."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hoje possuímos cinco hockeys, sendo três titulares e dois reservas. Cálculo 1, 2, 3, Numérico e o G.A."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2019:"
+      },
+      {
+        "type": "paragraph",
+        "text": "No ano de 2019, vendo a necessidade de substituição, foi projetado o mais novo hockey, o E.D.O, este foi o segundo projeto que contou com uma estrutura adaptada somente para motores brushless, além de adicionar uma pequena torre para que o hockey andasse bem de cabeça para baixo, e foi um sucesso, permitindo que a equipe se mantivesse no pódio na Winter Challenge XV e na HackTudo 2019. Atualmente a categoria de hockeys na Uairrior é uma das que detém a maior quantidade de títulos, e não é por menos, são projetos muito bem dimensionados e estratégias bem estudadas."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2019",
+      "competition": "Hacktudo",
+      "position": "1°"
+    },
+    {
+      "year": "2019",
+      "competition": "Winter Challenge XV",
+      "position": "1°"
+    },
+    {
+      "year": "2018",
+      "competition": "Hacktudo",
+      "position": "1°"
+    },
+    {
+      "year": "2018",
+      "competition": "Winter Challenge XIV",
+      "position": "3°"
+    },
+    {
+      "year": "2016",
+      "competition": "RoboGames",
+      "position": "2°"
+    },
+    {
+      "year": "2015",
+      "competition": "RoboGames",
+      "position": "1°"
+    },
+    {
+      "year": "2015",
+      "competition": "Winter Challenge XI",
+      "position": "1°"
+    },
+    {
+      "year": "2014",
+      "competition": "Winter Challenge X",
+      "position": "1°"
+    },
+    {
+      "year": "2013",
+      "competition": "Winter Challenge IX",
+      "position": "1°"
+    },
+    {
+      "year": "2013",
+      "competition": "RoboGames",
+      "position": "2°"
+    },
+    {
+      "year": "2012",
+      "competition": "Winter Challenge XIII",
+      "position": "1°"
+    },
+    {
+      "year": "2012",
+      "competition": "Summer Challenge II",
+      "position": "1°"
+    },
+    {
+      "year": "2012",
+      "competition": "Robo Games",
+      "position": "1°"
+    },
+    {
+      "year": "2011",
+      "competition": "Winter Challenge XII",
+      "position": "1°"
+    },
+    {
+      "year": "2011",
+      "competition": "Summer Challenge I",
+      "position": "2°"
+    },
+    {
+      "year": "2011",
+      "competition": "Robo Games",
+      "position": "1°"
+    },
+    {
+      "year": "2010",
+      "competition": "Winter Challenge XI",
+      "position": "1°"
+    },
+    {
+      "year": "2010",
+      "competition": "RoboGames",
+      "position": "2°"
+    }
+  ]
+}

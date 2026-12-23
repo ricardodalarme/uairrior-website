@@ -1,0 +1,61 @@
+{
+  "name": "3X4",
+  "order": 9,
+  "year": "–",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "With the reduction of the robot’s internal space, the need arose to adapt electronics that were smaller and controlled the motors efficiently and reliably. Therefore, several ways to reduce the circuit were evaluated and, among all, the one that best fit was to find a CI that would replace the H bridge. It and all its components are responsible for about 60% of the total size of the electronic board."
+      },
+      {
+        "type": "paragraph",
+        "text": "The H bridge is the electronic structure capable of reversing the motor’s direction of rotation, without having to reverse the polarity of the voltage source, in this case, the battery. Roughly speaking, this structure is composed of 4 keys operated in pairs, arranged similarly to the letter “H”, hence the name bridge H."
+      },
+      {
+        "type": "paragraph",
+        "text": "Upon research, an IC that was suitable for the current and operating voltage of the circuit, the MC33887, was found. In addition to having an H bridge internally, it has protection against current, voltage and temperature above nominal conditions. It is small and its encapsulation is 20-pin HSOP SMD, which makes the layout even smaller."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/3x4.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Following the specifications of the MC33887 datasheet and adapting it to the Uairrior control circuit, the circuit was designed and then the board layout. As the final size of the electronics was (35 × 46) mm, it was nicknamed “3 × 4 Electronics”."
+      },
+      {
+        "type": "paragraph",
+        "text": "In practice, this card worked as designed; driving two motors with a maximum output current of 5A. As an improvement for the next board, we are looking for a CI with greater current capacity, since this H Bridge technology has been tested and approved."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Com a diminuição do espaço interno do robô surgiu a necessidade de adaptar uma eletrônica que fosse menor e controlasse os motores com eficiência e confiabilidade. Diante disso, foram avaliadas várias formas de diminuir o circuito e, dentre todas, aquela que se ajustou melhor foi encontrar um CI que substituísse a ponte H. Ela e todos seus componentes são responsáveis por cerca de 60% do tamanho total da placa eletrônica."
+      },
+      {
+        "type": "paragraph",
+        "text": "A ponte H é a estrutura eletrônica capaz de inverter o sentido de rotação do motor, sem que seja necessário inverter a polaridade da fonte de tensão, no caso, a bateria. Grosso modo, esta estrutura é composta por 4 chaves acionadas em pares, dispostas de forma semelhante à letra “H”, daí o nome ponte H. Na figura abaixo seu esquemático simplificado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mediante pesquisa, foi achado um CI que se adequava à corrente e tensão de operação do circuito, o MC33887. Além de possuir internamente uma ponte H, ele possui proteção contra corrente, tensão e temperatura acima das condições nominais. Ele é pequeno e seu encapsulamento é HSOP SMD de 20 pinos, fato que torna a layout menor ainda. Abaixo o seu diagrama de blocos simplificado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seguindo as especificações do datasheet do MC33887 e adaptando-o para o circuito de controle Uairrior, o circuito foi projetado e, em seguida, o layout da placa. Como o tamanho final da eletrônica foi (35×46) mm, esta foi apelidada de “Eletrônica 3×4”."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/3x4.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Na prática, esta placa funcionou como projetado; acionando dois motores com uma corrente de saída máxima de 5A. Como melhoria para a próxima placa, buscamos um CI com maior capacidade de corrente, já que esta tecnologia de Ponte H foi testada e aprovada."
+      }
+    ]
+  }
+}

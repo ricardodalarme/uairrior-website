@@ -1,0 +1,61 @@
+{
+  "name": "Butcher",
+  "group": "retired",
+  "order": 40,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Hobbyweight (5,45kg/12lb)",
+    "pt": "Beetleweight (1,36kg/3lb)"
+  },
+  "year": "2007-2012",
+  "category": {
+    "en": "hobbyweight (12lb)",
+    "pt": "hobbyweight (5,44kg)"
+  },
+  "type": {
+    "en": "shell spinner",
+    "pt": "shell spinner"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Butcher robot (12lb) was the team’s first project in the Hobbyweight category, created in 2007. The idea that gained more notoriety was to build a tube shaped Spinner with some side teeth that amplify the damage on the opponent robots"
+      },
+      {
+        "type": "paragraph",
+        "text": "The robot tube was initially designed in a totally cylindrical shape, but with the course of the project the initial shape gained some curves and bumps, making it more compact."
+      },
+      {
+        "type": "paragraph",
+        "text": "The use of Butcher’s motor in the movement of the weapon, was an innovation compared to other robots in the same category. The Butcher’s motor was an innovation in relation to other robots in the same category, taking it to 2nd place in Winter Challenge 2009 and ENECA 2007."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O robô Butcher (5,44kg) foi o primeiro projeto da equipe na categoria Hobbyweight, criado em 2007. A ideia que ganhou mais notoriedade foi a de construir um Spinner em forma de tubo com alguns dentes laterais que amplifiquem os danos nos robôs adversários"
+      },
+      {
+        "type": "paragraph",
+        "text": "O tubo do robô foi inicialmente desenhado de forma totalmente cilíndrica, mas com o decorrer do projeto a forma inicial ganhou algumas curvas e abaulamentos, tornando-o mais compacto."
+      },
+      {
+        "type": "paragraph",
+        "text": "A utilização do motor do Butcher na movimentação da arma, foi uma inovação em relação aos outros robôs existentes na mesma categoria. , levando-o ao 2º lugar na Winter Challenge 2009 e no ENECA 2007."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2009",
+      "competition": "Winter Challenge",
+      "position": "2°"
+    },
+    {
+      "year": "2007",
+      "competition": "ENECA",
+      "position": "1º"
+    }
+  ]
+}

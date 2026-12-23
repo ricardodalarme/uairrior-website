@@ -1,0 +1,76 @@
+{
+  "name": "Legostoso",
+  "group": "autonomous",
+  "order": 20,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Sumo-lego (1kg)",
+    "pt": "Seguidor de linha"
+  },
+  "year": "2016",
+  "category": {
+    "en": "Sumo lego (2,2lb)",
+    "pt": "Sumo lego (1kg)"
+  },
+  "type": {
+    "en": "sumo lego",
+    "pt": "sumo lego"
+  },
+  "photo": "../../assets/images/robots/legostoso.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=begPOo-iIB8&list=PLows0bbM74oIYvhhMR9-qX9M_puPKKn0I"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "In mid-2015, a robot from the sumo-lego category, the Legostoso, was born."
+      },
+      {
+        "type": "paragraph",
+        "text": "Initially, everyone was impressed with the robot, since it was the first time in the team that an autonomous was developed without any type of sensor."
+      },
+      {
+        "type": "paragraph",
+        "text": "His first competition was at Robogames 2016, after two victories he was disqualified by the robot that won second place in the category."
+      },
+      {
+        "type": "paragraph",
+        "text": "In 2017 he participated in the Iron Cup, in Santa Rita do Sapucaí, in that event he won his first title reaching third place."
+      },
+      {
+        "type": "paragraph",
+        "text": "Since his creation he has participated in all competitions that have the category and, also, we are always studying new ways to re-invent and innovate in his strategies."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Em meados de 2015 nascia um robô da categoria sumô-lego, o Legostoso."
+      },
+      {
+        "type": "paragraph",
+        "text": "Inicialmente todos se impressionaram com o robô, uma vez que era a primeira vez, na equipe, que um autônomo foi desenvolvido sem qualquer tipo de sensor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sua primeira competição foi na Robogames 2016, após duas vitórias ele foi desclassificado pelo robô que conquistou o segundo lugar da categoria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Em 2017 ele participou da Iron Cup, em Santa Rita do Sapucaí, nesse evento ele conquistou o seu primeiro título alcançando o terceiro lugar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Desde sua criação ele vem participando de todas competições que possua a categoria e, também, estamos sempre estudando novos jeitos de re-inventar e inovar em suas estratégias."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2017",
+      "competition": "Iron Cup",
+      "position": "3°"
+    }
+  ]
+}

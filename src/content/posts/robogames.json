@@ -1,0 +1,68 @@
+{
+  "date": "2019-02-18",
+  "pt": {
+    "slug": "robogames",
+    "title": "RoboGames 2018",
+    "excerpt": "Entre os dias 27 e 29 de abril, a Equipe Uai!rrior participou da edição de 2018 da Robogames, competição mundial de robótica que ocorre anualmente em…",
+    "body": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "EQUIPE UAI!RRIOR É CAMPEÃ NO EVENTO MUNDIAL DE ROBÓTICA NOS EUA E CONQUISTA DOIS OUROS E UM BRONZE PARA O BRASIL."
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre os dias 27 e 29 de abril, a Equipe Uai!rrior participou da edição de 2018 da Robogames, competição mundial de robótica que ocorre anualmente em Pleasanton, localizada no estado da Califórnia, EUA."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/robogames.webp",
+        "alt": "General vs Mandii na final da RoboGames 2018 (Middleweight)",
+        "caption": "General vs Mandii na final da RoboGames 2018 (Middleweight)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Na Robogames, mais de 50 categorias entre robôs autônomos e radio-controlados são disputadas por indivíduos e equipes de robótica de diversas partes do globo. As transmissões ao vivo dos combates foram assistidas por milhares de pessoas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Após meses de “pré-guerra”, tempo de preparação e trabalhos que antecede às competições, 10 membros da Equipe embarcaram rumo à Califórnia. Nesse ano, a Uai!rrior levou cinco robôs de combate e um time de Hockeys para o evento, dos quais três obtiveram medalhas após batalhas e partidas emocionantes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Federal M.T. é ouro – LightWeight (27,2kg)"
+      },
+      {
+        "type": "paragraph",
+        "text": "General é ouro – Middleweight (54,5kg)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ricota é bronze – Beetleweight (1,36kg)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Na categoria Antweight (454g), apesar de não obter o pódio com o robô Colosso, muito aprendizado foi construído em cada luta."
+      },
+      {
+        "type": "paragraph",
+        "text": "O robô Recruta, da categoria Fairyweight (150g) também não obteve pódio, porém, sua participação na Robogames foi um marco para a Uai!rrior, pois se tratou do primeiro robô dessa categoria projetado pela Equipe."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/robogames-2.webp",
+        "alt": "Membros da equipe durante a premiação",
+        "caption": "Membros da equipe durante a premiação"
+      },
+      {
+        "type": "paragraph",
+        "text": "Em nosso vídeo highlights, ficam registrados os melhores momentos desse grande evento que foi fundamental para o crescimento pessoal dos membros e também para o aprendizado de toda Equipe."
+      },
+      {
+        "type": "video",
+        "youtubeId": "dmtbixtrkDI"
+      }
+    ]
+  },
+  "cover": "../../assets/images/posts/robogames.webp"
+}

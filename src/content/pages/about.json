@@ -1,0 +1,114 @@
+{
+  "en": {
+    "title": "About us",
+    "description": "The story of Uai!rrior, the UNIFEI robotics team, since 2001.",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Created in 2001, it is formed by a coordinating professor and several students from undergraduate courses in Control and Automation, Mechanics, Electrical, Computing, Production, Environmental, Administration courses, and others, all from the Federal University of Itajubá – UNIFEI."
+      },
+      {
+        "type": "paragraph",
+        "text": "The aim of the project is to develop machines for combat competitions between robots, in various modalities and with different objectives. The robots are developed from projects totally developed by the students and supervised by the professor, using all the infrastructure provided by the University and by the companies that support the project."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/site/story.webp",
+        "alt": "Former Uairrior Workshop",
+        "caption": "Former Uairrior Workshop"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/site/story-2.webp",
+        "alt": "FMB China",
+        "caption": "FMB China"
+      },
+      {
+        "type": "paragraph",
+        "text": "The team presents an extremely efficient working model where the members are divided into three areas: Management, Electronics and Mechanics."
+      },
+      {
+        "type": "paragraph",
+        "text": "The experience provided by participation in the Team is of great value for students, as it enables the development of new skills and the ability to solve problems in several areas, many of them different from what they would normally find in their courses and in the classroom."
+      },
+      {
+        "type": "paragraph",
+        "text": "Today, with the great demand of the market for professionals with dynamism, the project becomes an important extension of the faculty."
+      },
+      {
+        "type": "paragraph",
+        "text": "The development of skills such as group work, leadership (in the case of the leaders of each area and the team captain) and work under pressure, especially during competitions, is a major differential of the project in relation to the experience of the students involved and that builds a strong foundation for the future."
+      },
+      {
+        "type": "paragraph",
+        "text": "One of the strengths of the project is also to enable the student to work on projects that work with the latest technology, building a solid background for the engineer in training and making it possible to complete the degree with an added knowledge of significant importance in his career."
+      },
+      {
+        "type": "paragraph",
+        "text": "All this opportunity to learn makes the selection process for joining the project, normally carried out at the beginning of each year, be very disputed, valuing even more the work and dedication of the members who leave aside holidays and holidays in favor of research and from learning to fun."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/site/story-3.webp",
+        "alt": "Battlebots",
+        "caption": "Battlebots"
+      }
+    ]
+  },
+  "pt": {
+    "title": "Sobre",
+    "description": "A história da Uai!rrior, equipe de robótica da UNIFEI, desde 2001.",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Criada em 2001, é formada por um professor coordenador e vários alunos dos cursos de graduação nas engenharias de Controle e Automação, Mecânica, Elétrica, Computação, Produção, Ambiental, curso de Administração, e outros, todos da Universidade Federal de Itajubá – UNIFEI."
+      },
+      {
+        "type": "paragraph",
+        "text": "O intuito do projeto é desenvolver máquinas para competições de combate entre robôs, em várias modalidades e com diferentes objetivos. Os robôs são desenvolvidos a partir de projetos totalmente elaborados pelos estudantes e supervisionados pelo professor, utilizando toda a infra-estrutura cedida pela Universidade e pelas empresas que apoiam o projeto."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/site/story.webp",
+        "alt": "Oficina da Uairrior",
+        "caption": "Oficina da Uairrior"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/site/story-2.webp",
+        "alt": "FMB China",
+        "caption": "FMB China"
+      },
+      {
+        "type": "paragraph",
+        "text": "A equipe apresenta um modelo de funcionamento extremamente eficiente onde os integrantes são divididos em três áreas: Gestão, Eletrônica e Mecânica."
+      },
+      {
+        "type": "paragraph",
+        "text": "A experiência proporcionada pela participação na Equipe é de grande valor para os alunos, pois possibilita o desenvolvimento de novas habilidades e da capacidade de resolução de problemas em diversas áreas, muitas delas diferentes do que normalmente encontrariam em seus cursos e na sala de aula."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hoje, com a grande exigência do mercado por profissionais com dinamismo, o projeto se torna uma importante extensão da faculdade."
+      },
+      {
+        "type": "paragraph",
+        "text": "O desenvolvimento de habilidades como o trabalho em grupo, liderança (no caso dos líderes de cada área e do capitão da Equipe) e o trabalho sobre pressão, principalmente durante as competições, é um grande diferencial do projeto com relação à experiência dos alunos envolvidos e que constrói uma forte base para o futuro."
+      },
+      {
+        "type": "paragraph",
+        "text": "Um dos pontos fortes do projeto é, também, possibilitar ao aluno o trabalho em projetos que funcionam à base de tecnologia de ponta, construindo uma sólida bagagem ao engenheiro em formação e possibilitando já concluir a graduação com um conhecimento agregado de significativa importância em sua carreira."
+      },
+      {
+        "type": "paragraph",
+        "text": "Toda essa oportunidade de aprender faz com que o processo seletivo para ingresso no projeto, normalmente realizado no início de cada ano, seja bastante disputado, valorizando ainda mais o trabalho e a dedicação dos integrantes que deixam de lado férias e feriados em prol da pesquisa e do aprendizado aliado à diversão."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/site/story-4.webp",
+        "alt": "Battlebots",
+        "caption": "Battlebots"
+      }
+    ]
+  }
+}

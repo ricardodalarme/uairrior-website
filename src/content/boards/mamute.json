@@ -1,0 +1,40 @@
+{
+  "name": "Mamute",
+  "order": 0,
+  "year": "2012",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "In order to follow the evolution of the team and replace the middle project, the Mamute 1.1 plate was designed for robots in the middleweight (120lb) and lightweight (60lb) categories, in order to make them more reliable, with less need for maintenance."
+      },
+      {
+        "type": "paragraph",
+        "text": "Because of the high current peaks that can exceed 200A, this is the only one, of the new electronics, that controls only one motor and uses MOSFETs in the power part. The MOSFETs used support up to 240A, being the most powerful among their peers. Also on this project was added on-board programming of the microcontroller, 20MHZ crystal, use of cooler, screws for ring connector, PI filter and SNUBBER circuit."
+      },
+      {
+        "type": "paragraph",
+        "text": "The project was launched at Robogames 2012, where it proved to be efficient and at the same time very reliable. Seeking the evolution of the project, the team has already started to think about its optimization to solve small problems presented during the competition."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Com o intuito de acompanhar a evolução da Equipe e substituir o projeto Middle, foi projetada a placa Mamute 1.1 destinada aos robôs das categorias Middleweight (55 kg) e Lightweight (27 kg), a fim de torna-las mais confiáveis, com menor necessidade de manutenção."
+      },
+      {
+        "type": "paragraph",
+        "text": "Por causa dos altos picos de corrente que podem ultrapassar os 200 A, essa é a única, das novas eletrônicas, que controla somente um motor e utiliza MOSFETs na parte de potência. Os MOSFETs utilizados suportam até 240 A, sendo os mais potentes dentre seus semelhantes. Também neste projeto foi adicionada programação on-board do micro controlador, cristal de 20MHZ, utilização de cooler, parafusos para conector anel, filtro PI e circuito SNUBBER."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/mamute.webp",
+        "alt": "3D da placa Mamute"
+      },
+      {
+        "type": "paragraph",
+        "text": "O projeto foi lançado na Robogames 2012, onde se mostrou eficiente e ao mesmo tempo bem confiável. Buscando a evolução do projeto, a Equipe já começou a pensar em sua otimização para solucionar pequenos problemas apresentados durante a competição."
+      }
+    ]
+  }
+}

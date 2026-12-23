@@ -1,0 +1,77 @@
+{
+  "date": "2019-02-18",
+  "pt": {
+    "slug": "winter-challenge-xiv",
+    "title": "UAI!RRIOR BATE RECORDE DE TROFÉUS NA XIV WINTER CHALLENGE",
+    "excerpt": "A Winter Challenge, é uma competição tecnológica de robôs, que acontece no instituto Mauá em São Caetano do Sul – SP. Nela se enquadram as categorias de…",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A Winter Challenge, é uma competição tecnológica de robôs, que acontece no instituto Mauá em São Caetano do Sul – SP. Nela se enquadram as categorias de robôs desde 450g até 27kg, além de hockeys e autônomos."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/winter-challenge-xiv.webp",
+        "alt": "Equipes trabalhando durante a Winter Challenge de 2018",
+        "caption": "Equipes trabalhando durante a Winter Challenge de 2018"
+      },
+      {
+        "type": "paragraph",
+        "text": "A Winter Challenge, sem dúvidas, é uma das competições mais emocionantes e desafiadoras em que a Uai!rrior está presente todos os anos, desde sua primeira edição. As maiores equipes brasileiras se reúnem na cidade de São Caetano do Sul – SP para prestigiar esse grande evento."
+      },
+      {
+        "type": "paragraph",
+        "text": "E não é pra menos! O instituto Mauá de Tecnologia, juntamente com a RoboCore realizam este grande evento que já está em sua 14ª edição, e cresce a cada ano que passa. Atualmente é a maior competição de robótica da América Latina."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/winter-challenge-xiv-2.webp",
+        "alt": "Momento em que a equipe sobe ao pódio para receber os títulos",
+        "caption": "Momento em que a equipe sobe ao pódio para receber os títulos"
+      },
+      {
+        "type": "paragraph",
+        "text": "É notável que a Equipe no ano de 2018 se superou em diversos quesitos, passamos por grandes dificuldades nos anos anteriores, com poucas conquistas, porém esse ano chegamos para fazer a diferença! E fizemos."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/winter-challenge-xiv-3.webp",
+        "alt": "Equipe na arquibancada, torcendo",
+        "caption": "Equipe na arquibancada, torcendo"
+      },
+      {
+        "type": "paragraph",
+        "text": "No ano de 2018 batemos o nosso número recorde de troféus, sendo 6 ao todo. São eles"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ricota é bronze, na categoria Beetleweight (1,36kg)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Xupa-cabra é bronze, na categoria Hobbyweight (5,5kg)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Duck é prata, na categoria Hobbyweight (5,5kg)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bacon é prata, na categoria Antweight (450g)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time de Cálculos é bronze, na categoria hockey (6,8kg)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Federal M.T. é ouro, na categoria LightWeight (27,2kg)"
+      },
+      {
+        "type": "video",
+        "youtubeId": "KdRCmWqNcsQ"
+      }
+    ]
+  },
+  "cover": "../../assets/images/posts/winter-challenge-xiv.webp"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Macarena",
+  "group": "retired",
+  "order": 43,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg/3lb)",
+    "pt": "Beetleweight (1,36kg/3lb)"
+  },
+  "year": "2014-2016",
+  "category": {
+    "en": "Beetleweight (3lb)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "type": {
+    "en": "Vertical spinner",
+    "pt": "Vertical spinner"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=8uPmW4Tzfx4&list=PLows0bbM74oKavwV4TiVwcMMg7nm_8P-B"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Inspired by the robot Kippa (Beetleweight) and with the objective of building a fully reversible robot, robot Macarena was designed in 2014 to compete in the Beetleweight category."
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to make its reversibility possible, wheels with a diameter of 50 mm were used, being possible to drive when it was inverted."
+      },
+      {
+        "type": "paragraph",
+        "text": "The weapon is composed of two vertical SAE 4340 steel weapon inspired by the robot Kippa own weapon, but a central O-Ring transmission was chosen. The motors used in the weapon is a Brushless RIMFIRE. Pololu motors with built-in gear box were used for drive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its name is due to its designer, who was called Macarena by the team members. It was retired after the Winter Challenge of 2016, so that it could give more space for new projects and ideas."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Inspirado no robô Kippa (Beetleweight) e com o objetivo de construir um robô totalmente reversível, projetou-se em 2014 o robô Macarena, para competir na categoria Beetleweight."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para que fosse possível sua reversibilidade utilizou-se rodas com o diâmetro de 50 mm, sendo possível a pilotagem quando ele estivesse invertido."
+      },
+      {
+        "type": "paragraph",
+        "text": "A arma é composta por dois discos verticais de aço SAE 4340 inspirada na própria arma do robô Kippa, porém optou-se por colocar uma transmissão por O-Ring central. O motor utilizado na arma é um Brushless RIMFIRE. Para a locomoção foram utilizados motores Pololu com caixa de redução embutidas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seu nome se deve ao seu projetista, que era chamado de Macarena pelos membros da equipe. Foi aposentado depois da Winter Challenge de 2016, para que pudesse dar mais espaço para novos projetos e ideias"
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Ceifador M.C.",
+  "group": "retired",
+  "order": 44,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg/3lb)",
+    "pt": "Antweight (450g/1lb)"
+  },
+  "year": "2017-2019",
+  "category": {
+    "en": "Beetleweight (3lb)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "type": {
+    "en": "Horizontal spinner (undercutter)",
+    "pt": "Horizontal spinner (undercutter)"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=tRwAgoAONy8&list=PLows0bbM74oJ1YZ3f4r6_U4ZLT00ZpUHD"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Inspired by the American robot Dark Slayer, the Ceifador M.C. is a robot in the Beetleweight category (3lb). His project is from the year 2017, with Rodsec – SP his first competition, where he participated using a 7075 aluminum bar."
+      },
+      {
+        "type": "paragraph",
+        "text": "In its first version, its housing was made entirely of UHMW, with a titanium cover. In its second version, the structure was changed to 7075 aluminum, and its steel bar that can be used at 7,000 RPM contributes to its impact energy being the largest in its category (560 J)."
+      },
+      {
+        "type": "paragraph",
+        "text": "In addition, he started using a titanium fin to help him get around. To get around, the Ceifador M.C. uses 02 Botkits 22 mm DC with 16: 1 reduction, and for its bar, uses the Brushless Scorpion S-II 2215-1400 Kv."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its second version was used in our latest competition, Winter Challenge XIV"
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Inspirado no robô americano Dark Slayer, o Ceifador M.C. é um robô da categoria Beetleweight (1,36kg). Seu projeto é do ano de 2017, sendo a Roadsec – SP a sua primeira competição, onde ele participou utilizando uma barra de alumínio 7075."
+      },
+      {
+        "type": "paragraph",
+        "text": "Em sua primeira versão, sua carcaça foi feita inteiramente de UHMW, com uma tampa de titânio. Já em sua segunda versão, a estrutura foi mudada para alumínio 7075, e sua barra de aço que pode ser usada a 7 mil RPM contribui para que sua energia de impacto seja a maior da categoria (560 J)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Além disso, passou a usar uma barbatana de titânio auxiliando em sua locomoção. Para se locomover, o Ceifador MC utilizava 02 Botkits 22 mm DC com redução de 16:1, e para sua barra, utiliza o Brushless Scorpion S-II 2215-1400 Kv."
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Crápula",
+  "group": "retired",
+  "order": 28,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2005",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Horizontal spinner",
+    "pt": "Horizontal spinner"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "The idea of ​​building Crápula has existed since 2004. However, with the entry of new members and the emergence of new ideas, the project was shelved. After the first Winter Challenge, in July 2005, it was necessary to build a robot with a different weapon for ENECA, held in October of the same year. So the project was resumed, giving rise to Crápula."
+      },
+      {
+        "type": "paragraph",
+        "text": "The name, chosen since the beginning of the project, is a joke with the robot called Crap, from Instituto Mauá de Tecnologia, due to the great similarity with Crap. Its logo emphasizes the fact that the robot has a wide range of action with its bar; the great wings of Crápula make it clear that is not good to get close."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A ideia de se construir um robô como o Crápula já existia desde 2004. Porém com a entrada de novos integrantes e o surgimento de novas ideias o projeto foi arquivado. Após o primeiro Winter Challenge, em julho de 2005, era preciso construir um robô com uma arma diferenciado para o ENECA, realizado em outubro do mesmo ano. Assim o projeto foi retomado, dando origem então ao Crápula."
+      },
+      {
+        "type": "paragraph",
+        "text": "O nome, escolhido desde o início do projeto, é uma brincadeira com o robô que se chama Crap, do Instituto Técnico Mauá, devido à grande semelhança com Crap. Sua logomarca enfatiza o fato do robô ter um grande raio de ação com sua barra; as grandes asas do Crápula deixam claro que não é bom chegar perto."
+      }
+    ]
+  }
+}

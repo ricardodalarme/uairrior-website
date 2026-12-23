@@ -1,0 +1,57 @@
+{
+  "name": "Xupa-cabra",
+  "group": "combat",
+  "order": 7,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Hobbyweight (5,5kg)",
+    "pt": "Hobbyweight (5,5kg)"
+  },
+  "year": "2017",
+  "category": {
+    "en": "Hobbyweight (12lb)",
+    "pt": "Hobbyweight (5,44kg)"
+  },
+  "type": {
+    "en": "vertical spinner (eggbeater)",
+    "pt": "vertical spinner (eggbeater)"
+  },
+  "photo": "../../assets/images/robots/xupa-cabra.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=U5cHU3iEQKk&list=PLows0bbM74oJET78SAmYqOU0Vi0X4d0ro"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Xupa-Cabra was developed in the year 2017, it is part of the Hobbyweight category, weighing 12lb and has been gaining more and more prominence within the competitions. His birth was during his first competition, the Winter Challenge XIII, due to his pieces that only arrived that day, which resulted in great emotions for our team."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its entire structure is very robust with its rear made of 7075 aluminum, its aluminum side 6061 and a cover made of carbon fiber, it also has a HDPE “shoulder”, which has the function of protecting its side from serious damage . In addition, his weapon is an AISI steel eggbeater, which has a rotation of approximately 9,000 rpm, and is very effective against his opponents."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Xupa-Cabra foi desenvolvido no ano de 2017, ele faz parte da categoria Hobbyweight, com peso de 5,44Kg e vem ganhando cada vez mais destaque dentro das competições. Seu nascimento foi durante sua primeira competição, a XIII Winter Challenge, isso devido as suas peças que só chegaram nesse dia, o que resultou em grandes emoções para nossa equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Toda sua estrutura é bem robusta sendo sua traseira composta de alumínio 7075, sua lateral de alumínio 6061 e uma tampa feita de fibra de carbono, ele possui também um “ombro” de PEAD, o qual tem a função de proteger sua lateral de danos graves. Além disso, sua arma é um eggbeater de aço AISI, a qual tem uma rotação de aproximadamente 9.000 rpm, sendo bem efetiva contra seus oponentes."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2018",
+      "competition": "Winter Challenge XIV",
+      "position": "1°"
+    },
+    {
+      "year": "2017",
+      "competition": "Winter Challenge XIII",
+      "position": "1°"
+    }
+  ]
+}

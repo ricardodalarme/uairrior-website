@@ -1,0 +1,65 @@
+{
+  "name": "Fênix",
+  "order": 2,
+  "year": "–",
+  "body": {
+    "en": [
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/fenix.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to meet the needs of the team in this area, the Fênix electronics was created. It is a development platform, where team members, in the electronics area, study, perform tests and develop a brushless motor drive electronics."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/fenix-2.webp",
+        "alt": "Fênix 1"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/fenix-3.webp",
+        "alt": "fenix2"
+      },
+      {
+        "type": "paragraph",
+        "text": "This electronics is very robust, withstanding current peaks of up to 200A. The MOSFET´S used in it are the same as those of Mamute, already established electronic control used in the featherweight, lightweight and middleweight robots."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Com o constante desenvolvimento dos projetos da equipe nos deparamos com um problema, o espaço interno dos robôs vem diminuindo, e com isso surgiu a necessidade de utilizar um tipo de motor diferente para o acionamento de nossas armas."
+      },
+      {
+        "type": "paragraph",
+        "text": "O motor brushless veio para suprir nossa necessidade, porém o acionamento e o controle desse motor não são tão simples. Para se ter uma ideia do quão complexo é esse tipo de motor, ainda não há uma eletrônica de fabricação nacional que permita o correto controle de tal motor, o que aumenta os custos de produção do projeto, já que temos que comprar essa eletrônica, e não desenvolvê-la."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/fenix.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Com o objetivo de suprir as necessidades da equipe nessa área, surgiu a Eletrônica Fênix. Trata-se de uma plataforma de desenvolvimento, onde os membros da Equipe, na área de eletrônica, estudam, realizam testes e desenvolvem uma eletrônica de acionamento de motores brushless."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/fenix-2.webp",
+        "alt": "Fênix 1"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/fenix-3.webp",
+        "alt": "fenix2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Essa eletrônica é bem robusta, suportando picos de corrente de até 200A. Os MOSFET´S utilizados nela são os mesmos da Mamute, já consagrada eletrônica de controle que foi empregada muitos anos nos robôs das categorias Featherweight, Lightweight e Middleweight."
+      }
+    ]
+  }
+}

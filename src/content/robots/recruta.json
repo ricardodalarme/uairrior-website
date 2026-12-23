@@ -1,0 +1,53 @@
+{
+  "name": "Recruta",
+  "group": "retired",
+  "order": 48,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Antweight (150g)",
+    "pt": "Antweight (150g)"
+  },
+  "year": "2018",
+  "category": {
+    "en": "Fairyweight (0,33lb)",
+    "pt": "Fairyweight (150g)"
+  },
+  "type": {
+    "en": "Vertical spinner",
+    "pt": "Vertical spinner"
+  },
+  "photo": "../../assets/images/robots/recruta.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=cHVJrSDakV8&list=PLows0bbM74oLzBXeXBumOKsDYhD41JWhb"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Recruta was created in the year 2018 and belongs to the fairyweight category. Weighing in at just 0,33lb is currently our smallest combat robot, however, that didn’t stop him from making a big debut, getting fourth place in his first competition, Robogames 2018."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "In its formation, Recruta has different types of materials, with its structure composed of ABS by 3D printing, its bearings and aeronautical aluminum weapon and its carbon fiber and titanium wedge, all of which makes it an efficient and versatile robot."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Recruta was created in the year 2018 and belongs to the fairyweight category. Weighing in at just 0,33lb is currently our smallest combat robot, however, that didn’t stop him from making a big debut, getting fourth place in his first competition, Robogames 2018."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "In its formation, Recruta has different types of materials, with its structure composed of ABS by 3D printing, its bearings and aeronautical aluminum weapon and its carbon fiber and titanium wedge, all of which makes it an efficient and versatile robot."
+      }
+    ]
+  }
+}

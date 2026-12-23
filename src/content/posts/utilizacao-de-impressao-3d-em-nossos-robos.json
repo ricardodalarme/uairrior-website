@@ -1,0 +1,55 @@
+{
+  "date": "2020-05-11",
+  "pt": {
+    "slug": "utilizacao-de-impressao-3d-em-nossos-robos",
+    "title": "Utilização de impressão 3D em nossos robôs",
+    "excerpt": "Nossas categorias de robôs são extremamente restritas quando se fala em peso, por exemplo, a fairyweight é uma categoria que permite robôs de até 150g.…",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Nossas categorias de robôs são extremamente restritas quando se fala em peso, por exemplo, a fairyweight é uma categoria que permite robôs de até 150g. Então, como utilizar motores, controladores, arma e uma estrutura robusta para o combate com um limite de peso tão baixo?"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/utilizacao-de-impressao-3d-em-nossos-robos.webp",
+        "alt": "Recruta – Fairyweight (150g)",
+        "caption": "Recruta – Fairyweight (150g)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uma das soluções encontradas foi a utilização da impressão 3D para a carcaça do robô. Utilizamos o ABS no filamento da impressora, material com grande resistência a impactos e a variação de temperatura, a taxa de preenchimento fica entre 70 e 90%."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para realização desse trabalho contamos com a nossa grande parceira itajubense, a Hvex."
+      },
+      {
+        "type": "paragraph",
+        "text": "**A empresa**"
+      },
+      {
+        "type": "paragraph",
+        "text": "A HVEX nasceu como uma start-up a partir de membros de um laboratório de pesquisa de alta tensão na Universidade Federal de Itajubá – MG em 2011 e em 2018 foi considerada como uma das empresas que mais cresce no Brasil pela Endeavor, ganhando o programa Scale Up de aceleração."
+      },
+      {
+        "type": "paragraph",
+        "text": "Procurando investir seus esforços para alavancar ideias e projetos inovadores para o setor elétrico, se tornou pioneira na fabricação de equipamentos para laboratório em alta tensão no Brasil, desenvolvendo a melhor forma de atender seu público-alvo a partir de pesquisa de novas tecnologias e trazendo novas metodologias de estudos e ensaios para a indústria nacional."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/utilizacao-de-impressao-3d-em-nossos-robos-2.webp",
+        "alt": "Carcaças 3D de nossos robôs, feitas pela Hvex",
+        "caption": "Carcaças 3D de nossos robôs, feitas pela Hvex"
+      },
+      {
+        "type": "paragraph",
+        "text": "Graças a Hvex, temos a chance de competir com os melhores materiais para nossos robôs, muito obrigado!"
+      },
+      {
+        "type": "paragraph",
+        "text": "Saiba mais: http://www.hvex.com.br"
+      }
+    ]
+  },
+  "cover": "../../assets/images/posts/utilizacao-de-impressao-3d-em-nossos-robos.webp"
+}

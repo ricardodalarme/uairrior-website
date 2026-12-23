@@ -1,0 +1,64 @@
+{
+  "name": "Kako",
+  "group": "retired",
+  "order": 22,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2006",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Pneumatic wedge",
+    "pt": "Rampa pneumática"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Kako was an idea conceived in early 2006, with the aim of rebuilding a pneumatic robot with a new weapon system that was new in the competition. The main idea was to build a ramp-pneumatic robot with the intention that it would be able to position itself under other robots and, through the pneumatic system, throw upwards or overturn the opponent in order to make it immobile."
+      },
+      {
+        "type": "paragraph",
+        "text": "The parts related to the structure, drive system, pneumatic system and weapon were designed using the Pro / ENGINEER Wildfire 2.0 program. Thus, it was possible to obtain accuracy of the dimensions of the parts and their internal positioning, allowing the calculation of the weight of the robot – a limiting factor by the competition rules and a determining factor for the development of the project."
+      },
+      {
+        "type": "paragraph",
+        "text": "The structure of the Kako is extremely robust and strong. It was designed so that the robot had the lowest height possible, allowing its ramp to be very close to the ground. This feature allows the robot to position itself under its opponents. As it’s a robot with characteristics never before worked by us, mainly due to its short stature, this was a project that required a lot of research to make it a reality with an adequate pneumatic system."
+      },
+      {
+        "type": "paragraph",
+        "text": "His name refers to the animated character Kermit, which in portuguese was Kako. This joke is due to the robot being made in this color on the computer and thus resembling a frog."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O projeto “Kako” foi uma idéia pensada no início de 2006, com o intuito de reconstruir um robô pneumático com um novo sistema de arma que fosse inédito na competição. A principal idéia era construir um robô rampa-pneumática com a intenção de que este fosse capaz de posicionar-se sob outros robôs e, através do sistema pneumático, arremessar para o alto ou capotar o adversário com a finalidade de torná-lo imóvel."
+      },
+      {
+        "type": "paragraph",
+        "text": "As peças relativas à estrutura, sistema de locomoção, sistema pneumático e arma foram projetadas com o uso do programa Pro/ENGINEER Wildfire 2.0. Assim, foi possível obter exatidão das dimensões das peças e do posicionamento interno das mesmas, permitindo o cálculo do peso do robô – fator limitante pelas regras da competição e determinante para o desenvolvimento do projeto."
+      },
+      {
+        "type": "paragraph",
+        "text": "A estrutura do Kako é extremamente robusta e forte. Foi projetada para que o robô tivesse a menor altura possível, permitindo que sua rampa ficasse bastante próxima do chão. Esta característica proporciona ao robô posicionar-se sob seus adversários. Por se tratar de um robô com características nunca antes trabalhadas pelo grupo, devido principalmente a sua baixa estatura, este foi um projeto que requer muita pesquisa para torná-lo realidade com um sistema pneumático adequado."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seu nome refere-se ao personagem de animação Kako, que é um sapo verde. Esta brincadeira se deve ao robô ter sido feito nesta cor no computador e com isso se assemelhar a um sapo."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2008",
+      "competition": "Winter Challenge",
+      "position": "3º"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Rufus, o Lenhador",
+  "group": "retired",
+  "order": 52,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Follow-line",
+    "pt": "Follow-line"
+  },
+  "year": "2019",
+  "category": {
+    "en": "Follow line",
+    "pt": "Seguidor de linha"
+  },
+  "type": {
+    "en": "Follow line",
+    "pt": "Autônomo"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Follow Line is a robot that aims to cover a path in the shortest possible time, Follow Line is a great project for those who would like to understand a little better about the world of robotics, in this project we can learn about the main areas that are:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mechanics, where we developed the shape of the robot, produced parts on a 3D printer, dimensioned the engines and made the necessary reduction calculations for the motors."
+      },
+      {
+        "type": "paragraph",
+        "text": "Electronics (Hardware, Firmware and Software), in this area we dimension the battery needed for the robot to work, we choose the components, the circuit design as well as the documentation of all the electronic part to enable the PCB manufacture, then we start for the creation of the Firmware, creating the peripheral libraries (TIMERS, I / O, ADC, SPI, USART) of the microcontroller that we will use, then we started to develop the drivers and the robot software."
+      },
+      {
+        "type": "paragraph",
+        "text": "Control, where we study control techniques such as PID, sensor association, and different ways to make the robot remain stable on the line."
+      },
+      {
+        "type": "paragraph",
+        "text": "Telemetry is an area that we are still developing, here we seek to create programs capable of receiving data from the robot and analyzing how it is behaving so that we can know where to make improvements. All of these areas can be developed both in an introductory and advanced way. Currently in the team we have just made the robot complete a race in a stable way, the next step we seek is to be able to recognize the track and, thus, we can accelerate and decelerate at the right times."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Seguidor de linha é um robô que tem como objetivo percorrer um percurso no menor tempo possível, o seguidor de linha é um ótimo projeto para quem gostaria de entender um pouco melhor sobre o mundo da robótica, nesse projeto podemos aprender sobre as principais áreas que são:"
+      },
+      {
+        "type": "paragraph",
+        "text": "A Mecânica, onde desenvolvemos o formato do robô, produzimos peças em impressora 3D, dimensionamos os motores e fazemos os cálculos da redução necessária para os motores."
+      },
+      {
+        "type": "paragraph",
+        "text": "Eletrônica (Hardware, Firmware e Software), nessa área dimensionamos a bateria necessária para o funcionamento do robô, fazemos a escolha dos componentes, o design do circuito assim como a documentação de toda a parte eletrônica para possibilitar a fabricação da PCB, em seguida partimos para a criação do Firmware, criando as bibliotecas do periféricos(TIMERS, I/O, ADC, SPI, USART) do microcontrolador que iremos usar, em seguida partimos para o desenvolvimento dos drivers e do software do robô."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Controle, onde estudamos técnicas de controle como PID, associação de sensores, e diferentes formas de fazer o robô se manter estável na linha."
+      },
+      {
+        "type": "paragraph",
+        "text": "A Telemetria é uma área que ainda estamos desenvolvendo, aqui buscamos criar programas capazes de receber dados do robô e analisar como ele está se comportando para podermos saber onde fazer melhorias.todas essas áreas podem ser desenvolvidas tanto de uma forma introdutória como avançada. Atualmente na equipe acabamos de fazer com que o robô completasse uma corrida de forma estável, o próximo passo que buscamos é conseguir reconhecer a pista e ,assim, podermos acelerar e desacelerar nos momentos corretos."
+      }
+    ]
+  }
+}

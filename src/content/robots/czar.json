@@ -1,0 +1,83 @@
+{
+  "name": "Czar",
+  "group": "retired",
+  "order": 41,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg/3lb)",
+    "pt": "Beetleweight (1,36kg/3lb)"
+  },
+  "year": "2014 - 2016",
+  "category": {
+    "en": "Beetleweight (3lb)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "type": {
+    "en": "Horizontal spinner (undercutter)",
+    "pt": "Horizontal spinner (undercutter)"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=7obiWNArGuA&list=PLows0bbM74oL6h7maUxFszsEyVUjqwcP8"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Our great Czar, of Beetleweight category (3lb), was designed in 2014 with the objective of seeking greater competitiveness in its category."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its name was chosen due to the Russian “kings” and was inspired by the robot One Fierce Roundhouse (American Undercutter with horizontal weapon). While he was on active duty, Czar had great fighting potential against any kind of wedge."
+      },
+      {
+        "type": "paragraph",
+        "text": "The weapon is an SAE 4340 steel undercutter disc powered by a Brushless Rimfire motors. It was decided to choose this type of weapon because of the high number of ramps in the category."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its structure is seamless and made of Aluminium 7075 – T6."
+      },
+      {
+        "type": "paragraph",
+        "text": "One of the project’s priorities was to leave large internal space to facilitate maintenance during competitions."
+      },
+      {
+        "type": "paragraph",
+        "text": "Czar won a title in the Winter Challenge 2015 and currently gave way to new robots within the category."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Nosso grande Czar, da categoria Beetleweight (1,36Kg), foi projetado em 2014 com o objetivo de buscar maior competitividade em sua categoria."
+      },
+      {
+        "type": "paragraph",
+        "text": "O seu nome foi escolhido devido aos “reis” russos e foi inspirado no robô One Fierce Roundhouse (Undercutter americano que possui arma horizontal). Enquanto estava na ativa, Czar tinha um grande potencial de luta contra qualquer tipo de rampa."
+      },
+      {
+        "type": "paragraph",
+        "text": "A arma é um disco undercutter de aço SAE 4340 movido por um motor Brushless Rimfire. Decidiu-se escolher esse tipo de arma devido ao elevado número de rampas na categoria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sua estrutura é inteiriça e feita de Duralumínio 7075 – T6."
+      },
+      {
+        "type": "paragraph",
+        "text": "Uma das prioridades do projeto foi deixar grande espaço interno para facilitar a manutenção durante as competições."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Czar conquistou um título na Winter Challenge 2015 e atualmente deu lugar a novos robôs dentro da categoria."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2015",
+      "competition": "Winter Challenge XI",
+      "position": "3°"
+    }
+  ]
+}

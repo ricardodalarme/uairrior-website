@@ -1,0 +1,90 @@
+{
+  "name": "Ricota",
+  "group": "combat",
+  "order": 6,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "year": "2016",
+  "category": {
+    "en": "Beetleweight (3lb)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "type": {
+    "en": "Vertical spinner (eggbeater)",
+    "pt": "Vertical spinner (eggbeater)"
+  },
+  "photo": "../../assets/images/robots/ricota.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=TOvdgtga5fo&list=PLows0bbM74oISc9UkZh7Hogg60ViMVbkN"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "In the year 2016 right after RoboGames, inspired by the robot Ricola, Ricota was born, in the Beetleweight category (3lb)."
+      },
+      {
+        "type": "paragraph",
+        "text": "The idea was to make a resistant and light robot, with a great potential for combat, so the first project was made entirely of HDPE, however in its first competition the HDPE was dissipating the blows a lot, so a redesign was made, replacing the HDPE for new titanium sides, and carbon fiber cover."
+      },
+      {
+        "type": "paragraph",
+        "text": "With its robust body, combined with its weapon, the first of its kind in the team, which is a revolving bar known as “eggbeater”, Ricota achieved Bronze at RoboGames 2017 and has been winning titles in several competitions until then."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "No ano de 2016 logo após a RoboGames, inspirado no robô Ricola, nasce o Ricota, da categoria BeetleWeight(1,36Kg)."
+      },
+      {
+        "type": "paragraph",
+        "text": "A ideia era fazer um robô resistente e leve, com um grande potencial de combate, dessa forma o primeiro projeto foi feito inteiramente de PEAD, porém em sua primeira competição o PEAD estava dissipando muito as pancadas, então foi feito um reprojeto, substituindo suas laterais por titânio, e sua tampa por fibra de carbono."
+      },
+      {
+        "type": "paragraph",
+        "text": "Com sua carcaça robusta, combinada à sua arma, a primeira deste tipo na equipe, que é uma barra giratória conhecida como “eggbeater”, o Ricota conseguiu Bronze na RoboGames 2017 e vem ganhando títulos em diversas competições até então."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2019",
+      "competition": "Witer Challege XV",
+      "position": "3°"
+    },
+    {
+      "year": "2018",
+      "competition": "Witer Challege XIV",
+      "position": "3°"
+    },
+    {
+      "year": "2018",
+      "competition": "RoboGames",
+      "position": "3°"
+    },
+    {
+      "year": "2017",
+      "competition": "Witer Challege XIII",
+      "position": "3°"
+    },
+    {
+      "year": "2017",
+      "competition": "RoboGames",
+      "position": "3°"
+    },
+    {
+      "year": "2017",
+      "competition": "Salão da Robótica",
+      "position": "1°"
+    },
+    {
+      "year": "2017",
+      "competition": "Seguda taça BH de robótica",
+      "position": "1°"
+    }
+  ]
+}

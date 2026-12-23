@@ -1,0 +1,48 @@
+{
+  "name": "Uai!lligator",
+  "group": "retired",
+  "order": 33,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Featherweight (13,6kg/30lb)"
+  },
+  "year": "2003",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Cutting weapon",
+    "pt": "Disco de corte"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Uai!lligator was the first vertical spinner developed by the team. Although it was a simple development project, with a small disk driven by an electric motor, it had great repercussions, mainly because it was the champion in 2003."
+      },
+      {
+        "type": "paragraph",
+        "text": "Although it wasn’t the main project in the year of its creation, its participation was extremely important in winning the title. The proof of the functioning of this type of weapon was the greatest incentive for the creation of all the vertical spinners of the team. At the end, he was the precursor of this line."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O projeto Uai!lligator foi o primeiro vertical spinner desenvolvido pela equipe. Embora tenha sido um projeto de desenvolvimento simples, com um pequeno disco acionado por um motor elétrico, ele teve grande repercussão, principalmente por ter sido campeão em 2003."
+      },
+      {
+        "type": "paragraph",
+        "text": "Embora não fosse o projeto principal no ano de sua criação, sua participação foi de extrema importância na conquista do título. A comprovação do funcionamento deste tipo de arma foi o maior incentivo para a criação de todos os spinners verticais da equipe. Sendo, então, o precursor desta linha."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2003",
+      "competition": "ENECA",
+      "position": "1º"
+    }
+  ]
+}

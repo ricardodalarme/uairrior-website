@@ -1,0 +1,113 @@
+{
+  "name": "Bacon",
+  "group": "combat",
+  "order": 2,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Antweight (450g)",
+    "pt": "Antweight (450g)"
+  },
+  "year": "2013",
+  "category": {
+    "en": "Antweight (450g)",
+    "pt": "Antweight (454g)"
+  },
+  "type": {
+    "en": "vertical spinner (Eggbeater)​",
+    "pt": "vertical spinner (Eggbeater)​"
+  },
+  "photo": "../../assets/images/robots/bacon.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=dLKWn4LXkL4&list=PLows0bbM74oI-6C3CIm9FDIKuuJuVgyIc"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Based on the efficiency and competitiveness of our beetleweight robot Kippa, the team was motivated to develop the Bacon robot, a robot based on the champion. It should be noted that, despite the similarities, the project is totally new. The features deemed efficient were used and new ideas were added to the project."
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to obtain the entire mechanical structure of the robot with a single piece, a 7075-T6 aluminum block was machined, the same material being used for the disc body, a characteristic that is resistant to fractures, since the suffered impact dissipates throughout the structure evenly."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "The new Bacon disc was made in SAE 4340 steel after the previous one broke, the new disc has a different design than the previous one and has no more screws, being an impact disc in the eggbeater style."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Com base na eficiência e competitividade do robô Kippa, na categoria Beetleweight, a equipe foi motivada a desenvolver o robô Bacon, um robô baseado no campeão. Vale ressaltar que, apesar das semelhanças, o projeto é totalmente novo. Os recursos considerados eficientes foram utilizados e novas idéias foram adicionadas ao projeto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Com o intuito de se obter toda a estrutura mecânica do robô com uma única peça, usinou-se um bloco inteiriço de alumínio 7075-T6, sendo o mesmo material utilizado para o corpo do disco, característica que é resistente a fraturas, já que o impacto sofrido se dissipa em toda a estrutura de forma uniforme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "O novo disco do bacon foi feito em aço SAE 4340 após o anterior ter quebrado, o novo disco conta com um design diferente do anterior e não possui mais parafusos, sendo um disco de impacto no estilo eggbeater."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2014",
+      "competition": "Stem Tech Olympiad",
+      "position": "1º"
+    },
+    {
+      "year": "2015",
+      "competition": "Winter Challenge",
+      "position": "1º"
+    },
+    {
+      "year": "2015",
+      "competition": "Summer Challenge",
+      "position": "1º"
+    },
+    {
+      "year": "2017",
+      "competition": "WinterChallenge XIII",
+      "position": "1º"
+    },
+    {
+      "year": "2018",
+      "competition": "IronCup",
+      "position": "2º"
+    },
+    {
+      "year": "2018",
+      "competition": "WinterChallenge XIV",
+      "position": "2º"
+    },
+    {
+      "year": "2018",
+      "competition": "HackTudo",
+      "position": "2°"
+    },
+    {
+      "year": "2019",
+      "competition": "IronCup",
+      "position": "1º"
+    },
+    {
+      "year": "2019",
+      "competition": "WinterChallenge XV",
+      "position": "2°"
+    },
+    {
+      "year": "2019",
+      "competition": "HackTudo",
+      "position": "3°"
+    }
+  ]
+}

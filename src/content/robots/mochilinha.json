@@ -1,0 +1,11 @@
+{
+  "name": "Mochilinha",
+  "group": "combat",
+  "order": 4,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "photo": "../../assets/images/robots/mochilinha.webp"
+}

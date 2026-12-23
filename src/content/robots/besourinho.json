@@ -1,0 +1,60 @@
+{
+  "name": "Besourinho",
+  "group": "autonomous",
+  "order": 19,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Mini-sumo rc (500g)",
+    "pt": "Sumo-lego (1kg)"
+  },
+  "year": "2015",
+  "category": {
+    "en": "Mini sumo (1,1lb)",
+    "pt": "Mini sumo (500g)"
+  },
+  "type": {
+    "en": "Sumo",
+    "pt": "Sumo"
+  },
+  "photo": "../../assets/images/robots/besourinho.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=8-Un84hVOeY&list=PLows0bbM74oLVcKJNRb0v2loRDIOzttL_"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Besourinho, developed in 2016, is an autonomous robot, in the mini sumo category. This was Uairrior’s first project for this category, with the Winter Challenge 2017 being its first competition."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its ramps are made of steel and the robot recognizes the opponent by infrared distance sensors, during the fight."
+      },
+      {
+        "type": "paragraph",
+        "text": "The development of autonomous robots has gained more space in the team, and the results have already begun to appear. Despite some technical problems, we won seventh place at Winter Challenge XIV and third place at Bosch 2018. This shows how promising this project is."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Besourinho, desenvolvido em 2016, é um robô autônomo, da categoria de mini sumô. Este foi o primeiro projeto da Uairrior para esta categoria, sendo a Winter Challenge de 2017 sua primeira competição."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suas rampas são feitas de aço e o robô faz o reconhecimento do oponente por sensores de distância infravermelho, na hora da luta."
+      },
+      {
+        "type": "paragraph",
+        "text": "O desenvolvimento de robôs autônomos tem ganhado mais espaço na equipe, e os resultados já começaram a aparecer. Mesmo com alguns problemas técnicos, conquistamos o sétimo lugar na Winter Challenge XIV e terceiro lugar na Bosch 2018. Isso mostra como esse projeto é promissor."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2018",
+      "competition": "Torneio Bosch",
+      "position": "3°"
+    }
+  ]
+}

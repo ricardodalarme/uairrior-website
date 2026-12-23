@@ -1,0 +1,60 @@
+{
+  "name": "Groze",
+  "group": "retired",
+  "order": 37,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Featherweight (13,6kg/30lb)",
+    "pt": "Hobbyweight (5,45kg/12lb)"
+  },
+  "year": "2014-2017",
+  "category": {
+    "en": "Featherweight (30lb)",
+    "pt": "Featherweight (13,6kg)"
+  },
+  "type": {
+    "en": "vertical spinner",
+    "pt": "vertical spinner"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=MRPTTvjIshk&list=PLows0bbM74oIvtljZpX2PjuEi8K7U9Yhm"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Projected to be the ” partner ” of the Jubileu at Featherweight (30lb) for the Winter Challenge competition, the Groze’ robot was inspired by the Federal M.T, with the objective of possessing the versatility of this renowned champion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its first version, however, had flaws, being necessary, in 2016, a redesign. Groze’ was modified for the Winter Challenge that year in the so-called “Beast mode”, in order to be angled, in this second phase got a good position in the competition (4th place)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Again was redesigned, this time with a different wedge, similar to the robot Duck. It presented, in that time, some problems for drive. In the same year, however, he participated in a Reallity Show in China, in which he had the best performance in his history, suffering only one defeat."
+      },
+      {
+        "type": "paragraph",
+        "text": "In 2018, It was taken to China again, in the FMB competition. Being this his last competition, Groze’ was retired after a quick knockout by the OYES team robot. After that, Groze’ gave way to a new project in its category, the robot Cueio."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Projetado para ser o “companheiro” do Jubileu na Featherweight (13,6Kg) para a competição Winter Challenge, o robô Groze’ foi inspirado no Federal M.T, com o objetivo de possuir a versatilidade desse consagrado campeão."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sua primeira versão, no entanto, possuía falhas, sendo necessário, em 2016, um reprojeto. Groze’ foi modificado para a Winter Challenge daquele ano no chamado “modo Besta”, de forma a ficar angulado, nessa segunda fase conseguiu uma boa colocação na competição (4° lugar)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Novamente foi reprojetado, dessa vez com uma saia diferente, semelhante à do robô Duck. Apresentou, nesse tempo, alguns problemas para locomoção. No mesmo ano, porém, participou de um Reallity Show na China, no qual teve o melhor desempenho de sua história, sofrendo apenas uma derrota."
+      },
+      {
+        "type": "paragraph",
+        "text": "Em 2018, foi levado à China novamente, na competição FMB. Sendo esta sua última competição, Groze’ foi aposentado após nocaute rápido pelo robô da equipe OYES. Após isso, Groze’ deu lugar a um novo projeto em sua categoria, o robô Cueio."
+      }
+    ]
+  }
+}

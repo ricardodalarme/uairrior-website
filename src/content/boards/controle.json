@@ -1,0 +1,79 @@
+{
+  "name": "Controle",
+  "order": 16,
+  "year": "2005",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Visando melhorar os seus projetos, a equipe Uairrior iniciou em 2005 seu trabalho para a construção de uma eletrônica própria, que para proporcionar maior liberdade para a criação dos robôs, além de agregar grande conhecimento aos integrantes da Equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "De maneira a facilitar o trabalho, dividiu-se a eletrônica em duas partes: Potência e Controle, sendo que a equipe optou por iniciar o processo por esta última, devido a sua menor complexidade e custo de componentes envolvidos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foram feitos estudos e um levantamento de dados sobre os parâmetros deste projeto como, por exemplo, o sinal que seria enviado aos motores, a recepção do sinal do controle, entre outros. Com isso ficou decidida a utilização de um microcontrolador, mais precisamente o PIC 16F628."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "A equipe concentrou seus esforços na programação do microcontrolador e no desenho do layout da placa de controle. Após esta fase, foram iniciados os testes no robô que estava em desenvolvimento pela Uairrior no momento, o Vingador."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "esta fase de testes e aperfeiçoamento da eletrônica, o Vingador apresentou grandes problemas de interferência, causados principalmente pelo motor à combustão, utilizado na arma. Fez-se necessário a realização de vários testes para identificar o problema, a solução se deu após modificações na placa e, principalmente, no software do microcontrolador."
+      },
+      {
+        "type": "paragraph",
+        "text": "Após alguns ajustes, a eletrônica ficou finalmente pronta para ser utilizada no 1º Winter Challenge, em 2005, realizado em Campos do Jordão. A Equipe obteve a 2º colocação com o robô Vingador, transformando a Uairrior em uma das pioneiras nos projetos eletrônicos microcontrolados."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Visando melhorar os seus projetos, a equipe Uairrior iniciou em 2005 seu trabalho para a construção de uma eletrônica própria, que para proporcionar maior liberdade para a criação dos robôs, além de agregar grande conhecimento aos integrantes da Equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "De maneira a facilitar o trabalho, dividiu-se a eletrônica em duas partes: Potência e Controle, sendo que a equipe optou por iniciar o processo por esta última, devido a sua menor complexidade e custo de componentes envolvidos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foram feitos estudos e um levantamento de dados sobre os parâmetros deste projeto como, por exemplo, o sinal que seria enviado aos motores, a recepção do sinal do controle, entre outros. Com isso ficou decidida a utilização de um microcontrolador, mais precisamente o PIC 16F628."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "A equipe concentrou seus esforços na programação do microcontrolador e no desenho do layout da placa de controle. Após esta fase, foram iniciados os testes no robô que estava em desenvolvimento pela Uairrior no momento, o Vingador."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "esta fase de testes e aperfeiçoamento da eletrônica, o Vingador apresentou grandes problemas de interferência, causados principalmente pelo motor à combustão, utilizado na arma. Fez-se necessário a realização de vários testes para identificar o problema, a solução se deu após modificações na placa e, principalmente, no software do microcontrolador."
+      },
+      {
+        "type": "paragraph",
+        "text": "Após alguns ajustes, a eletrônica ficou finalmente pronta para ser utilizada no 1º Winter Challenge, em 2005, realizado em Campos do Jordão. A Equipe obteve a 2º colocação com o robô Vingador, transformando a Uairrior em uma das pioneiras nos projetos eletrônicos microcontrolados."
+      }
+    ]
+  }
+}

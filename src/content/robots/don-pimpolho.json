@@ -1,0 +1,33 @@
+{
+  "name": "Don pimpolho",
+  "group": "retired",
+  "order": 253,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Follow line",
+    "pt": "Follow line"
+  },
+  "year": "2012-2019",
+  "category": {
+    "en": "Follow line",
+    "pt": "Follow line"
+  },
+  "type": {
+    "en": "Autonomous",
+    "pt": "Autônomo"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Don Pimpolho is in version 2.1, It was born in 2012 and designed at Altium Designer and Inventor. Its differential is the shape of the board that was developed by the Inventor software (because it was not possible to make that type of board in Altium). It is separated in body, sides and head, where are all analog sensors (eight in total), the side sensors are digital, so faster. Other versions of it were projected as the 1.0 (that didn’t leave the paper) and the 2.0 (that had a problem with the center of gravity)."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Don Pimpolho está na versão 2.1, ele nasceu em 2012 e foi projetado no Altium Designer e Inventor. Seu diferencial é o formato da placa que foi desenvolvido pelo software Inventor (pois não era possível fazer aquele tipo de placa no Altium). Ele é separado em corpo, laterais e cabeçote, onde ficam todos sensores analógicos (oito no total), os sensores laterais são digitais, portanto mais rápidos. Outras versões dele foram projetadas como a 1.0 (que não saiu do papel) e a 2.0 (que teve problema com o centro de gravidade)."
+      }
+    ]
+  }
+}

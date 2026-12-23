@@ -1,0 +1,53 @@
+{
+  "name": "Thor",
+  "group": "retired",
+  "order": 32,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2003",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Impact Hammer",
+    "pt": "Martelo de impacto"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Thor consisted of a compact structure, added with efficient locomotion, and as an active weapon it had a powerful impact hammer, mechanically driven through an electrical system. This was the first project of a robot with four wheels – which were driven by 2 of the 3 Bosch motors – this characteristic made it extremely agile, an important fact for a hammer bot."
+      },
+      {
+        "type": "paragraph",
+        "text": "After being very well accepted in the competition, the team had the idea of ​​adding to the back of their hammer another weapon possibility: a burning piece of iron – a weapon that was only possible due to the high currents supported by automotive batteries. This weapon was very efficient against robots armored with polymer, after all, its protection was easily melted."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O robô Thor consistia em uma estrutura compacta, somada com uma locomoção eficiente, e como arma ativa possuía um martelo de impacto potente, acionado mecanicamente através de um sistema elétrico. Este foi o primeiro projeto de um robô com quatro rodas tracionadas – que eram acionadas por 2, dos 3 motores Bosch GPB presentes no robô – tal característica o tornou extremamente ágil, fato importante para um robô de martelo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Depois de ser muito bem aceito na competição, a equipe teve a idéia de adicionar às costas de seu martelo uma outra possibilidade de arma: um ferro em brasa – arma esta que só foi possível devido às altas correntes suportadas pelas baterias automotivas. Esta arma foi muito eficiente contra robôs blindados com policarbonato (uma variedade de plástico), afinal, sua proteção era facilmente derretida."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2004",
+      "competition": "ENECA",
+      "position": "3º"
+    },
+    {
+      "year": "2003",
+      "competition": "ENECA",
+      "position": "1º"
+    }
+  ]
+}

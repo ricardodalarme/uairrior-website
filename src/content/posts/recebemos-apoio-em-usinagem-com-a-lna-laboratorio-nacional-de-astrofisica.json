@@ -1,0 +1,28 @@
+{
+  "date": "2020-05-04",
+  "pt": {
+    "slug": "recebemos-apoio-em-usinagem-com-a-lna-laboratorio-nacional-de-astrofisica",
+    "title": "Recebemos apoio em usinagem com a LNA – Laboratório Nacional de Astrofísica.",
+    "excerpt": "A Uai!rrior é uma equipe que sempre está aprimorando seus robôs. E para isso, estamos nos renovando com bastante frequência, atualizando nossos robôs, assim…",
+    "body": [
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/recebemos-apoio-em-usinagem-com-a-lna-laboratorio-nacional-de-astrofisica.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "A Uai!rrior é uma equipe que sempre está aprimorando seus robôs. E para isso, estamos nos renovando com bastante frequência, atualizando nossos robôs, assim precisamos de parceiros que possam nos ajudar. E o Laboratório Nacional de Astrofísica – LNA é um desses nossos parceiros."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Laboratório Nacional de Astrofísica – LNA é uma das unidades de pesquisa integrantes da estrutura do Ministério da Ciência, Tecnologia, Inovações e Comunicações – MCTIC. Ele foi o primeiro Laboratório Nacional implementado no Brasil em 1985 e, desde então, seu modelo tem sido aperfeiçoado. A sede do LNA está localizada na cidade de Itajubá, no sul do estado de Minas Gerais, onde se encontra instalada sua administração central."
+      },
+      {
+        "type": "paragraph",
+        "text": "Muito obrigado Laboratório Nacional de Astrofísica – LNA, por nos dar suporte de crescer cada vez mais e desenvolver nossos projetos."
+      }
+    ]
+  },
+  "cover": "../../assets/images/posts/recebemos-apoio-em-usinagem-com-a-lna-laboratorio-nacional-de-astrofisica.webp"
+}

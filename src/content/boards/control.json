@@ -1,0 +1,79 @@
+{
+  "name": "Control",
+  "order": 13,
+  "year": "2005",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Aiming to improve their projects, the Uairrior team started in 2005 its work for the construction of its own electronics, which provide greater freedom for the creation of robots, in addition to adding great knowledge to the Team members."
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to facilitate the work, the electronics were divided into two parts: Power and Control, and the team opted to start the process by the latter, due to its less complexity and cost of components involved."
+      },
+      {
+        "type": "paragraph",
+        "text": "Studies and data were collected on the parameters of this project, such as the signal that would be sent to the engines, the reception of the control signal, among others. With that, it was decided to use a microcontroller, more precisely the PIC 16F628."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "The team focused their efforts on programming the microcontroller and designing the layout of the control board. After this phase, tests were started on the robot that was under development by Uairrior at the time, o Vingador."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "In this phase of testing and improving electronics, O Vingador presented major interference problems, caused mainly by the combustion engine used in the weapon. It was necessary to carry out several tests to identify the problem, the solution occurred after modifications in the board and, mainly, in the microcontroller software."
+      },
+      {
+        "type": "paragraph",
+        "text": "After some adjustments, the electronics were finally ready to be used in the 1st Winter Challenge, in 2005, held in Campos do Jordão. The team obtained 2nd place with the Vingador robot, transforming Uairrior into one of the pioneers in microcontroller electronic projects."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Aiming to improve their projects, the Uairrior team started in 2005 its work for the construction of its own electronics, which provide greater freedom for the creation of robots, in addition to adding great knowledge to the Team members."
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to facilitate the work, the electronics were divided into two parts: Power and Control, and the team opted to start the process by the latter, due to its less complexity and cost of components involved."
+      },
+      {
+        "type": "paragraph",
+        "text": "Studies and data were collected on the parameters of this project, such as the signal that would be sent to the engines, the reception of the control signal, among others. With that, it was decided to use a microcontroller, more precisely the PIC 16F628."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "The team focused their efforts on programming the microcontroller and designing the layout of the control board. After this phase, tests were started on the robot that was under development by Uairrior at the time, o Vingador."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/control-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "In this phase of testing and improving electronics, O Vingador presented major interference problems, caused mainly by the combustion engine used in the weapon. It was necessary to carry out several tests to identify the problem, the solution occurred after modifications in the board and, mainly, in the microcontroller software."
+      },
+      {
+        "type": "paragraph",
+        "text": "After some adjustments, the electronics were finally ready to be used in the 1st Winter Challenge, in 2005, held in Campos do Jordão. The team obtained 2nd place with the Vingador robot, transforming Uairrior into one of the pioneers in microcontroller electronic projects."
+      }
+    ]
+  }
+}

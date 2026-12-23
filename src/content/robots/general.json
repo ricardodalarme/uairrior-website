@@ -1,0 +1,124 @@
+{
+  "name": "General",
+  "group": "combat",
+  "order": 12,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "year": "2013",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Vertical spinner",
+    "pt": "Vertical spinner"
+  },
+  "photo": "../../assets/images/robots/general.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=fV5RjXJut0E&list=PLows0bbM74oKVtWMKnQvCe55fmkXszjzN"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "The new Middleweight project is inspired by the victorious Federal M.T. Lightweight category. Debuting at the world robotics championship (RoboGames), General surprised in his category, winning the silver medal."
+      },
+      {
+        "type": "paragraph",
+        "text": "The structure is made up of rectangular sections of different dimensions in Aluminum 7075 – T6 in different thicknesses. Its connections are made from precision fittings, specially designed so that the assembly is faster, easier and more accurate. Such structural geometry makes the robot sturdy and robust enough for its category."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seeking to minimize the possible damage caused by the opponent, two different forms of frontal protection were designed, based on studies made by the team analyzing the different weapon configurations of the possible opponents. Also in order to enhance the blow applied, the different frontal shields aim to raise the opponent’s front, removing him from the ground and bringing him to meet the discs."
+      },
+      {
+        "type": "paragraph",
+        "text": "With two discs with only one tooth, this design had to be carefully balanced so that the weapon’s center of gravity coincided with its axis of rotation. The material chosen to compose the discs and the axle of the weapon is SAE 4340 steel, widely used in the team’s projects due to its favorable characteristics for the application of the weapon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Initially the project used a pair of wheels on each side, but after many problems in competition the wheels were changed to a vulcanized pair, much more resistant and durable, in addition to being lighter than the original wheels of the project. The same wheels were also placed on the Federal M.T. and Black Dragon and have been used extensively in the team’s projects."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O novo projeto Middleweight é inspirado no vitorioso projeto Federal M.T. da categoria Lightweight. Estreando no campeonato mundial de robótica (RoboGames), o General surpreendeu em sua categoria, conquistando a medalha de prata."
+      },
+      {
+        "type": "paragraph",
+        "text": "A estrutura é composta por seções retangulares de diversas dimensões em Duralumínio 7075 – T6 em diferentes espessuras. Suas conexões são feitas a partir de encaixes de precisão, projetados especialmente para que a montagem seja mais rápida, fácil e acurada. Tal geometria estrutural faz com que o robô seja resistente e robusto o suficiente para sua categoria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Buscando minimizar os possíveis danos causados pelo adversário, foram projetadas duas diferentes formas de proteção frontal, baseadas em estudos feitos pela equipe analisando as diversas configurações de arma dos possíveis adversários. Também com o intuito de potencializar o golpe aplicado, as diferentes blindagens frontais têm por objetivo elevar a frente do adversário, removendo-o do chão levando-o ao encontro dos discos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Com dois discos de apenas um dente, este projeto teve de ser minuciosamente balanceado para que o centro de gravidade da arma coincidisse com seu eixo de rotação. O material escolhido para compor os discos e o eixo da arma é o aço SAE 4340, bastante usado nos projetos da equipe devido a suas características favoráveis à aplicação do disco."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inicialmente o projeto utilizava um par de rodas em cada lado, porém após muitos problemas em competições as rodas foram alteradas para um par vulcanizado, muito mais resistentes e duradouras, além de serem mais leves que as rodas originais do projeto. As mesmas rodas foram colocadas também no robô Federal M.T. e no Black Dragon e têm sido usadas amplamente nos projetos da equipe."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2020",
+      "competition": "TechFest India",
+      "position": "3º"
+    },
+    {
+      "year": "2018",
+      "competition": "Robogames",
+      "position": "1º"
+    },
+    {
+      "year": "2017",
+      "competition": "FMB – FIGHTING MY BOTS China",
+      "position": "1°"
+    },
+    {
+      "year": "2017",
+      "competition": "RoboGames",
+      "position": "1°"
+    },
+    {
+      "year": "2015",
+      "competition": "Robogames",
+      "position": "2º"
+    },
+    {
+      "year": "2014",
+      "competition": "Submarino URC",
+      "position": "1º"
+    },
+    {
+      "year": "2014",
+      "competition": "Stem Tech Olympiad",
+      "position": "1º"
+    },
+    {
+      "year": "2013",
+      "competition": "Robogames",
+      "position": "2º"
+    },
+    {
+      "year": "2013",
+      "competition": "Winter Challenge",
+      "position": "3º"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Gorila",
+  "order": 14,
+  "year": "2012",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Visando simplificar e inovar os projetos de eletrônica anteriores das categorias Hobbyweight (5,5kg), Hockey (6,8kg) e Featherweight (13,6kg) foram criadas as eletrônicas Javali 1.0 e Gorila 1.0, sendo que ambas apresentam exatamente o mesmo circuito esquemático, para controlar dois motores simultaneamente, há porém algumas diferenças no layout e no tamanho da placa, pois são destinadas a robôs com consumo de correntes diferentes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Algumas das novidades foram: o filtro PI para filtragem e retirada de ruídos na alimentação da área de controle da placa, circuito SNUBBER em paralelo com os motores para proteção dos CI´s durante o funcionamento, reduzindo picos de corrente induzida, utilização de dissipadores de calor nos CI´s de potência para evitar seu aquecimento excessivo durante os rounds, programação on-board do microcontrolador e cristal de 20MHZ para o mesmo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para suportar o estresse excessivo, as eletrônicas são baseadas em um CI de meia ponte H com característica de suportar correntes de até 70 A, possuindo proteção contra curto circuito, sobrecorrentes e sobretemperatura, assim podendo substituir os MOSFETs que eram usados nos projetos anteriores."
+      },
+      {
+        "type": "paragraph",
+        "text": "Destinada aos Robôs da categoria Hockey (6,8kg) e Featherweight (13,6kg), possui um tamanho total de 71.1 x 64.5 mm com altura de 43 mm. Para suportar maior consumo de corrente e maior estresse, essa eletrônica apresenta planos de potência com maior largura. Foram colocados parafusos para utilização de conector anel nos fios de conexão com bateria e motores, o que facilita a instalação e manutenção dos robôs. Também foi adicionada fixação para utilização de cooler sobre a placa, melhorando a refrigeração dela como um todo."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/gorila.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Com a difícil tarefa de manter o título mundial na categoria Hockey, a eletrônica Gorila 1.0 foi usada pela primeira vez na RoboGames 2012, onde apresentou excelente desempenho, o que ficou claro com a conquista do bicampeonato mundial com a Equipe Cálculos Hockey Team."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Visando simplificar e inovar os projetos de eletrônica anteriores das categorias Hobbyweight (5,5kg), Hockey (6,8kg) e Featherweight (13,6kg) foram criadas as eletrônicas Javali 1.0 e Gorila 1.0, sendo que ambas apresentam exatamente o mesmo circuito esquemático, para controlar dois motores simultaneamente, há porém algumas diferenças no layout e no tamanho da placa, pois são destinadas a robôs com consumo de correntes diferentes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Algumas das novidades foram: o filtro PI para filtragem e retirada de ruídos na alimentação da área de controle da placa, circuito SNUBBER em paralelo com os motores para proteção dos CI´s durante o funcionamento, reduzindo picos de corrente induzida, utilização de dissipadores de calor nos CI´s de potência para evitar seu aquecimento excessivo durante os rounds, programação on-board do microcontrolador e cristal de 20MHZ para o mesmo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para suportar o estresse excessivo, as eletrônicas são baseadas em um CI de meia ponte H com característica de suportar correntes de até 70 A, possuindo proteção contra curto circuito, sobrecorrentes e sobretemperatura, assim podendo substituir os MOSFETs que eram usados nos projetos anteriores."
+      },
+      {
+        "type": "paragraph",
+        "text": "Destinada aos Robôs da categoria Hockey (6,8kg) e Featherweight (13,6kg), possui um tamanho total de 71.1 x 64.5 mm com altura de 43 mm. Para suportar maior consumo de corrente e maior estresse, essa eletrônica apresenta planos de potência com maior largura. Foram colocados parafusos para utilização de conector anel nos fios de conexão com bateria e motores, o que facilita a instalação e manutenção dos robôs. Também foi adicionada fixação para utilização de cooler sobre a placa, melhorando a refrigeração dela como um todo."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/gorila.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Com a difícil tarefa de manter o título mundial na categoria Hockey, a eletrônica Gorila 1.0 foi usada pela primeira vez na RoboGames 2012, onde apresentou excelente desempenho, o que ficou claro com a conquista do bicampeonato mundial com a Equipe Cálculos Hockey Team."
+      }
+    ]
+  }
+}

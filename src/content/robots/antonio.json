@@ -1,0 +1,49 @@
+{
+  "name": "Antônio",
+  "group": "retired",
+  "order": 46,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Antweight (450g/1lb)",
+    "pt": "Antweight (450g/1lb)"
+  },
+  "year": "2012",
+  "category": {
+    "en": "Antweight (1lb)",
+    "pt": "Antweight (454g)"
+  },
+  "type": {
+    "en": "Horizontal spinner",
+    "pt": "Horizontal spinner"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Antônio robot was an Antweight (1lb) robot category created in 2012 that acted both under the of a drive control or autonomously, with impact propeller as a weapon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Besides the weapon causing a lot of damage, since its horizontal weapon rotates around 8000 rpm the robot was recognized for its strength, lightness and speed."
+      },
+      {
+        "type": "paragraph",
+        "text": "A peculiarity is that Antônio was created from pieces totally recycled from other bigger robots. Its structure was made of carbon fiber and its wheels were made of foam cut."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O robô Antônio foi um robô da categoria Antweight (454g) criado em 2012 que atuava tanto sobre controle de um piloto ou de modo autônomo, com hélice de impacto como arma."
+      },
+      {
+        "type": "paragraph",
+        "text": "Além da arma causar muito dano, uma vez que sua barra girava próximo de 8000 rpm o robô foi reconhecidos pela sua resistência, leveza e rapidez."
+      },
+      {
+        "type": "paragraph",
+        "text": "Uma curiosidade é que o Antônio foi criado de peças totalmente recicladas de outros robôs maiores. Sua estrutura era em fibra de carbono e suas rodas foram feitas de corte de espumas."
+      }
+    ]
+  }
+}

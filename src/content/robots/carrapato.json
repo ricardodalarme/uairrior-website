@@ -1,0 +1,60 @@
+{
+  "name": "Carrapato",
+  "group": "retired",
+  "order": 45,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg/3lb)",
+    "pt": "Follow Line"
+  },
+  "year": "2012",
+  "category": {
+    "en": "Autonomous beetleweight (3lb)",
+    "pt": "beetleweight autônimo (1,36kg)"
+  },
+  "type": {
+    "en": "Shell spinner",
+    "pt": "Shell spinner"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=zyZ9cqVe298"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Carrapato has its structure made of aluminum 6061, its weapon revolves around its own body. The tube (weapon) is attached to the center of the robot through an axle fixed at its base and its transmission is by belts. The motor used in the weapon is a RimFire brushless. The bearings and internal structures of the robot are all made of 7075-T6 aluminum. The motors of the locomotion are of a Brazilian brand, Kiama."
+      },
+      {
+        "type": "paragraph",
+        "text": "As the floor of the arena is made of steel, Carrapato has several magnets that improve its fixation with the floor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its base is all made of carbon fiber and has sensors connected in parallel to identify the line on the floor and change its direction of movement. Carrapato is hardly hit in its base, for being coated by its own weapon."
+      },
+      {
+        "type": "paragraph",
+        "text": "An interesting fact is that Carrapato is an autonomous robot, but it can also be radio-controlled. In addition, the robot uses its own electronics, which is the Vespa."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Carrapato tem sua estrutura feita em alumínio 6061, sua arma gira em torno de sua própria estrutura. O tubo (arma) é acoplado no centro do robô através de um eixo fixado em sua base e sua transmissão é por correias. O motor utilizado na arma é um brushless da RimFire. Os mancais e estruturas internas do robô são todas feitas de alumínio 7075-T6. Os motores da locomoção são de uma marca nacional, a Kiama."
+      },
+      {
+        "type": "paragraph",
+        "text": "Como o chão da arena é feita em aço, o Carrapato possui diversos ímãs que melhoram sua fixação com o chão."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sua base é toda feita em fibra de carbono e possui sensores ligados em paralelo para identificar a linha no chão e mudar seu sentido de movimento. O Carrapato dificilmente é atingido em sua base, por ser revestido por sua própria arma."
+      },
+      {
+        "type": "paragraph",
+        "text": "Um fato interessante é que o Carrapato é um robô autônomo, mas também pode ser radiocontrolado. Além disso, o robô utiliza uma eletrônica própria, que é a Vespa."
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bodinho",
+  "group": "autonomous",
+  "order": 17,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Mini-sumo (500g)",
+    "pt": "Mini-sumo (500g)"
+  },
+  "photo": "../../assets/images/robots/bodinho.webp"
+}

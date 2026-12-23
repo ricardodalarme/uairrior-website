@@ -1,0 +1,109 @@
+{
+  "name": "Jubileu",
+  "group": "combat",
+  "order": 9,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Featherweight (13,6kg)",
+    "pt": "Featherweight (13,6kg)"
+  },
+  "year": "2009",
+  "category": {
+    "en": "Featherweight (30lb)",
+    "pt": "Featherweight (13,6kg)"
+  },
+  "type": {
+    "en": "Horizontal spinner",
+    "pt": "Horizontal spinner"
+  },
+  "photo": "../../assets/images/robots/jubileu.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=te3X5E6iXSg&list=PLows0bbM74oIq--Fo__pkrJ8zJgXhTOKx"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Jubileu consists of a horizontal spinner robot, with a very powerful and effective attack. As it was inspired by UFO featherweight, its design was relatively inexpensive, with only minor adaptations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Calling attention for its beauty and aggressiveness, Jubileu obtained great results given the short time and budget available, In Summer Challenge in 2012, was the protagonist of one of the best fights of the competition, in which it left its opponent in pieces."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2019:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jubileu underwent a complete redesign in its structure for the Winter Challenge XV, achieving great results."
+      },
+      {
+        "type": "paragraph",
+        "text": "The length of your horizontal weapon has been reduced considerably, so your acceleration has increased considerably. The length of the robot has been reduced, making it more compact and robust. The robot became more reliable and also managed to end the rounds without destroying itself."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jubileu has its structure made of 7075-T6 aluminum, with its weapon made of SAE 4340 steel."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Jubileu consiste em um robô horizontal spinner, com ataque muito potente e eficaz. Como foi inspirado no featherweight UFO, o seu projeto foi relativamente barato, com apenas pequenas adaptações."
+      },
+      {
+        "type": "paragraph",
+        "text": "Chamando atenção pela sua beleza e agressividade, o Jubileu obteve grandes resultados visto o pouco tempo e orçamento disponíveis, Na Summer Challenge em 2012, foi o protagonista de uma das melhores lutas da competição, na qual deixou seu adversário em pedaços."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2019:"
+      },
+      {
+        "type": "paragraph",
+        "text": "O Jubileu passou por um reprojeto completo em sua estrutura para a Winter Challenge XV, conquistando ótimos resultados."
+      },
+      {
+        "type": "paragraph",
+        "text": "O comprimento da sua arma horizontal foi diminuído consideravelmente, dessa forma sua aceleração aumentou consideravelmente. O comprimento do robô foi diminuído, dessa forma ele ficou mais compacto e robusto. O robô passou a ser mais confiável e também conseguiu terminar os rounds sem se autodestruir sozinho."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Jubileu tem sua estrutura feita em alumínio 7075-T6, com sua arma feita em aço SAE 4340."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2020",
+      "competition": "TechFest India",
+      "position": "3º"
+    },
+    {
+      "year": "2017",
+      "competition": "SubMari URC",
+      "position": "2°"
+    },
+    {
+      "year": "2016",
+      "competition": "Winter Challenge XII",
+      "position": "3°"
+    },
+    {
+      "year": "2014",
+      "competition": "Winter Challenge X",
+      "position": "2°"
+    },
+    {
+      "year": "2012",
+      "competition": "Summer Challenge II",
+      "position": "3°"
+    },
+    {
+      "year": "2009",
+      "competition": "Eneca 9",
+      "position": "3°"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Dragster",
+  "group": "retired",
+  "order": 23,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2005",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Wedge",
+    "pt": "Rampa"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Dragster arose from the need to build a third robot for ENECA 2005. Until reaching the current stage, the project has undergone several modifications. In those days the robot was basically made up of steel plates and two Bosch GPA motors. Although it was a simple robot, it brought great results to the team. Its internal lattice structure, together with the thick outer steel sheets, made this a very solid project."
+      },
+      {
+        "type": "paragraph",
+        "text": "Much more than attracting attention, the robot took the team to ENECA 2005 fourth place, making Uai!rrior again among the best teams in the country."
+      },
+      {
+        "type": "paragraph",
+        "text": "The logo of Dragster project was conceived during an early night of work in the team office, before the competition in Florianópolis. A great debate was held to decide his name. After the initial name Punisher and several later proposals, it was decided that his name would be Dragster."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Dragster surgiu a partir da necessidade de construir um terceiro robô para o ENECA 2005. Até chegar ao estágio atual, o projeto passou por várias modificações. Na época o robô é constituído basicamente de chapas de aço e dois motores GPA da Bosch. Embora seja um robô simples, trouxe ótimos resultados à equipe. Sua estrutura interna treliçada, junto às grossas chapas de aço externas, tornou este um projeto muito sólido."
+      },
+      {
+        "type": "paragraph",
+        "text": "Muito mais do que chamar a atenção, o robô levou a equipe ao quarto lugar do ENECA 2005, fazendo com que a Uai!rrior ficasse novamente entre as melhores equipes do país."
+      },
+      {
+        "type": "paragraph",
+        "text": "A logomarca do projeto Dragster foi idealizada durante uma madrugada de trabalho na sala da equipe, antes da competição em Florianópolis. Um grande debate foi realizado para se decidir qual seria o nome do robô. Após o nome inicial Justiceiro e diversas propostas posteriores, ficou decidido que seu nome seria Dragster."
+      },
+      {
+        "type": "paragraph",
+        "text": "Much more than attracting attention, the robot took the team to ENECA 2005 fourth place, making Uai!rrior again among the best teams in the country."
+      },
+      {
+        "type": "paragraph",
+        "text": "The logo of Dragster project was conceived during an early night of work in the team office, before the competition in Florianópolis. A great debate was held to decide his name. After the initial name Punisher and several later proposals, it was decided that his name would be Dragster."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2008",
+      "competition": "Winter Challenge",
+      "position": "3º"
+    },
+    {
+      "year": "2005",
+      "competition": "ENECA",
+      "position": "4º"
+    }
+  ]
+}

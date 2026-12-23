@@ -1,0 +1,65 @@
+{
+  "name": "Scorpion",
+  "group": "retired",
+  "order": 34,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Featherweight (13,6kg/30lb)"
+  },
+  "year": "2001",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Cutting disc",
+    "pt": "Disco de corte"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "This robot participated in the 1st Robot War, the first gender event to be held in the country, which won first place."
+      },
+      {
+        "type": "paragraph",
+        "text": "Scorpion was the first developed by the team and has this name, because the first project resembles a scorpion, and consists of a robot with claws and a mobile disk, being able to cut the opponent. However, this idea proved to be very complex and several adjustments were allowed until reaching the final project: a robot with a cutting disk and a rotating weapon with spines on the back."
+      },
+      {
+        "type": "paragraph",
+        "text": "The structure of the robot was made from reused materials, both the battery and the motors are the same as used in cars."
+      },
+      {
+        "type": "paragraph",
+        "text": "There was no specific electronics for the robot, a connection made by direct control, so there was no speed control, or the bot was stopped or was at 100% of its speed, and to make the inversion of directions, we used electronic relays."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Este robô participou da 1ª Guerra de Robôs, o primeiro evento do gênero a ser realizado no país, no qual conquistou o primeiro lugar."
+      },
+      {
+        "type": "paragraph",
+        "text": "O robô Scorpion foi o primeiro desenvolvido pela equipe e possui esse nome, pois o primeiro projeto lembrava um escorpião, e consistia em um robô com garras e um disco móvel, sendo assim capaz de segurar e cortar o robô adversário. Entretanto essa ideia mostrou-se muito complexa e foram necessários vários ajustes até chegar ao projeto final: um robô com um disco abrasivo e uma barra giratória com espinhos na parte traseira."
+      },
+      {
+        "type": "paragraph",
+        "text": "A estrutura do robô foi basicamente feita a partir de material reutilizado, tanto a bateria quanto os motores são os mesmos utilizados em carros."
+      },
+      {
+        "type": "paragraph",
+        "text": "Não havia uma eletrônica específica para o robô, a ligação era feita por controle direto, deste modo não se tinha um controle da velocidade, ou o robô estava parado ou com 100% de sua velocidade, e para fazer a inversão de sentidos, utilizavam-se relés."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2001",
+      "competition": "ENECA",
+      "position": "1º"
+    }
+  ],
+  "photo": "../../assets/images/robots/scorpion.webp"
+}

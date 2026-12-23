@@ -1,0 +1,53 @@
+{
+  "name": "Cueio",
+  "group": "combat",
+  "order": 10,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Featherweight (13,6kg)",
+    "pt": "Featherweight (13,6kg)"
+  },
+  "year": "2018",
+  "category": {
+    "en": "Featherweight (30lb)",
+    "pt": "Featherweight (13,6kg)"
+  },
+  "type": {
+    "en": "Vertical spinner",
+    "pt": "Vertical spinner"
+  },
+  "photo": "../../assets/images/robots/cueio.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=gG15WWWONJw&list=PLows0bbM74oJqWFYp2axzH-qSV7ry_jcA"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "The project was developed to replace the robot Groze’ and compete in the Winter Challenge XIV in 2018. For this competition it was realized that with the great development of the category, something new would be needed to remain competitive in search of the unprecedented 1st in the Featherweight."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cueio has a 7075-T6 aluminum, 6061 aluminum, HDPE and Hardox structure. Its vertical impact weapon inspired by the Federal M.T. is made of 4340 steel."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O projeto foi desenvolvido para substituir o robô Groze’ e competir na Winter Challenge XIV no ano de 2018. Para esta competição percebeu-se que com o grande desenvolvimento da categoria, seria necessário algo novo para se manter competitivo em busca do inédito 1º lugar da Featherweight."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "O Cueio conta conta com uma estrutura de alumínio 7075-T6, alumínio 6061, PEAD e Hardox. Sua arma de impacto vertical inspirada no Federal M.T. é feita de Aço 4340."
+      }
+    ]
+  }
+}

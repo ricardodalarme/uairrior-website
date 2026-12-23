@@ -1,0 +1,75 @@
+{
+  "name": "Grifo",
+  "order": 3,
+  "year": "–",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "With the evolution of the beetleweight category, Vespa electronics no longer supplied the current required for the robots’ locomotion engines. Soon it was necessary to develop a new electronics, called Grifo 1.0."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo.webp",
+        "alt": "grifo1"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo-2.webp",
+        "alt": "grifo2"
+      },
+      {
+        "type": "paragraph",
+        "text": "For Grifo’s switching, MOSFET’s were used that support up to 15A continuous and with small encapsulation. A novelty for the team was that this component uses BGA solder."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo-3.webp",
+        "alt": "grifo3"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo-4.webp",
+        "alt": "grifo4"
+      },
+      {
+        "type": "paragraph",
+        "text": "Due to the very limited space of the robots in the beetleweight category, the solution was to return to the electronic sandwiches, thus, two plates were designed, one for the power part and another for the control, both connected by a pin bar. In this way it was possible to design an electronics 21 × 22 (mm) in length."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Com a evolução da categoria Beetleweight, a eletrônica Vespa não supria mais a corrente necessária aos motores de locomoção dos robôs. Logo era preciso o desenvolvimento de uma nova eletrônica, denominada Grifo 1.0."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo.webp",
+        "alt": "grifo1"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo-2.webp",
+        "alt": "grifo2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para o chaveamento da Grifo, utilizou-se MOSFET’s que suportam até 15A contínuos e de pequeno encapsulamento. Uma novidade para a Equipe, foi que este componente utiliza-se da solda BGA."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo-3.webp",
+        "alt": "grifo3"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/grifo-4.webp",
+        "alt": "grifo4"
+      },
+      {
+        "type": "paragraph",
+        "text": "Devido ao espaço muito limitado dos robôs da categoria Beetleweight, a solução foi voltar às eletrônicas sanduíches, assim, duas placas foram projetadas, uma para a parte de potência e outra para o controle, ambas conectadas por uma barra de pinos. Dessa forma foi possível projetar uma eletrônica de 21×22(mm) de comprimento."
+      }
+    ]
+  }
+}

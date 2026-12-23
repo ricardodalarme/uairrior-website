@@ -1,0 +1,111 @@
+{
+  "name": "Sanduíche",
+  "order": 15,
+  "year": "2007",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Em 2007, após a conclusão do trabalho da placa de controle, a equipe Uairrior se concentrou na confecção da eletrônica de potência, que apresentava um maior grau de complexidade e envolvia um maior custo para o seu desenvolvimento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Na época a equipe utilizava a placa OSMC (Open Source Motor Control) e havia estudado a fundo o seu funcionamento. Com isso, decidiu-se adequar o circuito desta placa à utilização da Uai!rrior, de modo a otimizar o projeto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Após uma árdua pesquisa sobre quais componentes utilizar, quais modificações seriam feitas, entre outras coisas, optou–se pela utilização de transistores do tipo Mosfet de potência para o acionamento dos motores, proteção do circuito de controle e uma lógica diferente de acionamento do driver de potência."
+      },
+      {
+        "type": "paragraph",
+        "text": "Utilizou–se um Protoboard para fazer vários testes no circuito resultante e encontrar possíveis defeitos. Após alguns ajustes, obteve–se sucesso e com isso se iniciou uma nova fase na eletrônica: a confecção de um layout que atendesse a necessidade dos projetos desenvolvidos pela equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foram elaborados alguns protótipos para testes e correção dos possíveis erros. A Equipe utilizou um desses protótipos durante o 3º Winter Challenge, que ocorreu em 2006, na cidade de Amparo, afinal este é o melhor teste para encontrar possíveis defeitos que não poderiam ser simulados."
+      },
+      {
+        "type": "paragraph",
+        "text": "Assim, foram levantados os dados sobre os problemas encontrados na eletrônica após o evento, sendo que o principal problema estava relacionado com a comunicação entre as placas de controle e potência, devido à utilização de fios para este fim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foram realizadas pesquisas nesta área e por fim, a equipe encontrou uma solução: substituir o uso de cabos por conectores, de modo que as placas de potência fiquem conectadas diretamente a placa de controle. Como resultado cada uma das placas de potência passaram a se conectar a uma face da placa de controle, formando o que foi conhecido como “eletrônica sanduíche”."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Percebeu–se, após testes, que a comunicação não foi prejudicada e ainda houve uma melhora na resistência mecânica das placas. Foram realizadas novas simulações e testes que comprovaram a eficiência deste projeto e assim, este foi utilizado durante o 6º ENECA (Encontro Nacional de Estudantes de Controle e Automação), realizado em Curitiba – PR, em setembro de 2006."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ainda assim, o projeto não estava finalizado. Foram desenvolvidas melhorias para oferecer maior confiabilidade ao projeto, sendo estas tanto relacionadas ao hardware como ao software da eletrônica, de modo a permitir que se utilizasse a potência máxima estimada na proposta inicial da equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deste modo, a equipe Uai!rrior finalizou seu projeto da eletrônica no ano de 2007, sendo este conhecido como “eletrônica sanduíche”, sendo assim umas das primeiras equipes a desenvolver uma eletrônica completa para a categoria middleweight (54,5kg) totalmente confiável e de fácil adequação aos projetos da equipe. Essa eletrônica nos forneceu muito conhecimento para aprimorar os projetos atuais"
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Em 2007, após a conclusão do trabalho da placa de controle, a equipe Uairrior se concentrou na confecção da eletrônica de potência, que apresentava um maior grau de complexidade e envolvia um maior custo para o seu desenvolvimento."
+      },
+      {
+        "type": "paragraph",
+        "text": "Na época a equipe utilizava a placa OSMC (Open Source Motor Control) e havia estudado a fundo o seu funcionamento. Com isso, decidiu-se adequar o circuito desta placa à utilização da Uai!rrior, de modo a otimizar o projeto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Após uma árdua pesquisa sobre quais componentes utilizar, quais modificações seriam feitas, entre outras coisas, optou–se pela utilização de transistores do tipo Mosfet de potência para o acionamento dos motores, proteção do circuito de controle e uma lógica diferente de acionamento do driver de potência."
+      },
+      {
+        "type": "paragraph",
+        "text": "Utilizou–se um Protoboard para fazer vários testes no circuito resultante e encontrar possíveis defeitos. Após alguns ajustes, obteve–se sucesso e com isso se iniciou uma nova fase na eletrônica: a confecção de um layout que atendesse a necessidade dos projetos desenvolvidos pela equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foram elaborados alguns protótipos para testes e correção dos possíveis erros. A Equipe utilizou um desses protótipos durante o 3º Winter Challenge, que ocorreu em 2006, na cidade de Amparo, afinal este é o melhor teste para encontrar possíveis defeitos que não poderiam ser simulados."
+      },
+      {
+        "type": "paragraph",
+        "text": "Assim, foram levantados os dados sobre os problemas encontrados na eletrônica após o evento, sendo que o principal problema estava relacionado com a comunicação entre as placas de controle e potência, devido à utilização de fios para este fim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foram realizadas pesquisas nesta área e por fim, a equipe encontrou uma solução: substituir o uso de cabos por conectores, de modo que as placas de potência fiquem conectadas diretamente a placa de controle. Como resultado cada uma das placas de potência passaram a se conectar a uma face da placa de controle, formando o que foi conhecido como “eletrônica sanduíche”."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Percebeu–se, após testes, que a comunicação não foi prejudicada e ainda houve uma melhora na resistência mecânica das placas. Foram realizadas novas simulações e testes que comprovaram a eficiência deste projeto e assim, este foi utilizado durante o 6º ENECA (Encontro Nacional de Estudantes de Controle e Automação), realizado em Curitiba – PR, em setembro de 2006."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ainda assim, o projeto não estava finalizado. Foram desenvolvidas melhorias para oferecer maior confiabilidade ao projeto, sendo estas tanto relacionadas ao hardware como ao software da eletrônica, de modo a permitir que se utilizasse a potência máxima estimada na proposta inicial da equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deste modo, a equipe Uai!rrior finalizou seu projeto da eletrônica no ano de 2007, sendo este conhecido como “eletrônica sanduíche”, sendo assim umas das primeiras equipes a desenvolver uma eletrônica completa para a categoria middleweight (54,5kg) totalmente confiável e de fácil adequação aos projetos da equipe. Essa eletrônica nos forneceu muito conhecimento para aprimorar os projetos atuais"
+      }
+    ]
+  }
+}

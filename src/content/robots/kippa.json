@@ -1,0 +1,61 @@
+{
+  "name": "Kippa",
+  "group": "retired",
+  "order": 42,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg/3lb)",
+    "pt": "Beetleweight (1,36kg/3lb)"
+  },
+  "year": "2012 - 2018",
+  "category": {
+    "en": "Beetleweight (3lb)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "type": {
+    "en": "vertical spinner",
+    "pt": "vertical spinner"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=oaFbkEwvy78&list=PLows0bbM74oJAk8_mUWOVXbzXOE_x8WDy"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Robot Kippa was developed in 2012 with the intention of being light and agile in the beetleweight category (3lb). With a vertical weapon, a solid structure and an angular cut Kippa can be very agile and withstand large impacts."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its weapon is innovative, its disc is wider, which enhances its strokes. In addition, it is composed of two rear wheels allowing Kippa to be reversible."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Robô Kippa foi desenvolvido em 2012 com intuito de ser leve e ágil na categoria beetleweight (1,36kg). Com uma arma tipo vertical spinner, uma estrutura sólida e um corte angular o Kippa consegue ser bem ágil além de suportar grandes impactos."
+      },
+      {
+        "type": "paragraph",
+        "text": "A sua arma é inovadora, o seu disco é mais largo,o que potencializa seus golpes. Além disso, ele é composto por duas rodas traseiras permitindo que o Kippa seja reversível."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2012",
+      "competition": "Summer Challenge",
+      "position": "1°"
+    },
+    {
+      "year": "2012",
+      "competition": "Winter Challenge",
+      "position": "2°"
+    },
+    {
+      "year": "2018",
+      "competition": "Torneio Finit de Robótica",
+      "position": "1º"
+    }
+  ]
+}

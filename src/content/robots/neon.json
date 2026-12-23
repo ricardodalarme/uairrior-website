@@ -1,0 +1,48 @@
+{
+  "name": "Neon",
+  "group": "retired",
+  "order": 26,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2004",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Pneumatic arm",
+    "pt": "Braço pneumático"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Neon project was developed to participate in the 4th ENECA, which took place in Ouro Preto, a city in the south of Minas Gerais. Unlike the current days, the rule limited the weight to 120lb, and the fights took place between several robots simultaneously."
+      },
+      {
+        "type": "paragraph",
+        "text": "This was a project of great impact in 2004 because never before had a team gathered two weapons in a single robot, reaching third place in the category."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Projeto Neon foi desenvolvido para participar do 4° ENECA, que ocorreu em Ouro Preto. Diferentemente dos dias atuais, a regra limitava o peso em 50kg, e as lutas ocorriam entre vários robôs simultaneamente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Este foi um projeto de grande impacto em 2004 pois nunca antes uma equipe havia reunido duas armas em um único robô, alcançando o terceiro lugar na categoria."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2004",
+      "competition": "ENECA",
+      "position": "3º"
+    }
+  ]
+}

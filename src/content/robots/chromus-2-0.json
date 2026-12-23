@@ -1,0 +1,48 @@
+{
+  "name": "Chromus 2.0",
+  "group": "retired",
+  "order": 24,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2003",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (120lb)"
+  },
+  "type": {
+    "en": "Pneumatic arm",
+    "pt": "Braço pneumático"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "After success with the first Chromus, the team decided to invest in a project with greater gas storage capacity, and working at a higher pressure. Thus was born the Chromus 2.0. His pneumatic arm had a piston even more powerful than its predecessor, and could withstand, on average, up to 80 kg."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is worth mentioning that compressed nitrogen was used in the pneumatic arm, as it is an inert gas and therefore less dangerous than if compressed air was used."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Depois do sucesso com o primeiro Chromus, a equipe resolveu investir em um projeto com maior capacidade de armazenamento de gás, e trabalhando em uma pressão mais alta. Assim nasceu o projeto Chromus 2.0. O braço pneumático desse robô possuía um pistão ainda mais potente do que de seu antecessor, podendo aguentar, em média, até 80 Kg."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vale a pena ressaltar que era utilizado nitrogênio comprimido no braço pneumático, por se tratar de um gás inerte e, portanto menos perigoso do que se fosse utilizado ar comprimido"
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2004",
+      "competition": "ENECA",
+      "position": "3º"
+    }
+  ]
+}

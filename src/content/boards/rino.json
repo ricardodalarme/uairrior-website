@@ -1,0 +1,75 @@
+{
+  "name": "Rino",
+  "order": 4,
+  "year": "2013",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "The Rino electronics was developed with the aim of replacing the Gorila and Javali electronics. These presented problems with the H bridge drivers, which suffered stresses due to recurrent current peaks from use during combat, causing the burning of the components."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Rino electronics are used in robots in the hobbyweight categories, where robots weighing up to 12lb, Featherweight weighing up to 30lb, and Hockey-Pro, weighing 15lb, compete. This electronics controls two DC motors and has a circuit similar to the Mamute electronics. It is formed by a microcontroller that receives the signal from the receiver according to the control instructions made by the pilot and, through drivers capable of switching two complete H bridges, feed the locomotion motors through MOSFET’s."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino-3.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino-4.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "It made its debut at Winter Challenge 2013 and since then it has been shown to be efficient and reliable, as it supports current levels of up to 240A, light and compact, with dimensions of 59 × 60 (mm), it fits very well to the needs of the categories that are used."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A eletrônica Rino foi desenvolvida com o objetivo de substituir as eletrônicas Gorila e Javali. Estas apresentavam problemas com os drivers de ponte H, que sofriam estresses devido a picos de corrente recorrentes do uso durante os combates, ocasionando a queima dos componentes."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "A eletrônica Rino é utilizada em robôs das categorias Hobbyweight, onde competem robôs de até 5,44 kg, Featherweight, de até 13,6 kg, e Hockey-Pro, de 6,8 kg. Essa eletrônica controla dois motores DC e tem circuito similar ao da eletrônica Mamute. É formada por um microcontrolador que recebe o sinal do receptor conforme instruções do controle feitas pelo piloto e, através de drivers capazes de chavear duas pontes H completas, alimentam através de MOSFET´s os motores de locomoção."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino-4.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/rino-3.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Fez sua estreia na Winter Challenge 2013 e desde então vêm se mostrado eficiente e confiável, por suportar níveis de corrente de até 240 A, leve e compacta, com dimensões de 59×60(mm), se adequa muito bem às necessidades das categorias em que é utilizada."
+      }
+    ]
+  }
+}

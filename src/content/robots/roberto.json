@@ -1,0 +1,11 @@
+{
+  "name": "Roberto",
+  "group": "combat",
+  "order": 14,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Sumo radio controlled (3kg)",
+    "pt": "Sumo radio controlled (3kg)"
+  },
+  "photo": "../../assets/images/robots/roberto.webp"
+}

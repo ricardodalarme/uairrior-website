@@ -1,0 +1,63 @@
+{
+  "name": "Vespa",
+  "order": 7,
+  "year": "2012",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "The Team, aiming to expand its area of ​​operation, decided to participate in the combat categories antweight (1lb) and beetleweight (3lb), and as the main obstacle found in these modalities is the small space and the weight limit, it was The Vespa project was created, which is only 20 × 25 mm long and has the capacity to control 2 DC motors."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seeking to minimize and optimize the project, after a series of research done by the team, a SOIC encapsulation of the PIC16F628A microcontroller was used, contributing to the reduction of the size of this electronics. As they use small motors with low current consumption, it is possible to use full bridge integrated circuits to make the power part of the board, for Vespa the team opted for an SMD CI that controls an engine and has a maximum current of 3.5A , enough for these small fighters."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/vespa.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/vespa-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to compete also in the autonomous categories, pins were placed for the connection of external sensors in the electronics, thus being the first capable of being used, both in the radio controlled and in the autonomous categories."
+      },
+      {
+        "type": "paragraph",
+        "text": "His debut was at RoboGames 2012, reaching all expectations of the Team and bringing a world title with the robot Carrapato in the autonomous category, thus showing the great potential of the Team’s electronics."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A Equipe, visando ampliar a sua área de atuação, decidiu participar nas categorias de combate Antweight (0,454 g) e Beetleweight (1,36 kg), e como o principal obstáculo encontrado nestas modalidades é o pequeno espaço e o limite de peso, foi criado o projeto Vespa, que com apenas 20×25 mm de comprimento, tem capacidade de controlar 2 motores de corrente contínua."
+      },
+      {
+        "type": "paragraph",
+        "text": "Buscando minimizar e otimizar o projeto , após uma série de pesquisas feitas pela equipe, foi utilizado encapsulamento SOIC do microcontrolador PIC16F628A, contribuindo para a redução do tamanho desta eletrônica. Por utilizarem motores pequenos e de baixo consumo de corrente, é possível utilizar circuitos integrados de ponte completa para fazer a parte de potência da placa, para a Vespa a equipe optou por um CI SMD que controla um motor e tem corrente máxima de 3,5A, quantia suficiente para estes pequenos combatentes."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/vespa.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/vespa-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Com o intuito de competir também nas categorias autônomas, foram colocados pinos para a conexão de sensores externos na eletrônica, assim sendo a primeira capaz de ser utilizada, tanto nas categorias rádio controladas, como nas autônomas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sua estreia foi na RoboGames 2012, atingindo todas as expectativas da Equipe e trazendo um título mundial com o robô Carrapato na categoria autônoma, mostrando assim o grande potencial da eletrônica da Equipe."
+      }
+    ]
+  }
+}

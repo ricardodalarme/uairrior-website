@@ -1,0 +1,109 @@
+{
+  "name": "Colosso",
+  "group": "combat",
+  "order": 3,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Antweight (450g)",
+    "pt": "Antweight (450g)"
+  },
+  "year": "2017",
+  "category": {
+    "en": "Antweight (1lb)",
+    "pt": "Antweight (450g)"
+  },
+  "type": {
+    "en": "Vertical spinner (eggbeater)",
+    "pt": "Vertical spinner (eggbeater)"
+  },
+  "photo": "../../assets/images/robots/colosso.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=2BvNaT8-T-c&list=PLows0bbM74oLBM9C73CRNkyEMDQ5Z2p8f"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Right after the 2017 edition of RoboGames, a new robot in the antweight category was designed for several months later, at Winter Challenge XIII."
+      },
+      {
+        "type": "paragraph",
+        "text": "Named Colosso and inspired by the robot “The Bomb”, our new “heavyweight” was designed to be the biggest champion of the small arenas of the entire competitive robotics scene, after a bad performance of the other robot in the category team shown."
+      },
+      {
+        "type": "paragraph",
+        "text": "In its first competition, Colosso did not show a good result due to a problem in the weapon motor and its wheels were exposed, being easily remove."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2018:"
+      },
+      {
+        "type": "paragraph",
+        "text": "After a while, the robot was redesigned by the team, changing its structure to HDPE plastic with the intention of reducing its weight, reformulating a weapon and protecting it wheels."
+      },
+      {
+        "type": "paragraph",
+        "text": "With these changes our young Colosso won first place at IronCup 2018! Colosso has its structure made of HDPE, and a “drum” type weapon made of 6061 aluminum."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inspired by Ricota, a Beetleweight robot, or Colosso had its weapon replaced by an egg beater that occupies the entire rear of the robot, made of SAE 4340 steel."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Logo após a edição de 2017 da RoboGames, um novo robô da categoria antweight foi projetado para estrear poucos meses depois, na Winter Challenge XIII."
+      },
+      {
+        "type": "paragraph",
+        "text": "Batizado de Colosso e inspirado no robô “The Bomb”, nosso novo antweight foi projetado para ser o maior campeão das pequenas arenas de todo cenário competitivo da robótica, após um mal desempenho que outro robô da categoria da equipe vinha apresentando."
+      },
+      {
+        "type": "paragraph",
+        "text": "Em sua primeira competição Colosso não mostrou um bom resultado devido a um problema no motor de sua arma e suas rodas ficarem expostas, saindo muito facilmente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2018:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Depois de um certo tempo o robô foi reprojetado pela equipe mudando a sua estrutura para o plástico PEAD com a intenção de diminuir o seu peso, reformulando a arma e protegendo as rodas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Com essas mudanças nosso jovem Colosso conquistou o primeiro lugar na IronCup 2018!"
+      },
+      {
+        "type": "paragraph",
+        "text": "O Colosso possui sua estrutura feita de PEAD, e uma arma do tipo “drum” feita de alumínio 6061."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inspirado no Ricota, robô da Beetleweight, o Colosso teve sua arma substituída por um eggbeater que ocupa toda porção posterior do robô, feita de aço SAE 4340"
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2018",
+      "competition": "HackTudo",
+      "position": "2°"
+    },
+    {
+      "year": "2018",
+      "competition": "Iron Cup",
+      "position": "1°"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Javali",
+  "order": 8,
+  "year": "2012",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Some aspects of the plaque were mentioned in the Gorilla’s description, so the information here is specific to Boar electronics."
+      },
+      {
+        "type": "paragraph",
+        "text": "Intended for robots in the hobbyweight category (12lb), it has a reduced size (60 x 51 mm), power plans with less thickness and connections in the power area for welding the connection wires, battery and motors used, which consume less than 25A in this category."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/javali.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Being the most evolved electronics for the hobbyweight category, the Javali 1.0 project debuted at RoboGames 2012, where it presented an excellent performance, reaching all expectations of the Team."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Alguns aspectos da placa foram mencionados da descrição da Gorila, portanto, as informações presentes aqui são específicas da eletrônica Javali."
+      },
+      {
+        "type": "paragraph",
+        "text": "Destinada aos robôs da categoria Hobbyweight (5,5 kg), possui um tamanho reduzido (60 x 51 mm), planos de potência com menor espessura e conexões na área de potência para soldagem dos fios de conexão, para bateria e motores utilizados, que consomem menos de 25 A nesta categoria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Segue a visão em 3D do projeto:"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/javali.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Sendo a eletrônica mais evoluída para a categoria Hobbyweight, o projeto Javali 1.0 estreou na RoboGames 2012, onde apresentou um ótimo desempenho, atingindo todas as expectativa da Equipe."
+      }
+    ]
+  }
+}

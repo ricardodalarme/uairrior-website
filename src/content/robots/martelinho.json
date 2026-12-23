@@ -1,0 +1,69 @@
+{
+  "name": "Martelinho",
+  "group": "combat",
+  "order": 5,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Beetleweight (1,36kg)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "year": "2018",
+  "category": {
+    "en": "Beetleweight (3lb)",
+    "pt": "Beetleweight (1,36kg)"
+  },
+  "type": {
+    "en": "Vertical spinner",
+    "pt": "Vertical spinner"
+  },
+  "photo": "../../assets/images/robots/martelinho.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=sfEsBuhSLlg&list=PLows0bbM74oJSxmE4ZeUoxqSudVqtLJhg"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Martelinho is a Beetleweight Robot (3lb) created in 2018, being one of the newest projects of the Team."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its first competition was the Winter Challenge XIV, where it achieved a very satisfactory performance with the conquest of the 5th place in its category."
+      },
+      {
+        "type": "paragraph",
+        "text": "It was inspired by our Lightweight champion (60lb), Federal M.T.. For this reason, Martelinho has the versatility of this robot, with a vertical weapon and an interchangeable front."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Martelinho has a titanium and aluminum 7075-T6 armor, an interchangeable front (wedge) and a vertical impact weapon inspired by the Federal M.T. made of 4340 steel."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Martelinho é um Robô da categoria Beetleweight (1,36 Kg) criado em 2018, sendo um dos projetos mais novos da Equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sua primeira competição foi a Winter Challenge XIV, onde obteve um desempenho muito satisfatório com a conquista do 5º lugar na sua categoria."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foi inspirado em nosso campeão da Lightweight (27,4Kg), o Federal M.T. Por esse motivo, o Martelinho possui a versatilidade desse robô, contando com uma arma vertical e uma frente intercambiável."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Martelinho conta com uma armadura de titânio e alumìnio 7075-T6, uma frente (saia) intercambiável e com uma arma de impacto vertical inspirada no Federal M.T. feita de Aço 4340."
+      }
+    ]
+  }
+}

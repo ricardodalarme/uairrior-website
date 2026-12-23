@@ -1,0 +1,91 @@
+{
+  "name": "Duck",
+  "group": "combat",
+  "order": 8,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Hobbyweight (5,5kg)",
+    "pt": "Hobbyweight (5,5kg)"
+  },
+  "year": "2013",
+  "category": {
+    "en": "Hobbyweight (12lb)",
+    "pt": "Hobbyweight (5,44kg)"
+  },
+  "type": {
+    "en": "Vertical spinner",
+    "pt": "Vertical spinner"
+  },
+  "photo": "../../assets/images/robots/duck.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=R3t6McjKhK4&list=PLows0bbM74oKBtgxOnZcy0sq6HlNCU4M3"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Duck is a robot in the Hobbyweight category, of 12lb. In 2013 in order to retire our robot Butcher, the oldest so far, the team proposed to build a new Hobbyweight. The name “Duck” is due to the award of one of the team members when betting $ 1 on a teddy bear machine, resulting in a duck plush, which became the team’s mascot."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duck is in its fourth version. In its first version it had a polycarbonate back, with a wedge with no angulation at the front, this makes it easier for other robots to hit in during the fight. In addition, the wedge had a single support on the floor, making it not drive well."
+      },
+      {
+        "type": "paragraph",
+        "text": "In the second version, the back was still in polycarbonate, but the skirt started to be angled, which deflected the attacks well. The support point was made through two very short feet, however these feet were not efficient to ram the other robot. So the intention was to leave the weapon as exposed as possible."
+      },
+      {
+        "type": "paragraph",
+        "text": "Then, in the third version, they changed the polycarbonate rear to an aluminum one, which gave the robot more rigidity, which was a big problem, since it used to self-destruct. The foot was also changed, they placed a bigger one that can lift the opponent’s drum at the time of the attack, in addition to driving better with this change."
+      },
+      {
+        "type": "paragraph",
+        "text": "In its fourth and current version, the middle plate was removed and the weapon motor was placed in a “crib”, until the third version was used brushed Integy motors, in the fourth it was replaced by brushless Prop-Drive 28-36. The bearing was solid and the steel towers were removed, the wedge is not fully welded and the feet are machined."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Duck é um robô da categoria Hobbyweight, de 5,44Kg. Em 2013 com o intuito de aposentar o robô Butcher, o mais antigo até então, a equipe propôs-se a construção de um novo Hobbyweight. O nome “Duck” deve-se a premiação de um dos integrantes da equipe ao apostar $1 em uma máquina de ursinhos, resultando em uma pelúcia de um pato, que veio a tornar-se o mascote da equipe."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Duck encontra-se na sua quarta versão. No seu primeiro formato tinha uma traseira de policarbonato, com uma saia sem angulação na parte da frente, isso facilita o encaixe de outros robôs na hora da luta. Além disso a saia tinha um único apoio no chão, fazendo ele não andar bem."
+      },
+      {
+        "type": "paragraph",
+        "text": "Na segunda versão, a traseira ainda continuava de policarbonato, porém a saia passou a ser angulada, o que defletia bem os ataques. O ponto de apoio era feito através de dois pezinhos bem curtos, no entanto esses pezinhos não eram eficientes para rampar o outro robô. Assim a intenção era deixar a arma o mais exposta possível."
+      },
+      {
+        "type": "paragraph",
+        "text": "Depois, na terceira versão, mudaram a traseira de policarbonato para uma de alumínio, o que conferiu mais rigidez ao robô, o que era um grande problema, pois ele costumava se auto destruir. Também foi mudado o pezinho, colocaram um bem maior que consegue levantar o drum do oponente na hora do ataque, além de passar a andar melhor com essa alteração."
+      },
+      {
+        "type": "paragraph",
+        "text": "Em sua quarta e atual versão, foi retirado a chapa meio e colocou o motor da arma em um “bercinho”, até a terceira versão era utilizado motores escovados Integy, na quarta foi trocado por brushless Prop-Drive 28-36. O mancal ficou inteiriço e foi retirado as torres de aço, além da saia não ser totalmente soldada e os pezinhos são usinados."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2018",
+      "competition": "Winter Challenge XIV",
+      "position": "2°"
+    },
+    {
+      "year": "2017",
+      "competition": "Taça BH de Robótica",
+      "position": "1°"
+    },
+    {
+      "year": "2017",
+      "competition": "torneio FINIT de Robótica",
+      "position": "3°"
+    },
+    {
+      "year": "2014",
+      "competition": "Stem Tech Olympiad",
+      "position": "3°"
+    }
+  ]
+}

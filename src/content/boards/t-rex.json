@@ -1,0 +1,79 @@
+{
+  "name": "T-REX",
+  "order": 5,
+  "year": "2013",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "The T-REX is an electronics that was used in the weapons of the robots of the lightweight and middleweight categories, the Federal M.T. and General respectively. T-REX came to replace the Arma 2.1 electronics, an electronics that was unreliable, because in some rounds the MOSFET’s would burn in “open”, firing the weapon, so it was necessary a new project that would solve the problems of the old electronics."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "In the new project, the discrete MOSFET’s were replaced by SMD’s. Two MOSFETs were also added, with this change, their internal diodes, also called Freewheeling diodes, were used to protect the electronics against motor voltage spikes caused by the electromotive force."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex-3.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex-4.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "When the weapon mechanism suffers some damage, a current spike occurs, which applied over a long period can burn the engine. In order to prevent this from occurring, sensing is performed, which cuts off the weapon’s power supply, thus preventing further damage."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A T-REX é uma eletrônica que foi usada na arma dos robôs das categorias Lightweight e Middleweight, os robôs Federal M.T. e General respectivamente. A T-REX veio para substituir a eletrônica Arma 2.1, eletrônica que não era confiável, pois em alguns rounds os MOSFET’s queimavam em “aberto”, disparando a arma, sendo assim era necessário um novo projeto que suprisse os problemas da antiga eletrônica."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "No novo projeto, os MOSFET´s do tipo discretos foram trocados por SMD’s. Também foram acrescentados dois MOSFET´s, com essa mudança, seus diodos internos, também chamados de diodos de Freewhelling, foram utilizados para a proteção da eletrônica contra picos de tensão do motor causados pela força contra eletromotriz"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex-3.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/t-rex-4.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Quando o mecanismo da arma sofre algum dano, ocorre um pico de corrente, que aplicada em um longo período pode queimar o motor. Para evitar que isso ocorra realiza-se um sensoriamento, que corta a alimentação da arma, evitando assim danos maiores."
+      },
+      {
+        "type": "paragraph",
+        "text": "A T-REX tem dimensão de 60 x 52,5(mm) e foi utilizada nas seguintes competições: Summer Challenge 2012, RoboGames 2013 e Winter Challenge 2013 e essa funcionou perfeitamente em todas as competições, não sendo detectados problemas de nenhuma espécie."
+      }
+    ]
+  }
+}

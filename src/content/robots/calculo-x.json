@@ -1,0 +1,48 @@
+{
+  "name": "Cálculo X",
+  "group": "retired",
+  "order": 38,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Hobbyweight (5,45kg/12lb)",
+    "pt": "Hobbyweight (5,45kg/12lb)"
+  },
+  "year": "2011",
+  "category": {
+    "en": "Hobbyweight (12lb)",
+    "pt": "Hobbyweight (5,44kg)"
+  },
+  "type": {
+    "en": "Ramp",
+    "pt": "Rampa"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Calculo X was born from the design of a hockey, with its original weight of 14lb. It was then that the team decided to enter the robot in the hobbyweight category (12lb) and thus, the calculos X fight in the big arena, and gave a nice show, winning its second place in the first edition of Summer Challenge."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Calculation X, as well as the hockey team has a body made of aluminum 7075-T6 and a pair of “paws”, which was replaced by an wedge in front of the combat robot."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Cálculo X nasceu do projeto de um hockey, com seu peso originalmente em 6,8kg. Foi então que a equipe decidiu inscrever o robô na categoria hobbyweight (5,45kg) e dessa forma, o cálculo x lutou na arena grande, e deu um belo show, conquistando o seu segundo lugar na primeira edição da Summer Challenge."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Cálculo X, assim como o time de hockeys tem uma estrutura feita de alumínio 7075-T6 e um par de “patinhas”, que foi substituída por uma rampa inteiriça na frente do robô para o combate."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2011",
+      "competition": "Summer Challenge I",
+      "position": "2°"
+    }
+  ]
+}

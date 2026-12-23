@@ -1,0 +1,111 @@
+{
+  "name": "Sandwich",
+  "order": 12,
+  "year": "2007",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "In 2007, after completing the work of the control board, the Uairrior team focused on making power electronics, which had a higher degree of complexity and involved a higher cost for its development."
+      },
+      {
+        "type": "paragraph",
+        "text": "At the time, the team used the OSMC (Open Source Motor Control) board and had thoroughly studied its operation. With that, it was decided to adapt the circuit of this board to the use of Uairrior, in order to optimize the project."
+      },
+      {
+        "type": "paragraph",
+        "text": "After an arduous research on which components to use, which modifications would be made, among other things, it was decided to use power Mosfet type transistors to drive the motors, protect the control circuit and a different logic to power driver."
+      },
+      {
+        "type": "paragraph",
+        "text": "A Protoboard was used to make several tests on the resulting circuit and to find possible defects. After some adjustments, it was successful and a new phase in electronics started: the making of a layout that would meet the needs of the projects developed by the team."
+      },
+      {
+        "type": "paragraph",
+        "text": "Some prototypes were developed for testing and correcting possible errors. The team used one of these prototypes during the 3rd Winter Challenge, which took place in 2006, in the city of Amparo, after all this is the best test to find possible defects that could not be simulated."
+      },
+      {
+        "type": "paragraph",
+        "text": "So, data were collected on the problems found in the electronics after the event, and the main problem was related to the communication between the control and power boards, due to the use of wires for this purpose."
+      },
+      {
+        "type": "paragraph",
+        "text": "Research was carried out in this area and, finally, the team found a solution: replace the use of cables with connectors, so that the power boards are directly connected to the control board. As a result, each of the power boards started to connect to one side of the control board, forming what was known as “sandwich electronics”."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "It was noticed, after tests, that communication was not impaired and there was still an improvement in the mechanical resistance of the plates. New simulations and tests were carried out to prove the efficiency of this project and thus, it was used during the 6th ENECA (National Meeting of Control and Automation Students), held in Curitiba – PR, in September 2006."
+      },
+      {
+        "type": "paragraph",
+        "text": "Still, the project was not finished. Improvements were developed to offer greater reliability to the project, which are related to both hardware and electronics software, in order to allow the maximum power estimated in the team’s initial proposal to be used."
+      },
+      {
+        "type": "paragraph",
+        "text": "In this way, the Uairrior team finalized its electronics project in 2007, which is known as “sandwich electronics”, thus being one of the first teams to develop a complete electronics for the middleweight (120lb) category, totally reliable and easily adapted to the team’s projects. This electronics provided us with a lot of knowledge to improve current projects."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "In 2007, after completing the work of the control board, the Uairrior team focused on making power electronics, which had a higher degree of complexity and involved a higher cost for its development."
+      },
+      {
+        "type": "paragraph",
+        "text": "At the time, the team used the OSMC (Open Source Motor Control) board and had thoroughly studied its operation. With that, it was decided to adapt the circuit of this board to the use of Uairrior, in order to optimize the project."
+      },
+      {
+        "type": "paragraph",
+        "text": "After an arduous research on which components to use, which modifications would be made, among other things, it was decided to use power Mosfet type transistors to drive the motors, protect the control circuit and a different logic to power driver."
+      },
+      {
+        "type": "paragraph",
+        "text": "A Protoboard was used to make several tests on the resulting circuit and to find possible defects. After some adjustments, it was successful and a new phase in electronics started: the making of a layout that would meet the needs of the projects developed by the team."
+      },
+      {
+        "type": "paragraph",
+        "text": "Some prototypes were developed for testing and correcting possible errors. The team used one of these prototypes during the 3rd Winter Challenge, which took place in 2006, in the city of Amparo, after all this is the best test to find possible defects that could not be simulated."
+      },
+      {
+        "type": "paragraph",
+        "text": "So, data were collected on the problems found in the electronics after the event, and the main problem was related to the communication between the control and power boards, due to the use of wires for this purpose."
+      },
+      {
+        "type": "paragraph",
+        "text": "Research was carried out in this area and, finally, the team found a solution: replace the use of cables with connectors, so that the power boards are directly connected to the control board. As a result, each of the power boards started to connect to one side of the control board, forming what was known as “sandwich electronics”."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/sandwich-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "It was noticed, after tests, that communication was not impaired and there was still an improvement in the mechanical resistance of the plates. New simulations and tests were carried out to prove the efficiency of this project and thus, it was used during the 6th ENECA (National Meeting of Control and Automation Students), held in Curitiba – PR, in September 2006."
+      },
+      {
+        "type": "paragraph",
+        "text": "Still, the project was not finished. Improvements were developed to offer greater reliability to the project, which are related to both hardware and electronics software, in order to allow the maximum power estimated in the team’s initial proposal to be used."
+      },
+      {
+        "type": "paragraph",
+        "text": "In this way, the Uairrior team finalized its electronics project in 2007, which is known as “sandwich electronics”, thus being one of the first teams to develop a complete electronics for the middleweight (120lb) category, totally reliable and easily adapted to the team’s projects. This electronics provided us with a lot of knowledge to improve current projects."
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Rico",
+  "group": "combat",
+  "order": 1,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Fairyweight (150g)",
+    "pt": "Fairyweight (150g)"
+  },
+  "photo": "../../assets/images/robots/rico.webp"
+}

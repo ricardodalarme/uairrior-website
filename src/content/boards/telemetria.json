@@ -1,0 +1,115 @@
+{
+  "name": "Telemetria",
+  "order": 6,
+  "year": "–",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Telemetry is a technology responsible for the remote control of events that occur on a machine during its operation. It is basically a technique of obtaining, processing and transmitting data. Through telemetry you can monitor everything that is happening internally on your machine, such as the current being sent to the motors, the battery voltage, etc. It is a technology widely used in motor sports and, more over, it is being widely used in the transport industries."
+      },
+      {
+        "type": "paragraph",
+        "text": "For the Uairrior team, Telemetry is an efficient way to have more precise information control than what happens internally with the robots during the combat, thus bringing greater security and confidence to the team, who will be able to check in real time its operation. This, with the use of this information we will be able to check which problems, or possible problems that may occur and avoid or solve them in the best possible way."
+      },
+      {
+        "type": "paragraph",
+        "text": "Logically, the pilot will have access to this information and it dictates what actions he should take during the combat."
+      },
+      {
+        "type": "paragraph",
+        "text": "Basically Uairrior Telemetry aims to monitor locomotion and weapon currents and also inform battery voltage. This communication is made in the following way: there is an electronics designed by the Team itself that is connected to hall window sensors, in this way, the power cables that go to the motor pass through this sensor and it identifies the current that is passing to that he can send the information to the electronics."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Therefore, the designed electronics are responsible for reading this signal and amplifying it. Once this is done, the amplified signal is sent to the XBee shield and it will be responsible for making wireless communication with the monitoring software. This communication is relatively simple. The shield connected to the Telemetry electronics sends the signal (wirelessly) to another XBee shield, this second is connected to a third electronics that converts the signal from serial format to be read in a USB port."
+      },
+      {
+        "type": "paragraph",
+        "text": "It is through this USB port that the computer will receive the final information about the current. This information is sent to a software (also developed by the Team) that in addition to presenting the graphics referring to the currents and battery voltage, it also receives images from a video camera that records the fight in real time, this is important for the responsible for monitoring can know what is causing the variations in the current."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria-3.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria-4.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Anyway, it is easy to see how advantageous this information is, especially for the pilot, who will have much more security during combat and will take the right actions at the right time."
+      },
+      {
+        "type": "paragraph",
+        "text": "We can conclude that telemetry is a technology that brings much more confidence and security, in addition to providing a broad knowledge about the machine with which it is working, which is extremely important and effective, especially when it comes to the Robot War, since during a fight several things can happen with the robot and it is necessary to be prepared for any possible problem. After all, as they say: “you never know what can happen inside the arena”."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A Telemetria é uma tecnologia responsável pelo controle à distância dos eventos que ocorrem em uma máquina durante seu funcionamento. Basicamente é uma técnica de obtenção, processamento e transmissão de dados. Através da telemetria você pode monitorar tudo o que está acontecendo internamente na sua máquina, como a corrente que está sendo enviada para os motores, a tensão da bateria, etc. É uma tecnologia bastante utilizada em esportes automobilísticos e, além disso, está sendo largamente utilizada nas indústrias de transportes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para a equipe Uairrior a Telemetria é uma eficiente forma de ter um controle de informação mais preciso do que acontece internamente com os robôs durante o combate, trazendo assim maior segurança e confiança para a equipe, que poderá verificar em tempo real o seu funcionamento. Assim, com a utilização dessas informações poderemos checar quais os problemas, ou possíveis problemas que podem vir a ocorrer e evitá-los ou solucioná-los da melhor forma possível."
+      },
+      {
+        "type": "paragraph",
+        "text": "Logicamente o piloto terá acesso a estas informações e elas ditam quais atitudes ele deve tomar durante o combate."
+      },
+      {
+        "type": "paragraph",
+        "text": "Basicamente a Telemetria da Uairrior tem como objetivo fazer o monitoramento das correntes das locomoções e da arma e também informar a tensão da bateria. Esta comunicação é feita da seguinte forma: existe uma eletrônica projetada pela própria Equipe que fica conectada a sensores de janela hall, desta forma, os cabos de energia que vão para o motor passam por este sensor e ele identifica qual a corrente que está passando para que ele possa enviar para a eletrônica as informações."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Portanto a eletrônica projetada fica responsável por ler este sinal e amplificá-lo. Uma vez feito isso, o sinal amplificado é enviado para o shield XBee e será ele o responsável por fazer a comunicação sem fio com o software de monitoramento. Esta comunicação é relativamente simples. O shield conectado na eletrônica Telemetria envia o sinal (sem fio) para outro shield XBee, este segundo é conectado a uma terceira eletrônica que converte o sinal de formato serial para ser lido em uma porta USB."
+      },
+      {
+        "type": "paragraph",
+        "text": "É através desta porta USB que o computador receberá as informações finais sobre a corrente. Estas informações são enviadas para um software (também desenvolvido pela Equipe) que além de apresentar os gráficos referentes às correntes e a tensão da bateria, também recebe imagens de uma câmera de vídeo que grava em tempo real a luta, isso é importante para que o responsável pelo monitoramento possa saber o que está provocando as variações na corrente."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria-3.webp",
+        "alt": ""
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/telemetria-4.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Enfim, é fácil perceber o quão vantajosas são estas informações, sobretudo para o piloto, que terá muito mais segurança durante o combate e tomará as atitudes certas no momento certo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Podemos concluir que a telemetria é uma tecnologia que traz muito mais confiança e segurança, além de fornecer um amplo conhecimento sobre a máquina com que se está trabalhando o que é extremamente importante e eficaz, ainda mais se tratando da Guerra de Robôs, já que durante uma luta diversas coisas podem acontecer com o robô e é necessário estar preparado para qualquer problema possível. Afinal, como dizem: “nunca se sabe o que pode acontecer dentro da arena”."
+      }
+    ]
+  }
+}

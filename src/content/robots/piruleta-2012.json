@@ -1,0 +1,11 @@
+{
+  "name": "Piruleta",
+  "group": "retired",
+  "order": 53,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Antweight (450g/1lb)",
+    "pt": "Antweight (450g/1lb)"
+  },
+  "year": "2012"
+}

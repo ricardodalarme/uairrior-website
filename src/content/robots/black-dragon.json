@@ -1,0 +1,49 @@
+{
+  "name": "Black Dragon",
+  "group": "combat",
+  "order": 13,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Heavyweight (114kg)",
+    "pt": "Heavyweight (114kg)"
+  },
+  "year": "2019",
+  "category": {
+    "en": "Heavyweight (250lb)",
+    "pt": "Heavyweight (114kg)"
+  },
+  "type": {
+    "en": "vertical spinner (Eggbeater)",
+    "pt": "vertical spinner (Eggbeater)"
+  },
+  "photo": "../../assets/images/robots/black-dragon.webp",
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Inspired by the Federal M.T. and General, and with an innovation differential regarding the type of weapon, the Black Dragon robot was born for [BattleBots Season 4 (2019)](/pt/uairrior-na-battlebots/). Its design follows the lines of the Federal M.T. robot, using large and exposed wheels, a rigid structure with frontal protection, and an impact weapon, in addition to a flamethrower system."
+      },
+      {
+        "type": "paragraph",
+        "text": "Black Dragon was born out of Uairrior’s dream of participating in BattleBots. There were many years of improvement in our projects for this achievement."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Inspirado pelo Federal M.T. e General, e com um diferencial de inovação quanto ao tipo de arma, o robô Black Dragon nasceu para BattleBots Season 4 (2019). Seu design segue as linhas da Federal M.T. robô, que utiliza rodas grandes e expostas, estrutura rígida com proteção frontal e arma de impacto, além de sistema lança-chamas."
+      },
+      {
+        "type": "paragraph",
+        "text": "O Black Dragon nasceu do sonho da Uairrior de participar de BattleBots. Foram muitos anos de aprimoramento em nossos projetos para essa conquista."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2019",
+      "competition": "Desperado Tournament",
+      "position": "1º"
+    }
+  ]
+}

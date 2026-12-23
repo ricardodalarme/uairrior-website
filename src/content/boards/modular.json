@@ -1,0 +1,61 @@
+{
+  "name": "Modular",
+  "order": 10,
+  "year": "2010",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Uairrior electronics, over the years of research and design, have evolved significantly. Made with components with great capacity to dissipate power and sensor and protection circuits that acted to minimize the effect of overvoltages and overcurrents. However, due to the high current demand and the high possibility of short circuits caused by metal chips, the circuit needed maintenance. Thus, the idea arose to make a plate that is easy to maintain and replace, that was small and reliable."
+      },
+      {
+        "type": "paragraph",
+        "text": "In the project, for each H Bridge controlling an engine there is an aggregate control circuit. As each robot has at least two motors, if a bridge does not work, the other module would not need to be replaced, hence the name Modular Electronics."
+      },
+      {
+        "type": "paragraph",
+        "text": "The circuit itself has not been changed, only a few protections have been added, for example, the TVS (transient voltage suppressor), a component responsible for absorbing voltage spikes. The size of the copper tracks was increased and, through calculations, it was found that a minimum of 2 oz of thickness would be required."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/modular.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "At (80 × 58) mm, its layout was entirely designed on the National Instruments Ultiboard. The topology of the components follows current levels, symmetry, visual character and ease of maintenance."
+      },
+      {
+        "type": "paragraph",
+        "text": "Initially made for 120lb robots, the Uairrior Modular Electronics has already been used in a 30lb featherweight robot, due to its small size and reliability. Used since the Winter Challenge 2010. The team has been working on more protection circuits and improving the control circuit used, bringing this circuit more and more to a professional level. It is certainly an electronics to take as a base for the current ones."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A eletrônica da Uairrior, ao longo dos anos de pesquisa e projeto, evoluiu de maneira significativa. Elaborada com componentes com grande capacidade de dissipar potência e circuitos sensores e de proteção que atuavam para diminuir ao máximo o efeito de sobretensões e sobrecorrentes. Porém, pela grande demanda de corrente e alta possibilidade de curto-circuitos causada por limalhas de metal, o circuito precisava de manutenção. Assim, surgiu a ideia de se fazer uma placa de fácil manutenção e reposição, que fosse pequena e confiável."
+      },
+      {
+        "type": "paragraph",
+        "text": "No projeto, para cada Ponte H comandando um motor existe um circuito de controle agregado. Como cada robô possui pelo menos dois motores, caso uma Ponte não funcionasse, o outro módulo não precisaria ser trocado, daí o nome Eletrônica Modular."
+      },
+      {
+        "type": "paragraph",
+        "text": "O circuito em si não foi alterado, apenas algumas proteções foram adicionadas como, por exemplo, o TVS (transient voltage suppressor), componente responsável por absorver picos de tensão. O tamanho das trilhas de cobre foi aumentado e, através de cálculos, foi constatado que seria necessário, no mínimo, 2 oz de espessura nas mesmas."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/modular.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Com (80×58) mm, seu layout foi totalmente projetado no Ultiboard da National Instruments. A topologia dos componentes obedece a níveis de corrente, simetria, caráter visual e facilidade na manutenção."
+      },
+      {
+        "type": "paragraph",
+        "text": "Feita a princípio para robôs de 54,5 Kg, a Eletrônica Modular Uairrior já foi usada em um robô da categoria Featherweight de 13,6Kg, pelo tamanho reduzido e confiabilidade. Utilizada desde o Winter Challenge de 2010. A equipe vem trabalhando em mais circuitos de proteção e na melhoria do circuito de controle utilizado, trazendo cada vez mais este circuito para um patamar profissional. Com certeza é uma eletrônica para se levar de base para as atuais."
+      }
+    ]
+  }
+}

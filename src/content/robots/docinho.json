@@ -1,0 +1,71 @@
+{
+  "name": "Docinho",
+  "group": "retired",
+  "order": 25,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2006",
+  "category": {
+    "en": "middleweight (120lb)",
+    "pt": "middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "vertical spinner",
+    "pt": "vertical spinner"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=_wsInfuerKs"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Docinho was designed in order to participate in the Robot War, an event that took place together with the 6th ENECA. The initial idea was to merge the main characteristics of two very successful predecessor robots: the Dragster robot ramp and resistance and the Vingador robot revolving weapon, both designed and executed in 2005. In addition, a very bold design was created in its body, different from the traditional robots participating in the competition, both in terms of shape and symmetry, a fact widely explored in international competitions and used in Brazil by few teams."
+      },
+      {
+        "type": "paragraph",
+        "text": "Modifications, such as the position of the disc and the width of the rear base, gave Docinho an advantage over its direct predecessoVingador: stability and reversibility. The idea of ​​this project was to create a robot as a puzzle, that is, with pieces that are easy to fit and fix using screws. This would facilitate any necessary assembly and disassembly."
+      },
+      {
+        "type": "paragraph",
+        "text": "A novelty in relation to previous projects is the arrangement of the wheels. There are four wheels for the robot, arranged two by two, a pair on the bottom of the robot (wheels in contact with the ground) and another pair on the top surface of the robot (wheel that will be in contact with the ground if the robot turns). This arrangement is the main feature of the robot’s symmetry."
+      },
+      {
+        "type": "paragraph",
+        "text": "The body of Docinho is basically made of two aluminum plates and pieces of various shapes and dimensions, properly designed for the robot. The aluminum sheets were laser cut, due to the complexity of shapes and the large number of relief holes. The disc, along with the drive system, are supported by a tower-shaped body, which gives the set a great rigidity. The side protection is made by curved 4 mm polymer plates, giving the robot the ability to, if it is hit laterally, rotate, returning to the wheels again."
+      },
+      {
+        "type": "paragraph",
+        "text": "In order to obtain the entire mechanical body of the robot with a single piece, a 7075-T6 aluminum block was machined, the same material being used for the disc body, a characteristic that is resistant to fractures, since the suffered impact dissipates throughout the body evenly."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O robô Docinho foi projetado com o intuito de participar da Guerra de Robôs, evento ocorrido juntamente com o 6º ENECA. A ideia inicial era fundir as principais características de dois robôs antecessores de bastante sucesso: a rampa e resistência do robô Dragster e a arma giratória do robô Vingador, ambos projetados e executados no ano de 2005. Além disso, criou-se um design bastante arrojado em sua estrutura, diferente dos robôs tradicionais participantes da competição, tanto pela forma quanto pela simetria, fato este amplamente explorado em competições internacionais e utilizado no Brasil por poucas equipes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Modificações, como a posição do disco e a largura da base traseira, conferiram ao Docinho uma vantagem em relação ao seu antecessor direto o Vingador: estabilidade e reversibilidade. A ideia deste projeto foi criar um robô como um quebra-cabeça, ou seja, com peças de fácil encaixe e fixação através de parafusos. Isto facilitaria qualquer montagem e desmontagem necessária."
+      },
+      {
+        "type": "paragraph",
+        "text": "Uma novidade em relação aos projetos anteriores é a disposição das rodas. São quatro rodas para o robô, dispostas duas a duas, um par na parte inferior do robô (rodas em contato com o solo) e outro par na superfície superior do robô (roda que estarão em contato com o solo caso o robô vire). Esta disposição é a principal característica da simetria do robô."
+      },
+      {
+        "type": "paragraph",
+        "text": "A estrutura do Docinho é feita basicamente por duas chapas de alumínio e peças de diversos formatos e dimensões devidamente projetadas para o robô. As chapas de alumínio foram cortadas a laser, devido à complexibilidade de formas e grande quantidade de furos de alívio. O disco de impacto, junto ao sistema de locomoção, são sustentados por uma estrutura em forma de torre, que confere uma grande rigidez ao conjunto. A proteção lateral é feita por placas de policarbonato de 4 mm curvadas, dando ao robô a capacidade de, caso seja atingido lateralmente, girar, voltando a ficar sobre as rodas novamente."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2008",
+      "competition": "Winter Challenge",
+      "position": "3º"
+    }
+  ]
+}

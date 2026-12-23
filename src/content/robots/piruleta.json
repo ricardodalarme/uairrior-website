@@ -1,0 +1,52 @@
+{
+  "name": "Piruleta",
+  "group": "retired",
+  "order": 47,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Antweight (450g/1lb)",
+    "pt": "Antweight (450g/1lb)"
+  },
+  "year": "2019",
+  "category": {
+    "en": "Antweight (1lb)",
+    "pt": "Antweight (450g)"
+  },
+  "type": {
+    "en": "Horizontal spinner (Undercutter)",
+    "pt": "Horizontal spinner (Undercutter)"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=E5NcU5PDx9k&list=PLows0bbM74oKWTLTRGdkFwb-IcUBdjCba"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Piruleta was born in 2019, being considered a horizontal undercutter, that is, a horizontal robot with its weapon rotating parallel to the ground. It was built just one week away from Winter Challenge XV."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2012:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Piruleta has its structure formed by aluminum 7075-T6, with a weapon of Hardox."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O Piruleta nasceu no ano de 2019, sendo considerado um horizontal undercutter, ou seja, um robô horizontal com sua arma girando paralelamente ao chão. Ele foi construído faltando apenas uma semana para a Winter Challenge XV."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2012:"
+      },
+      {
+        "type": "paragraph",
+        "text": "O Piruleta tem sua estrutura formada por alumínio 7075-T6, com uma arma de Hardox."
+      }
+    ]
+  }
+}

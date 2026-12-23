@@ -1,0 +1,77 @@
+{
+  "name": "Kowalski",
+  "group": "combat",
+  "order": 0,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Fairyweight (150g)",
+    "pt": "Fairyweight (150g)"
+  },
+  "year": "2020",
+  "category": {
+    "en": "fairyweight (0,33lb)",
+    "pt": "fairyweight (150g)"
+  },
+  "type": {
+    "en": "vertical spinner",
+    "pt": "vertical spinner"
+  },
+  "photo": "../../assets/images/robots/kowalski.webp",
+  "videos": [
+    "https://www.youtube.com/watch?v=uEinISr4QEs"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "With the category coming to Brazil, it was thought about making another project for the category. Kowalski was inspired by our beetleweighyt robot Martelinho. And already becoming champion in his first competition."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "It has great versatility to fight against several robots, because it is possible to make changes to your wedge and still allow the coupling of “forks”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its body is entirely 3D, as it is a lightweight material and easy to manufacture, it proved to be a great choice, as it lasted several fights without suffering major damage."
+      },
+      {
+        "type": "paragraph",
+        "text": "It features a wedge made of titanium to fight active weapon robots, and 7075-T6 Aluminum forks to fight wedges."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its drive system is composed of two micro Polulu motors, that are used in Recruta and other antweight robots . The weapon motor is a DYS 1806 of 1400kv, being a lightweight and powerful motor of this category. The weapon motor is coupled inside the weapon, being held by pressure, thus facilitating its transmission."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Com a vinda da categoria para o Brasil, foi pensado em fazer outro projeto para a categoria. O Kowalski foi inspirado no robô Martelinho, da categoria beetleweight. E já se consagrando campeão em sua primeira competição."
+      },
+      {
+        "type": "paragraph",
+        "text": "Build report 2020:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ele conta com uma grande versatilidade para lutar contra diversos robôs, pois pode-se realizar alterações em sua saia e ainda permitir o acoplamento de “forks”."
+      },
+      {
+        "type": "paragraph",
+        "text": "A sua carcaça é inteira de 3D, por ser um material leve e fácil de fabricar, ela provou ser uma ótima escolha, já que durou diversas lutas sem sofrer grandes danos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ele possui uma saia feita de titânio para lutar contra robôs de arma ativa, e “forks” de Alumínio 7075-T6 para lutar contra rampas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Em sua locomoção ele usa motores micro Polulu, também usado no Recruta e nos robôs da categoria antweight. O motor de sua arma é um DYS 1806 de 1400kv, é um motor leve e de grande potência. O motor da arma é acoplado dentro da arma, sendo preso por pressão, sendo assim, facilita a sua transmissão."
+      }
+    ]
+  }
+}

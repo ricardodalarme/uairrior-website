@@ -1,0 +1,11 @@
+{
+  "name": "Cálculinhos Team",
+  "group": "hockey",
+  "order": 16,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Hockey-mini (3,4kg)",
+    "pt": "Hockey-mini (3,4kg)"
+  },
+  "photo": "../../assets/images/robots/calculinhos.webp"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "USI",
+  "group": "retired",
+  "order": 35,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Featherweight (13,6kg/30lb)",
+    "pt": "Featherweight (13,6kg/30lb)"
+  },
+  "year": "2015",
+  "category": {
+    "en": "Featherweight (30lb)",
+    "pt": "Featherweight (13,6kg)"
+  },
+  "type": {
+    "en": "Ramp",
+    "pt": "Rampa"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=8JqM-cpyG6A"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "USI was a robot designed for the 2015 URC to fight featherweight. In this competition the fights of this category were in duo, the duo of USI was the robot Cerberus. When we won third place the trophy was cut in half to be divided between the teams."
+      },
+      {
+        "type": "paragraph",
+        "text": "USI was a ramp, totally made of Hardox steel and during the fights it presented many problems in the receiver, but it was never solved, because the robot was retired that same year."
+      },
+      {
+        "type": "paragraph",
+        "text": "The name USI was in honor of the company Usivale, which cut all the plates of Hardox for the robot to be born."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O USI foi um robô projetado para a URC de 2015, para lutar a categoria featherweight. Nessa competição as lutas dessa categoria eram em dupla, a dupla do USI foi o robô Cérbero. Ao conquistarmos o terceiro lugar o troféu foi cortado ao meio para ser dividido entre as equipes."
+      },
+      {
+        "type": "paragraph",
+        "text": "O USI era uma rampa, totalmente feito de aço Hardox e durante as lutas apresentava muitos problemas no receptor, porém nunca foi solucionado, pois o robô foi aposentado naquele mesmo ano."
+      },
+      {
+        "type": "paragraph",
+        "text": "O nome USI foi em homenagem a empresa Usivale, que cortou todas as chapas de Hardox para que o robô nascesse."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2015",
+      "competition": "Submarino URC",
+      "position": "3°"
+    }
+  ]
+}

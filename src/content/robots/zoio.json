@@ -1,0 +1,11 @@
+{
+  "name": "Zoio",
+  "group": "retired",
+  "order": 49,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Sumo radiocontrolled 3kg",
+    "pt": "Sumo radiocontrolled 3kg"
+  },
+  "year": "2022"
+}

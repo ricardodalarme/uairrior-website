@@ -1,0 +1,53 @@
+{
+  "date": "2019-05-14",
+  "pt": {
+    "slug": "uairrior-na-battlebots",
+    "title": "Uai!rrior na BattleBots",
+    "excerpt": "No último mês, tivemos a honra de participar de uma das maiores competições televisionadas do mundo, a BattleBots.",
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "No último mês, tivemos a honra de participar de uma das maiores competições televisionadas do mundo, a BattleBots."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/uairrior-na-battlebots.webp",
+        "alt": "Parte dos membros que foram representar a Uai!rrior na BattleBots 2019",
+        "caption": "Parte dos membros que foram representar a Uai!rrior na BattleBots 2019"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tendo seu início em 1999, a BattleBots hoje é a maior competição televisionada de robôs do mundo, reconhecida mundialmente por possuir robôs com alta capacidade destrutiva e já conta com mais de 50 robôs inscritos por ano, proporcionando muita destruição na categoria HeavyWeight (114kg/250lb)."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/uairrior-na-battlebots-2.webp",
+        "alt": "Black Dragon (Foto tirada pela equipe da BattleBots)",
+        "caption": "Black Dragon (Foto tirada pela equipe da BattleBots)"
+      },
+      {
+        "type": "paragraph",
+        "text": "O nome escolhido para nosso mais novo robô e estreando uma nova categoria na Uai!rrior foi Black Dragon. Tivemos todo suporte de diversas empresas, que nos conseguiu material e usinagem das peças, a montagem e testes foram muito corridos para todos, tanto que sua finalização foi na própria competição, poucos dias antes da primeira luta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Suas características são: estrutura muito compacta e resistente, um “eggbeater” usado como arma principal e um lança chamas."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/posts/uairrior-na-battlebots-3.webp",
+        "alt": "Black Dragon (Foto fornecida pela equipe da BattleBots)",
+        "caption": "Black Dragon (Foto fornecida pela equipe da BattleBots)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Com certeza o Black Dragon tem tudo para dar um show na BattleBots, não perca os episódios, terão muitas novidades nesta temporada e o primeiro episódio será televisionada no dia 07/06 nos canais Discovery e Science Channel."
+      },
+      {
+        "type": "paragraph",
+        "text": "Para saber mais, acesse o [**site da BattleBots.**](https://battlebots.com/)"
+      }
+    ]
+  },
+  "cover": "../../assets/images/posts/uairrior-na-battlebots.webp"
+}

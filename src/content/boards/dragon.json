@@ -1,0 +1,70 @@
+{
+  "name": "Dragon",
+  "order": 1,
+  "year": "2012",
+  "body": {
+    "en": [
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/dragon.webp",
+        "alt": "3D Dragon"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/dragon-2.webp",
+        "alt": "Sistema de fogo"
+      },
+      {
+        "type": "paragraph",
+        "text": "This electronics is very versatile, and can be used in several applications, since it was developed for the activation of solenoids and resistors (peripherals responsible for the flamethrower). Its first version was made with two electromechanical relays, one to activate the valve that releases the gas or not and the other to activate or not the flame ignition resistance."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/dragon-3.webp",
+        "alt": "View 1 Dragon"
+      },
+      {
+        "type": "paragraph",
+        "text": "The moment the robot pilot triggers the flamethrower via the radio control, the ignitor is activated, and after a few seconds, adjusted by software or on the electronic board itself, the gas is released. As the ignitor is incandescent, the gas is combusted. A few seconds after the gas is released, the ignitor is turned off. The flame will stay on until the pilot “turns off” the flamethrower. The first robot in which this electronics was used competed in the middleweight category, known as A Besta. Dragon electronics would be used again in an entirely new project, and it resurfaced, only this time in the General robot, which made its debut in the 2013 World Robotics Olympics, Robogames, winning the vice world championship in the middleweight category."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A Equipe Uai!rrior é a favor da inovação e do aprimoramento tecnológico. Assim que a utilização de fogo foi permitida nas competições brasileiras da Robocore, em 2012, a equipe foi em busca de eletrônicas que fizessem o acionamento do fogo, para termos uma base ao desenvolvimento de nossa própria eletrônica. A partir do Summer Challenge 2012 a equipe Uai!rrior foi a única a utilizar lança chamas inteiramente desenvolvido pela própria equipe, o que foi possível com a eletrônica Dragon.**"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/dragon.webp",
+        "alt": "3D Dragon"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/dragon-4.webp",
+        "alt": "Sistema de fogo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Essa eletrônica é muito versátil, e pode ser usada em diversas aplicações, já que foi desenvolvida para o acionamento de solenoides e resistências (periféricos responsáveis pelo lança-chamas). Sua primeira versão foi feita com dois relés eletromecânicos, um para acionar a válvula que libera ou não o gás e o outro para acionar ou não a resistência para ignição da chama."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/dragon-2.webp",
+        "alt": "View 1 Dragon"
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/dragon-3.webp",
+        "alt": "view 2 Dragon"
+      },
+      {
+        "type": "paragraph",
+        "text": "No momento em que o piloto do robô aciona o lança chamas pelo rádio controle, o ignitor é ativado, e após alguns segundos, ajustados por software ou na própria placa eletrônica, o gás é liberado. Como o ignitor fica incandescente, o gás entra em combustão. Alguns segundos após o gás ser liberado, o ignitor é desligado. A chama ficará acesa até que o piloto “desligue” o lança chamas."
+      },
+      {
+        "type": "paragraph",
+        "text": "O primeiro robô em que essa eletrônica foi utilizada competia na categoria Middleweight, conhecido como A Besta. A eletrônica Dragon viria a ser utilizada novamente em um projeto inteiramente novo, e ressurgiu, só que desta vez no robô General, que fez sua estreia na Olimpíada Mundial de Robótica de 2013, a Robogames, conquistando o vice campeonato mundial na categoria middleweight."
+      }
+    ]
+  }
+}

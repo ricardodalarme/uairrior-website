@@ -1,0 +1,95 @@
+{
+  "name": "A Besta",
+  "group": "retired",
+  "order": 29,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2009",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "vertical spinner",
+    "pt": "vertical spinner"
+  },
+  "videos": [
+    "https://www.youtube.com/watch?v=O00UYC88h3s&list=PLows0bbM74oI9XAoYE-IKS9SayRn3GqvA"
+  ],
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Aiming to participate in Robogames 2009, the team was faced with the challenge of building a new robot that would be powerful and strong enough to resist the international robots. So, for the first time, the idea of using a new, totally electric system, based on 3 key technologies emerged: using lithium polymer batteries, the lightest on the market today; working with neodymium magnet motors, in our case the Magmotors; and creating a weapon system with double and redundant drive, through two independent motors and double belts, which would make the robot a synonym of resistance. Even with part of its system broken or partially destroyed, it could still function."
+      },
+      {
+        "type": "paragraph",
+        "text": "In this way we finalized its project in 2008 and started the battle for resources and support, in order to not only build the robot, but to take it to the International Robotics Competition, Robogames, in 2009. And it was with great pride that we arrived in San Francisco – CA with our project materialized, a unique robot that attracted a lot of attention for its bold and solid design, combined with an impressive ferocity."
+      },
+      {
+        "type": "paragraph",
+        "text": "Besta was completely built in 7075-T6 aluminum plates, milled and fitted, making the robot very robust and reducing the load on the fixing screws. Its driver is based on only two wheels, which are distant from each other to maintain a good balance and ensure good curves. Its gearboxes were developed by the team and machined in aluminum with tempered steel gears, driven by 1.5 Hp direct current motors, the same motors used in the weapon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Its weapon consists of a gigantic 3-tooth disc in 1070 steel, coated with hardened tool steel. With approximately half a meter of diameter, this 28lb weapon accumulates an enormous inertia and, when it undoes its blow, it can cut and pull metal with great ease, provoking not only the destruction of its opponent, but also the throwing of the same for the walls of the arena, being able to immobilize it."
+      },
+      {
+        "type": "paragraph",
+        "text": "This robot is frightened by its great destructive power and aggressiveness, which reinforces its name and imposing design. Indeed, Besta has opened a new era of fighting robots in Uai!rrior, and after it, its middles will never be the same again."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "Visando participar da Robogames 2009, a equipe viu-se frente ao desafio de construir um novo robô que fosse potente e resistente o suficiente para suportar qualquer robô internacional. Assim, surge pela primeira vez a idéia de se utilizar um sistema novo, totalmente elétrico, baseado em 3 tecnologias chaves: utilizar baterias de polímero de lítio, as mais leves do mercado nos dias de hoje; trabalhar com motores de ímãs de neodímio, no nosso caso os Magmotors; e criar um sistema de arma com acionamento duplo e redundante, através de dois motores independentes e correias duplas, o que tornaria o robô um sinônimo de resistência. Mesmo com parte do seu sistema avariado ou parcialmente destruído, ele poderia continuar funcionando."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nestes moldes finalizamos seu projeto em 2008 e iniciamos a batalha por recursos e apoio, a fim de conseguir não só construir o robô, mas sim levá-lo à Competição Internacional de Robótica, Robogames, em 2009. E foi com grande orgulho que chegamos a San Francisco – CA com nosso projeto concretizado, um robô singular que chamou muita atenção pelo seu desenho arrojado e sólido, aliado a uma impressionante ferocidade."
+      },
+      {
+        "type": "paragraph",
+        "text": "A Besta foi completamente construída em placas de alumínio 7075-T6, fresadas e encaixadas, tornando o robô muito robusto e diminuindo a carga sobre os parafusos de fixação. Sua locomoção é baseada em apenas duas rodas, que ficam distantes entre si para manter uma boa base de equilíbrio e garantir boas curvas. Suas caixas de redução foram desenvolvidas pela equipe e usinadas em alumínio com engrenagens em aço temperado, movidas por motores de corrente contínua de 1,5 Hp, mesmos motores usados na arma."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sua arma consiste em um gigantesco disco de 3 dentes em aço 1070, revestidos por aço ferramenta temperado. Com aproximadamente meio metro de diâmetro, esta arma de 13 kg acumula uma inércia descomunal e, quando desfere seu golpe, pode cortar e arrancar metal com uma grande facilidade, provocando não somente destruição do seu oponente, como o arremesso do mesmo para as paredes da arena, podendo imobilizá-lo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Este robô assusta pelo seu grande poder destrutivo e pela agressividade, o que reforça seu nome e seu design imponente. Realmente, A Besta abriu uma nova era de robôs de combate na Uai!rrior e, depois dela, seus middles nunca mais serão os mesmos."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2012",
+      "competition": "Winter Challenge",
+      "position": "2º"
+    },
+    {
+      "year": "2012",
+      "competition": "Summer Challenge",
+      "position": "2º"
+    },
+    {
+      "year": "2011",
+      "competition": "Summer Challenge",
+      "position": "2º"
+    },
+    {
+      "year": "2010",
+      "competition": "Winter Challenge",
+      "position": "3º"
+    },
+    {
+      "year": "2009",
+      "competition": "Winter Challenge",
+      "position": "3º"
+    }
+  ]
+}

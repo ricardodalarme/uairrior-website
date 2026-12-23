@@ -1,0 +1,79 @@
+{
+  "name": "Mini",
+  "order": 11,
+  "year": "2008",
+  "body": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "The national robot war competition has grown over the years, mainly with the creation of new categories, such as hobbyweight (12lb), in 2007 and featherweight (30lb), in 2008. The Uairrior team could not stop growing together with the competition and overcome this challenge for electronics."
+      },
+      {
+        "type": "paragraph",
+        "text": "With the completion of the development of a complete electronics for the robots of the middleweight category (120lb), the team proposed to design a miniaturization of the plates, so that they could be used in the smaller robots, but maintaining the same reliability already achieved."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/mini.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Some of the parameters to be considered were the size, which should be compatible with the category of the robot, the maximum power, since the engines would need less power, among others. To this end, the team decided to use SMD components (Surface Mounted Devices), change the logic part of the control and develop a layout that encompassed the three boards in one."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/mini-2.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Then the research phase started, mainly about which components should be replaced, in which places it would be possible to obtain these components, the compatibility with the discrete components, among other things. With that, it was possible to assemble a prototype, test the circuit and discover possible failures."
+      },
+      {
+        "type": "paragraph",
+        "text": "Finally, the electronics project was adapted to the two robots of the Uairrior team that were under development at the time, the Butcher robot, in the hobbyweight category, and the UFO robot, in the featherweight category. Several tests were carried out in order to test the electronics limits and it was found that these circuits could be used with the reliability that the team needed in its projects."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mini electronics were used to control UFO and Butcher robots in the 4th Winter Challenge, which took place in Amparo, in July 2008, obtaining 3rd place in the featherweight category, in addition to 3rd place in the middleweight category with the “sandwich electronics”."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "A competição nacional de guerra de robôs cresceu com o passar dos anos, principalmente com a criação de novas categorias, como a hobbyweight (5,5kg), em 2007 e a featherweight (13,6kg), em 2008. A equipe Uairrior não poderia deixar de crescer junto com a competição e vencer mais esse desafio para a eletrônica."
+      },
+      {
+        "type": "paragraph",
+        "text": "Com o término do desenvolvimento de uma eletrônica completa para os robôs da categoria middleweight (54,5kg), a equipe se propôs a projetar uma miniaturização das placas, de modo que elas pudessem ser utilizadas nos robôs menores, mas mantendo a mesma confiabilidade já conquistada."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/mini-3.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Alguns dos parâmetros a serem considerados foram o tamanho, que deveria ser compatível com a categoria do robô, a potência máxima, pois os motores iriam necessitar de uma potência menor, entre outros. Para tanto, a equipe decidiu utilizar componentes do tipo SMD (Dispositivos Montados em Superfície), alterar a parte lógica do controle e desenvolver um layout que englobasse as três placas em uma."
+      },
+      {
+        "type": "image",
+        "src": "../../assets/images/electronics/mini.webp",
+        "alt": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Iniciou-se então a fase de pesquisa, principalmente sobre quais componentes deveriam ser substituídos, em quais locais seria possível obter esses componentes, a compatibilidade com os componentes discretos, entre outras coisas. Com isso, foi possível montar um protótipo, testar o circuito e descobrir possíveis falhas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Por fim, adequou-se o projeto da eletrônica aos dois robôs da equipe Uairrior que estavam em desenvolvimento no momento, o robô Butcher, da categoria hobbyweight, e o robô UFO, da categoria featherweight. Foram feitos vários ensaios, de modo a testar os limites das eletrônicas e verificou-se que estes circuitos poderiam ser utilizados com a confiabilidade que a equipe necessitava em seus projetos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Utilizou-se a mini eletrônica no controle dos robôs UFO e Butcher no 4º Winter Challenge, ocorrido em Amparo, em julho de 2008, obtendo a 3º colocação na categoria featherweight, além do 3º lugar conquistado na categoria middleweight com a “eletrônica sanduíche”."
+      }
+    ]
+  }
+}

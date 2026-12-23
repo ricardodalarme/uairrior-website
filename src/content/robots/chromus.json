@@ -1,0 +1,56 @@
+{
+  "name": "Chromus",
+  "group": "retired",
+  "order": 31,
+  "hasPage": true,
+  "weightClass": {
+    "en": "Middleweight (54,5kg/120lb)",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "year": "2002",
+  "category": {
+    "en": "Middleweight (120lb)",
+    "pt": "Middleweight (54,5kg)"
+  },
+  "type": {
+    "en": "Pneumatic arm",
+    "pt": "Braço pneumático"
+  },
+  "story": {
+    "en": [
+      {
+        "type": "paragraph",
+        "text": "Chromus was developed to compete with the Uai! robot in the 2nd Robot War, headquartered at Unicamp. This was the main project of the Team, it consisted of a structure made of chrome steel – from which the robot’s name was derived – and it had a pneumatic arm that could easily turn its opponent."
+      },
+      {
+        "type": "paragraph",
+        "text": "By the rules of the competition, the robot that is completely without locomotion loses the round due to immobility, so the idea of ​​making a robot that could turn its opponent was interesting, since at the beginning of the Robot War no bot was able to turn around, that is, to be irreversible."
+      },
+      {
+        "type": "paragraph",
+        "text": "Although Chromus turned all of his opponents upside down, he ended up trapped in the arena’s protective screen at the end of the round, also being immobilized and therefore could not be considered the winner. So in the championship he didn’t take first place. Team Uai!rrior ended up taking home the silver trophy in the 2nd Robot War. Even so, at the end of the event, the Chromus was considered the best Brazilian bot."
+      }
+    ],
+    "pt": [
+      {
+        "type": "paragraph",
+        "text": "O robô Chromus foi desenvolvido para competir junto com o robô Uai! na 2ª Guerra de Robôs , sediada na Unicamp. Este era o projeto principal da Equipe, era constituído por uma estrutura feita de aço cromado – de onde derivou o nome do robô – e possuía um braço pneumático que conseguia facilmente virar seu oponente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pelas regras da competição o robô que fica totalmente sem locomoção perde o round por imobilidade, por isso a idéia de fazer um robô que conseguia virar seu adversário era interessante, uma vez que no início da Guerra de Robôs nenhum robô era capaz de se desvirar, isto é, ser irreversível."
+      },
+      {
+        "type": "paragraph",
+        "text": "Apesar do robô Chromus ter deixado todos os seus adversários virados de cabeça para baixo, ele acabou preso na tela de proteção da arena no final do round, ficando também imobilizado e portanto não pôde ser considerado o vencedor. Assim em um campeonato que não houve primeiro lugar, a Equipe Uai!rrior acabou levando para casa o troféu de prata na 2ª Guerra de Robôs. Ainda assim no fim do evento, o Chromus foi considerado o melhor robô brasileiro."
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "year": "2002",
+      "competition": "ENECA",
+      "position": "2º"
+    }
+  ]
+}

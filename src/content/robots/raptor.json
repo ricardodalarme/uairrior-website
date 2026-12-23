@@ -1,0 +1,11 @@
+{
+  "name": "Raptor",
+  "group": "autonomous",
+  "order": 21,
+  "hasPage": false,
+  "weightClass": {
+    "en": "Follow-line",
+    "pt": "Middleweight (54,5kg/120lb)"
+  },
+  "photo": "../../assets/images/robots/raptor.webp"
+}
