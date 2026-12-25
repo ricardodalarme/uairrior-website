@@ -19,16 +19,18 @@ Open http://localhost:4321. To change content, see [AGENTS.md](AGENTS.md) and th
 Create a free access key at [web3forms.com](https://web3forms.com) with the team's e-mail address and set it as
 `PUBLIC_WEB3FORMS_KEY`. The key is visible in the page by design. Without it, the site shows an e-mail link.
 
-## Deploy to Cloudflare Pages
+## Deploy to KingHost
 
-1. Push the repository to GitHub.
-2. In Cloudflare, create a Pages project connected to the repository.
-3. Build command: `bun run build`. Output directory: `dist`.
-4. Add the environment variables `PUBLIC_WEB3FORMS_KEY` and `NODE_VERSION` = `24`.
-5. Check the preview URL: both languages, the contact form and an old address such as `/robos/`.
-6. Only then point the domain to the project.
+Every push to `main` is checked, built and uploaded over FTPS by `.github/workflows/ci.yml`. Set these in the
+repository's Actions settings:
 
-`public/_redirects` keeps old addresses working and `public/_headers` sets the security headers. `astro preview`
-ignores both; to try them locally, run `bunx wrangler pages dev dist` after building.
+| Kind     | Name                   | Value                                                               |
+| -------- | ---------------------- | ------------------------------------------------------------------- |
+| Secret   | `FTP_USERNAME`         | FTP user from the KingHost panel                                    |
+| Secret   | `FTP_PASSWORD`         | FTP password                                                        |
+| Variable | `FTP_SERVER_DIR`       | Target folder ending in `/`. The deploy is skipped while it's empty |
+| Variable | `PUBLIC_WEB3FORMS_KEY` | Optional, turns on the contact form                                 |
 
-Free plan limits to keep in mind: 20,000 files per site and 25 MiB per file.
+The upload only removes files that an earlier upload created. Anything else in the folder stays there.
+
+`public/.htaccess` keeps old addresses working and sets the security headers. `astro preview` ignores it.
