@@ -31,6 +31,6 @@ repository's Actions settings:
 | Variable | `FTP_SERVER_DIR`       | Target folder ending in `/`. The deploy is skipped while it's empty |
 | Variable | `PUBLIC_WEB3FORMS_KEY` | Optional, turns on the contact form                                 |
 
-The upload only removes files that an earlier upload created. Anything else in the folder stays there.
+The upload never deletes anything. After removing a page, delete its folder on the server by hand.
 
 `public/.htaccess` keeps old addresses working and sets the security headers. `astro preview` ignores it.
