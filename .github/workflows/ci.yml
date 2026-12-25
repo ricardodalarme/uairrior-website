@@ -64,5 +64,5 @@ jobs:
           open --user "$FTP_USERNAME" --env-password ftp://web10f76.kinghost.net
           mkdir -p -f "${TARGET}_astro"
           mirror --reverse --only-missing --parallel=2 --verbose dist/_astro "${TARGET}_astro"
-          mirror --reverse --parallel=2 --verbose --exclude ^_astro/ dist "$TARGET"
+          mirror --reverse --parallel=2 --verbose --exclude ^_astro/ dist "${TARGET%/}"
           EOF
