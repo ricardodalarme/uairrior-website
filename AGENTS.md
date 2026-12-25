@@ -1,7 +1,7 @@
 # Uai!rrior website
 
 Static, bilingual (English at `/`, Portuguese at `/pt/`) Astro site for the UNIFEI robotics team.
-Deployed to Cloudflare Pages. No CMS yet: content is JSON in `src/content/`.
+Deployed to KingHost (Apache) by GitHub Actions. No CMS yet: content is JSON in `src/content/`.
 
 ## Commands
 
@@ -21,7 +21,7 @@ Deployed to Cloudflare Pages. No CMS yet: content is JSON in `src/content/`.
 - `src/views/`: one component per page type, taking `lang`. `src/pages/` only wires URLs to views.
 - `src/i18n/`: `routes.ts` (URLs) and `ui.ts` (labels). `src/data/`: home text, sponsors, contacts.
 - `src/assets/images/`: only images the site uses, as WebP. `src/assets/video/`: the home background video
-  (`hero-av1.mp4` with `hero.mp4` as fallback, muted, under 25 MiB). `public/`: redirects, headers, robots.txt, favicon.
+  (`hero-av1.mp4` with `hero.mp4` as fallback, muted, under 25 MiB). `public/`: `.htaccess` (redirects and headers), robots.txt, favicon.
 - `scripts/check-site.mjs`: the post-build check and the domain allowlist.
 
 ## Content model
@@ -50,6 +50,6 @@ Deployed to Cloudflare Pages. No CMS yet: content is JSON in `src/content/`.
 ## Definition of done
 
 `bun run check`, `bun run lint` and `bun run build` pass; both languages were looked at on a phone and a desktop
-width; images have useful alt text; keyboard use still works; changed URLs have a `_redirects` entry.
+width; images have useful alt text; keyboard use still works; changed URLs have a `RedirectMatch` line in `public/.htaccess`.
 
 Task guides are in `.agents/skills/`.

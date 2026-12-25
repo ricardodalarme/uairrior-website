@@ -10,7 +10,7 @@ Compared with the WordPress site, as exported and viewed on 2026-12-23.
 | WordPress, Elementor and plugin files, inline styles, PHP error notices | Not part of the content                                     |
 | Category, tag and author archives                                       | Redirect to the blog                                        |
 | "Pages" and "Classpert" menu items                                      | Duplicate menu / no content behind it                       |
-| "Proudly hosted by KingHost" footer credit                              | Requested; the site moves to Cloudflare Pages               |
+| "Proudly hosted by KingHost" footer credit                              | Requested                                                   |
 | Former members' social links                                            | Unlabelled links to personal profiles, without names        |
 | Old Portuguese members page (2017 to 2019)                              | Had no photos or names; both languages use the current data |
 | Empty member and robot placeholders, second "Zoio" card                 | Empty or duplicated                                         |

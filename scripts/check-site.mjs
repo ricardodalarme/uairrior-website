@@ -43,9 +43,10 @@ const spam = [
 const files = readdirSync(dist, { recursive: true })
   .map(String)
   .filter((file) => statSync(path.join(dist, file)).isFile());
-const redirects = readFileSync(path.join(dist, '_redirects'), 'utf8')
-  .split('\n')
-  .map((line) => line.split(' ')[0]);
+// Literal sources of the redirect rules in .htaccess, so links to them are not reported as broken.
+const redirects = [
+  ...readFileSync(path.join(dist, '.htaccess'), 'utf8').matchAll(/^RedirectMatch \d+ "\^(.*)\$"/gm),
+].map(([, source]) => source.replaceAll('\\', ''));
 const problems = [];
 
 const isAllowed = (url) => {
