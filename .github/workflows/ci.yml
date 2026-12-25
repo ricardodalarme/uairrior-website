@@ -40,6 +40,9 @@ jobs:
           PUBLIC_WEB3FORMS_KEY: ${{ vars.PUBLIC_WEB3FORMS_KEY }}
       # Pinned to a commit because this step receives the FTP password.
       - uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
+        env:
+          # KingHost's FTP server does not send its intermediate certificate. Replace it if the issuer changes.
+          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/certs/kinghost-intermediate.pem
         with:
           server: web10f76.kinghost.net
           protocol: ftps
